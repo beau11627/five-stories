@@ -40,6 +40,15 @@ summary:focus-visible,a:focus-visible{outline:3px solid var(--astro);outline-off
 .day::after{content:"";flex:1;border-top:1px solid var(--line)}
 .day.today{color:var(--ink);font-size:17px;margin-top:6px}
 .state{border:1.5px dashed var(--line);border-radius:6px;padding:26px 20px;text-align:center;color:var(--mute)}
+.sub{background:var(--soft);border-radius:6px;padding:16px 18px;margin:0 0 30px}
+.sub h3{font:600 15px "Hanken Grotesk",sans-serif;margin:0 0 4px}
+.sub p{margin:0 0 10px;font:400 14px/1.5 "Hanken Grotesk",sans-serif;color:var(--mute)}
+.sub form{display:flex;flex-wrap:wrap;gap:8px}
+.sub input[type=email]{flex:1 1 220px;min-height:44px;padding:0 12px;border:1px solid var(--line);border-radius:4px;background:var(--card);color:var(--ink);font:400 16px "Hanken Grotesk",sans-serif}
+.sub button{min-height:44px;padding:0 18px;border:0;border-radius:4px;background:var(--ink);color:var(--bg);font:600 14px "Hanken Grotesk",sans-serif;cursor:pointer}
+.sub input:focus-visible,.sub button:focus-visible{outline:3px solid var(--astro);outline-offset:2px}
+.sub .note{margin:10px 0 0;color:var(--ink)}
+.hp{position:absolute;left:-9999px}
 .foot{margin-top:40px;border-top:2px solid var(--ink);padding-top:14px;font-size:13px;color:var(--mute)}
 </style>
 </head>
@@ -47,11 +56,38 @@ summary:focus-visible,a:focus-visible{outline:3px solid var(--astro);outline-off
 <main class="wrap">
   <h1>Five stories a day</h1>
   <p class="lede">History, discoveries and the odd rabbit hole, on any subject under the sun. A new batch arrives every day.</p>
+  <section class="sub ui" id="subscribe" aria-labelledby="subh">
+    <h3 id="subh">Get the five stories by email</h3>
+    <p>One email a day with the full stories. Unsubscribe any time.</p>
+    <form id="subform" action="https://formsubmit.co/beauchapman11@gmail.com" method="POST">
+      <input type="email" name="email" required placeholder="you@example.com" aria-label="Email address" autocomplete="email">
+      <input type="hidden" name="action" value="subscribe">
+      <input type="hidden" name="_subject" value="Five Stories: subscribe">
+      <input type="hidden" name="_template" value="table">
+      <input type="hidden" name="_next" value="https://beau11627.github.io/five-stories/?subscribed=1">
+      <input type="text" name="_honey" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button type="submit">Subscribe</button>
+    </form>
+    <p class="note" id="subnote" hidden></p>
+  </section>
   <div id="feed"><p class="state ui">Loading stories…</p></div>
   <p class="foot ui">Stories are written by Claude from the linked sources. Each one links to its main source.</p>
 </main>
 <script>
 (()=>{
+const q=new URLSearchParams(location.search),f=document.getElementById("subform"),note=document.getElementById("subnote");
+const say=t=>{note.textContent=t;note.hidden=false};
+if(q.has("subscribed"))say("Thanks, you’re subscribed. The next batch will arrive in your inbox.");
+else if(q.has("unsubscribed"))say("You’ve been unsubscribed. Sorry to see you go.");
+else if(q.has("unsubscribe")){
+  f.elements.action.value="unsubscribe";f.elements._subject.value="Five Stories: unsubscribe";
+  f.elements._next.value="https://beau11627.github.io/five-stories/?unsubscribed=1";
+  f.querySelector("button").textContent="Unsubscribe";
+  document.getElementById("subh").textContent="Unsubscribe from the daily email";
+  f.previousElementSibling.textContent="Enter your address and confirm to stop the daily email.";
+  const e=q.get("unsubscribe");if(e&&e.includes("@"))f.elements.email.value=e;
+  document.getElementById("subscribe").scrollIntoView();
+}
 const COLORS=["spies","astro","wild","tech","sci","math","hist","ai","env","world","food","x1","x2","x3","x4"];
 const colorOf=c=>{c=String(c||"").toLowerCase();if(COLORS.includes(c))return c;let h=0;for(const ch of c)h=(h*31+ch.charCodeAt(0))>>>0;return COLORS[11+h%4]};
 const esc=t=>String(t??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
