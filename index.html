@@ -105,8 +105,8 @@ ${s.why?`<p class="why"><b>Why it matters</b>${esc(s.why)}</p>`:""}
 ${url?`<p class="src">Source: <a href="${esc(url)}" target="_blank" rel="noopener">${esc((s.src&&s.src.title)||url)}</a></p>`:""}</div></details></article>`};
 fetch("stories.json",{cache:"no-cache"}).then(r=>r.json()).then(all=>{
   if(!all.length){feed.innerHTML='<p class="state ui">No stories yet.</p>';return}
-  const days=[...new Set(all.map(s=>s.date))].sort().reverse();
-  feed.innerHTML=days.map((d,i)=>`<h3 class="day${i===0?" today":""}">${i===0?"Latest · ":""}${esc(fmtDay(d))}</h3>`+all.filter(s=>s.date===d).sort((a,b)=>(a.n||0)-(b.n||0)).map(card).join("")).join("");
+  const latest=all.map(s=>s.date).sort().pop();
+  feed.innerHTML=`<h3 class="day today">Latest · ${esc(fmtDay(latest))}</h3>`+all.filter(s=>s.date===latest).sort((a,b)=>(a.n||0)-(b.n||0)).slice(0,5).map(card).join("")+`<p class="state ui">That’s today’s five. Earlier batches live in the daily email, so <a href="#subscribe">subscribe</a> to keep them.</p>`;
 }).catch(()=>{feed.innerHTML='<p class="state ui">Stories couldn’t be loaded.</p>'});
 })();
 </script>
