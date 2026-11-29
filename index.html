@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Five Stories a Day</title>
+<meta name="description" content="Five short stories a day from history, science and the odd rabbit hole.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,600&family=Hanken+Grotesk:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#ffffff;--card:#ffffff;--ink:#191919;--mute:#5d5d5a;--line:#e3e2de;--soft:#f5f4f0;
+--spies:#b8102a;--astro:#3437c2;--wild:#2c7a37;--tech:#0b7480;--sci:#c2560a;--math:#7136a8;--hist:#8f6512;--ai:#1f5fbf;--env:#4d7a12;--world:#a3305e;--food:#b0441c;--x1:#4a5a6a;--x2:#7a4a2a;--x3:#2a6a6a;--x4:#6a2a6a}
+@media (prefers-color-scheme:dark){:root{--bg:#141414;--card:#1d1d1d;--ink:#ececea;--mute:#a3a3a0;--line:#323230;--soft:#262624;
+--spies:#ff6b7d;--astro:#8f93ff;--wild:#6fcf7d;--tech:#4fd0dc;--sci:#ff9b52;--math:#c595f2;--hist:#e0b45a;--ai:#7fb2ff;--env:#a6d65a;--world:#f28bb5;--food:#ff9a73;--x1:#a9b8c7;--x2:#d9a27c;--x3:#7fd6d6;--x4:#e09ae0}}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Newsreader,Georgia,serif;overflow-x:clip}
+.wrap{max-width:680px;margin:0 auto;padding:clamp(24px,5vw,56px) 16px 80px}
+.ui{font-family:"Hanken Grotesk",system-ui,sans-serif}
+h1{font:600 clamp(32px,6vw,44px)/1.05 Newsreader,Georgia,serif;margin:0 0 10px}
+.lede{color:var(--mute);margin:0 0 26px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:6px;padding:22px clamp(18px,4vw,30px) 18px;margin:0 0 18px;box-shadow:0 1px 0 var(--line),0 10px 24px -18px rgba(0,0,0,.35);position:relative}
+.card::before{content:"";position:absolute;left:50%;top:-1px;width:44px;height:10px;margin-left:-22px;border:1px solid var(--line);border-top:0;border-radius:0 0 22px 22px;background:var(--bg)}
+.meta{display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;font:600 13px "Hanken Grotesk",sans-serif;margin-bottom:10px}
+.stamp{color:var(--c);border:1.5px solid var(--c);padding:2px 9px;border-radius:3px;transform:rotate(-1.5deg)}
+.kind{color:var(--mute);font-weight:400}
+h2{font:600 clamp(24px,4.6vw,30px)/1.12 Newsreader,Georgia,serif;margin:0 0 10px;text-wrap:balance}
+.hook{margin:0 0 14px;font-size:18px}
+details>summary{list-style:none;cursor:pointer;display:inline-flex;align-items:center;font:600 14px "Hanken Grotesk",sans-serif;min-height:44px;padding:0 16px;border-radius:4px;background:var(--c);color:var(--bg)}
+details>summary::-webkit-details-marker{display:none}
+details[open]>summary .o{display:none}details:not([open])>summary .c{display:none}
+summary:focus-visible,a:focus-visible{outline:3px solid var(--astro);outline-offset:2px}
+.body{border-top:1px solid var(--line);padding-top:14px;margin-top:14px}
+.body p{margin:0 0 14px}
+.why{background:var(--soft);border-radius:4px;padding:12px 14px;font-size:16px}
+.why b{font:600 13px "Hanken Grotesk",sans-serif;display:block;color:var(--c)}
+.src{font:400 14px "Hanken Grotesk",sans-serif;color:var(--mute)}
+.src a{color:inherit}
+.len{font:400 13px "Hanken Grotesk",sans-serif;color:var(--mute);margin-left:12px}
+.day{font:600 15px "Hanken Grotesk",sans-serif;color:var(--mute);margin:34px 0 12px;display:flex;gap:10px;align-items:center}
+.day::after{content:"";flex:1;border-top:1px solid var(--line)}
+.day.today{color:var(--ink);font-size:17px;margin-top:6px}
+.state{border:1.5px dashed var(--line);border-radius:6px;padding:26px 20px;text-align:center;color:var(--mute)}
+.foot{margin-top:40px;border-top:2px solid var(--ink);padding-top:14px;font-size:13px;color:var(--mute)}
+</style>
+</head>
+<body>
+<main class="wrap">
+  <h1>Five stories a day</h1>
+  <p class="lede">History, discoveries and the odd rabbit hole, on any subject under the sun. A new batch arrives every day.</p>
+  <div id="feed"><p class="state ui">Loading stories…</p></div>
+  <p class="foot ui">Stories are written by Claude from the linked sources. Each one links to its main source.</p>
+</main>
+<script>
+(()=>{
+const COLORS=["spies","astro","wild","tech","sci","math","hist","ai","env","world","food","x1","x2","x3","x4"];
+const colorOf=c=>{c=String(c||"").toLowerCase();if(COLORS.includes(c))return c;let h=0;for(const ch of c)h=(h*31+ch.charCodeAt(0))>>>0;return COLORS[11+h%4]};
+const esc=t=>String(t??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const safeUrl=u=>typeof u==="string"&&u.startsWith("https://")?u:"";
+const feed=document.getElementById("feed");
+const words=s=>[s.hook,...(s.body||[]),s.why].join(" ").split(/\s+/).filter(Boolean).length;
+const fmtDay=d=>{const [y,m,dd]=d.split("-").map(Number);return new Date(y,m-1,dd).toLocaleDateString(undefined,{weekday:"long",month:"long",day:"numeric",year:"numeric"})};
+const card=s=>{const w=words(s),url=safeUrl(s.src&&s.src.url);
+return `<article class="card" id="${esc(s.id)}" style="--c:var(--${colorOf(s.cat)})">
+<div class="meta"><span class="stamp">${esc(s.label||s.cat)}</span><span class="kind">${esc(s.kind)}</span></div>
+<h2>${esc(s.title)}</h2><p class="hook">${esc(s.hook)}</p>
+<details><summary class="ui"><span class="o">Read the story</span><span class="c">Close</span></summary><span class="len">${w} words · ${Math.max(1,Math.round(w/230))} min</span>
+<div class="body">${(s.body||[]).map(p=>`<p>${esc(p)}</p>`).join("")}
+${s.why?`<p class="why"><b>Why it matters</b>${esc(s.why)}</p>`:""}
+${url?`<p class="src">Source: <a href="${esc(url)}" target="_blank" rel="noopener">${esc((s.src&&s.src.title)||url)}</a></p>`:""}</div></details></article>`};
+fetch("stories.json",{cache:"no-cache"}).then(r=>r.json()).then(all=>{
+  if(!all.length){feed.innerHTML='<p class="state ui">No stories yet.</p>';return}
+  const days=[...new Set(all.map(s=>s.date))].sort().reverse();
+  feed.innerHTML=days.map((d,i)=>`<h3 class="day${i===0?" today":""}">${i===0?"Latest · ":""}${esc(fmtDay(d))}</h3>`+all.filter(s=>s.date===d).sort((a,b)=>(a.n||0)-(b.n||0)).map(card).join("")).join("");
+}).catch(()=>{feed.innerHTML='<p class="state ui">Stories couldn’t be loaded.</p>'});
+})();
+</script>
+</body>
+</html>
