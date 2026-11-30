@@ -1,5 +1,124 @@
 [
  {
+  "id": "2026-11-30-bogong-stars",
+  "date": "2026-11-30",
+  "n": 1,
+  "cat": "wild",
+  "label": "Wildlife",
+  "kind": "Recent · 2025",
+  "title": "The moth that steers by the Milky Way",
+  "hook": "Every spring, billions of Australian moths fly up to 1,000 kilometers to caves none of them has ever seen. In 2025, scientists showed how: they read the stars.",
+  "body": [
+   "Picture a gray-brown moth about the length of your thumbnail, born in a farm field in southeastern Australia. It has never left home, has no parents to follow, and will live only about a year. Yet one spring night it takes off and flies hundreds of kilometers, in the dark, to a particular set of cool caves and rock crevices high in the Australian Alps. Billions of its kind do the same thing at the same time.",
+   "This is the bogong moth. Its journey can run up to 1,000 kilometers, roughly the distance from Chicago to Atlanta. Once the moths reach the mountains, they pack into the caves and spend the hot summer in estivation, a kind of summer hibernation where the body slows almost to a stop. In autumn they fly back to the lowlands, breed and die. Their offspring will make the same round trip the next year, with no one to show them the way.",
+   "Researchers had long suspected the moths used Earth's magnetic field as a compass, the way many birds do. But a team led by David Dreyer and Eric Warrant at Lund University in Sweden, working with Australian colleagues, wondered whether something else was going on. In June 2025 they published their answer in the journal Nature.",
+   "The experiment was beautifully simple. The team caught about 400 wild moths and glued each one by its back to a thin rod, so it could flap and turn freely but not fly away. They placed each moth in a small arena, cancelled out Earth's magnetic field around it, and projected a realistic night sky onto the ceiling, like a tiny planetarium. With only the stars to go on, the moths still turned toward the right seasonal direction: south in spring, north in autumn. When the researchers rotated the sky, the moths swung around to follow it. When they scrambled the stars into a random pattern, the moths became lost.",
+   "The team then listened in on the moths' brains with fine electrodes. Certain visual neurons fired depending on which way the star pattern was turned, and cells in regions tied to navigation and steering responded most strongly when the moth faced south. The insect, in other words, carries a built-in star map tuned to a single compass direction. Smithsonian called them \"the first known invertebrates to use the stars for navigation.\" Night-migrating birds and humans use stars too, and dung beetles were already known to keep a straight line using the glow of the Milky Way, but a long-distance trip to a specific destination is a new level for an insect.",
+   "The magnetic compass did not disappear from the story. On cloudy nights the moths appear to fall back on it, and a follow-up Nature study led by Hui Chen at Lund, reported in November 2026, found the moths could hold their seasonal heading using the magnetic field alone. Two independent compasses, each able to cover for the other, is the kind of redundancy engineers build into aircraft. As Warrant put it, it is \"good to have more than one compass in case one fails.\"",
+   "There is a sad edge to the discovery. Drought and heat between 2017 and 2019 cut the bogong population by about 99.5 percent, and the species was listed as endangered in 2021. A navigation system refined over countless generations now depends on whether enough moths survive to use it."
+  ],
+  "why": "A brain smaller than a grain of rice can do celestial navigation, a feat humans needed instruments and centuries of practice to master. Understanding it could inspire tiny, low-power navigation for drones, and it raises the stakes of protecting a species that has crashed in just a few years.",
+  "src": {
+   "title": "EurekAlert (University of South Australia): Bogong moths use stars to navigate",
+   "url": "https://www.eurekalert.org/news-releases/1087574"
+  }
+ },
+ {
+  "id": "2026-11-30-raising-chicago",
+  "date": "2026-11-30",
+  "n": 2,
+  "cat": "eng",
+  "label": "Engineering",
+  "kind": "From history",
+  "title": "The year Chicago jacked itself up out of the mud",
+  "hook": "Rather than dig sewers down, Chicago lifted entire city blocks up, with hundreds of men turning screws in unison while shoppers kept shopping inside.",
+  "body": [
+   "In the 1850s, Chicago had a problem you could smell. The young city sat only a little above the level of Lake Michigan, on flat, swampy ground. Rain had nowhere to go. Streets turned into mud pits, and standing water bred disease. Typhoid and dysentery struck year after year, and an outbreak of cholera in 1854 killed about six percent of the people living there.",
+   "The obvious fix was sewers. But a sewer works by gravity: waste has to run downhill. In a city barely higher than the lake, there was no downhill to dig. In 1856 the engineer Ellis Chesbrough proposed a citywide sewer plan that turned the problem upside down. Instead of burying pipes deep, the city would lay drains at street level and then cover them with several feet of fill. The streets would simply be raised. Then every building that wanted a front door at street level would have to come up too.",
+   "The tool that made this possible was the jackscrew, essentially a heavy screw inside a sturdy frame. Turn the handle and the screw rises a tiny amount, pushing up whatever sits on top. One jackscrew can lift a few tons. Hundreds of them, turned together, can lift a building. In January 1858, a Boston engineer named James Brown raised a four-story brick building at Randolph and Dearborn, about 750 tons, using 200 jackscrews. It went up more than six feet, reportedly without the slightest damage. More than 50 large masonry buildings followed that year.",
+   "The showpiece came in 1860 on Lake Street, then the city's main business street. A continuous row of four- and five-story buildings stretched 320 feet along the block, an estimated 35,000 tons of brick, stone and iron. A group of contractors that included a young George Pullman put 600 men under the block with 6,000 jackscrews. Each man tended about ten screws. At a signal, every man gave each of his screws a small turn, and the entire block rose a fraction of an inch. Over about five days, it climbed four feet eight inches. Workers slipped timbers underneath, built new foundations and set the buildings down.",
+   "The strangest part is that the shops never closed. People came in, bought things, and went back to work while the floor beneath them was slowly rising. The next year, crews raised the Tremont House, a six-story luxury hotel covering more than an acre, by six feet, again with business as usual. One visitor wrote that guests, including a US senator, barely noticed. One man only realized something was odd because the steps up to the entrance grew steeper each day.",
+   "Not every building was worth lifting. Many wooden houses were instead put on rollers and dragged to the edge of town, still occupied. The Scottish traveler David Macrae recalled meeting nine moving houses in a single day, and streetcars sometimes had to wait while a house crossed Madison Street.",
+   "The raising went on piecemeal through the 1850s and 1860s. It worked well enough that Chicago soon faced the next problem: all that sewage now flowed into the lake that supplied its drinking water, which eventually led the city to reverse the flow of the Chicago River in 1900."
+  ],
+  "why": "The raising of Chicago is a classic example of solving a problem by changing the frame: when you can't make water flow downhill, move the hill. It also shows how cities quietly rebuild themselves around infrastructure most residents never see.",
+  "src": {
+   "title": "Wikipedia: Raising of Chicago",
+   "url": "https://en.wikipedia.org/wiki/Raising_of_Chicago"
+  }
+ },
+ {
+  "id": "2026-11-30-nazca-ai",
+  "date": "2026-11-30",
+  "n": 3,
+  "cat": "arch",
+  "label": "Archaeology",
+  "kind": "Recent · 2024",
+  "title": "An AI found 303 hidden figures in the Nazca desert",
+  "hook": "It took archaeologists nearly a century to find 430 of Peru's famous desert drawings. With AI, a team nearly doubled that number in about six months of fieldwork.",
+  "body": [
+   "Imagine trying to find a faded chalk drawing the size of a living room on a parking lot the size of a large city, using only photos taken from a plane. That is roughly the challenge facing archaeologists on the Nazca Pampa in southern Peru, about 350 kilometers south of Lima. Roughly 2,000 years ago, people there scraped away the dark stones on the desert surface to expose lighter ground beneath, creating giant pictures that have lasted ever since. These geoglyphs, literally \"earth carvings,\" are a UNESCO World Heritage Site.",
+   "The first of these drawings came to scientists' attention in the 1920s. Over the following century, researchers identified 430 figurative geoglyphs, meaning ones that depict something, such as an animal or plant, rather than straight lines or geometric shapes. But the pampa covers about 400 square kilometers. Searching every high-resolution aerial image by eye, or walking the whole area, would take an impossibly long time.",
+   "A team from Yamagata University's Institute of Nasca in Japan, led by archaeologist Masato Sakai, teamed up with IBM Research to try a shortcut. They trained an AI model to scan aerial imagery and flag spots likely to hold a geoglyph. The hard part was that AI image models usually learn from tens of thousands of examples, and there were only a few hundred known Nazca figures to learn from. IBM's researchers built a system that could still perform well with very little training data.",
+   "The model flagged 1,309 likely candidates. Humans still had to check them, but the AI made the job far more efficient: the team screened an average of 36 AI suggestions to find one promising lead, instead of combing through everything. Field crews then visited about a quarter of the candidates on foot. The result, published in the Proceedings of the National Academy of Sciences in September 2024, was 303 new figurative geoglyphs found in six months of fieldwork, which the university said was a 16-fold jump in the rate of discovery. Nearly a thousand candidates still await a visit.",
+   "The new finds changed the picture of what the drawings were for. Most were not the famous giant line figures but a smaller, harder-to-spot kind called relief-type geoglyphs. These small figures mostly show human-related subjects: people, domesticated llamas and alpacas, and decapitated heads. Some show wildlife such as birds, cats, snakes, monkeys, foxes, fish and killer whales. And they sit close to the ancient footpaths that crisscross the desert, on average about 43 meters away.",
+   "That location is the clue. The researchers argue the small figures worked like billboards along a trail, meant to be seen by individuals or small groups walking by, sharing information about human activities. The giant line figures, which mostly show wild animals, lie along a network of long straight lines and trapezoids and seem to have served larger community rituals. In a society without writing, Sakai's team suggests, where the drawings were placed carried meaning of its own."
+  ],
+  "why": "This is AI at its most useful: not replacing experts, but pointing them to where to look. The same few-example approach could speed up surveys of other huge, hard-to-search landscapes, from archaeological sites to environmental monitoring.",
+  "src": {
+   "title": "Yamagata University: AI-accelerated Nazca survey",
+   "url": "https://www.yamagata-u.ac.jp/en/information/info/20240924"
+  }
+ },
+ {
+  "id": "2026-11-30-onesimus",
+  "date": "2026-11-30",
+  "n": 4,
+  "cat": "med",
+  "label": "Medicine",
+  "kind": "From history",
+  "title": "The enslaved man who taught Boston to fight smallpox",
+  "hook": "In 1721, as smallpox swept Boston, the city's best defense came from an African man held in slavery, and those who acted on his advice got a bomb thrown through their window.",
+  "body": [
+   "In December 1706, members of a Boston congregation gave their minister, Cotton Mather, an enslaved African man as a gift. Mather renamed him Onesimus, after a figure in the Bible. His birth name and birthplace are unknown, though historians think he was likely Akan, from West Africa. Mather taught him to read and write and kept notes on their conversations, and one of those conversations would change American medicine.",
+   "Mather asked Onesimus whether he had ever had smallpox. The answer was surprising: both yes and no. Onesimus explained that where he came from, people deliberately gave healthy people a mild case. They cut the skin and put in a small drop of material from a smallpox sore. The person would get sick, but usually not badly, and would then be protected for life. Onesimus rolled up his sleeve and showed Mather the scar. This technique is now called variolation, or inoculation, and it is the ancestor of vaccination.",
+   "Mather was fascinated, and he wrote about it to the Royal Society in London around 1716. But most Bostonians were skeptical of medical advice from an enslaved African. The idea sat unused until April 1721, when a British ship called the Seahorse arrived from the Caribbean carrying sailors who had smallpox. A quarantine failed. By late May, Mather wrote in his diary that the disease had \"entered the town.\"",
+   "Mather urged the city's doctors to try inoculation. Only one agreed: Zabdiel Boylston. On June 26, 1721, Boylston inoculated his own six-year-old son and two enslaved people in his household. All three had mild cases and recovered. Over the following months Boylston inoculated a few hundred more people. The results were striking. About 2 percent of those he inoculated died, compared with roughly 15 percent of people who caught smallpox naturally. In all, the epidemic infected more than 5,700 of Boston's roughly 10,600 residents and killed 844.",
+   "Numbers did not win the argument at first. Many Bostonians saw deliberately spreading a deadly disease as reckless or even sinful. The physician William Douglass attacked inoculation in print, and the town's leaders ordered Boylston to stop. A new newspaper, the New-England Courant, run by James Franklin, mocked Mather; James's teenage brother Benjamin Franklin was soon writing for it too. Boylston was assaulted and hid in his house. Then someone threw a crude bomb into the room where Mather's inoculated nephew was recovering. It failed to explode. A note tied to it cursed Mather by name.",
+   "Onesimus's own life was far less celebrated. His two children died young, and he and Mather clashed, with Mather complaining in his diary of stubborn behavior. Around 1716, Onesimus tried to buy his freedom by raising money to purchase another enslaved man to take his place. Mather attached conditions, and the record does not say whether the deal fully went through.",
+   "Boylston was later honored in London and published an account of his results. In 2016, Boston magazine named Onesimus one of the 100 best Bostonians of all time."
+  ],
+  "why": "The first systematic data on disease prevention in America came from African knowledge carried by a man the colonists considered property. The fight over Boylston's numbers, and over whom to trust, foreshadows public health debates that continue today.",
+  "src": {
+   "title": "Wikipedia: 1721 Boston smallpox outbreak",
+   "url": "https://en.wikipedia.org/wiki/1721_Boston_smallpox_outbreak"
+  }
+ },
+ {
+  "id": "2026-11-30-1904-marathon",
+  "date": "2026-11-30",
+  "n": 5,
+  "cat": "sport",
+  "label": "Sport",
+  "kind": "From history",
+  "title": "Rat poison, a car ride and rotten apples: the 1904 Olympic marathon",
+  "hook": "The first man across the line had ridden in a car. The real winner was fed rat poison by his trainers. And it was all part of an experiment in going without water.",
+  "body": [
+   "On the afternoon of August 30, 1904, thirty-two men lined up in St. Louis to run the Olympic marathon. The Games had been folded into the World's Fair, and the race was meant to honor the ancient Greek legend of the marathon. What followed is often called the strangest race in Olympic history.",
+   "The conditions were brutal. The temperature was around 90 degrees, and the course left the stadium for country roads covered in dust inches deep. There were steep hills, loose stones, wagons, trolleys and people walking their dogs. Officials and doctors rode alongside in cars, kicking up clouds of dust that the runners had to breathe. Worst of all, the chief organizer, James Sullivan, allowed only one official water stop, about 12 miles in. He wanted to study the effects of purposeful dehydration on athletes.",
+   "The results were predictable. A Californian named William Garcia collapsed by the roadside, bleeding internally; the dust had coated his throat and torn his stomach lining. He came close to becoming the first person to die in an Olympic marathon. The race's halfway leader dropped out disoriented. A former Boston Marathon champion vomited and quit. Only 14 of the 32 starters finished.",
+   "The first man into the stadium was Fred Lorz, in just over three hours. The crowd cheered, and Alice Roosevelt, the president's daughter, was ready to honor him, when spectators pointed out a problem. Lorz had dropped out with cramps around mile nine and ridden in a car for much of the course, waving to runners as he passed. When the car broke down, he got out and jogged the rest of the way. He said it was a joke. He was banned for life, though the ban was later shortened, and he went on to win the Boston Marathon in 1905.",
+   "The actual winner, Thomas Hicks, was in a different kind of trouble. When he began to fade, his trainers gave him strychnine, a stimulant better known as a rat poison, mixed with raw egg white, and later more doses along with brandy. It is the earliest recorded case of performance-enhancing drug use at the Olympics. By the end, Hicks was hallucinating and barely able to stand, and his trainers half-carried him across the line. Four doctors worked on him afterward. He later said he had never run such a tough course.",
+   "Further back was the most charming runner in the field, a Cuban mail carrier named Andarín Carvajal. He had lost his travel money gambling in New Orleans and hitchhiked to St. Louis. He ran in street clothes with the legs cut off, had not eaten properly in some 40 hours, and stopped to eat apples from an orchard. They were rotten. He got stomach cramps, lay down for a nap, then got up and finished fourth.",
+   "The race also featured Len Tau and Jan Mashiani, two Tswana men from South Africa who were the first Black Africans to compete in the modern Olympics. Tau finished ninth even after a dog chased him about a mile off course. Officials were so shaken that they nearly dropped the marathon from future Games."
+  ],
+  "why": "The 1904 marathon is a vivid reminder of how much sport science and athlete safety have changed. Today runners get water every few miles and strychnine is banned; at the time, both decisions were simply someone's untested idea.",
+  "src": {
+   "title": "Wikipedia: Athletics at the 1904 Summer Olympics – Men's marathon",
+   "url": "https://en.wikipedia.org/wiki/Athletics_at_the_1904_Summer_Olympics_%E2%80%93_Men%27s_marathon"
+  }
+ },
+ {
   "id": "2026-11-29-linear-b",
   "date": "2026-11-29",
   "n": 1,
