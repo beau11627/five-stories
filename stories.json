@@ -1,5 +1,122 @@
 [
  {
+  "id": "2026-12-01-garbo",
+  "date": "2026-12-01",
+  "n": 1,
+  "cat": "spies",
+  "label": "Spies",
+  "kind": "From history",
+  "title": "The spy who invented 27 agents and won D-Day's biggest bluff",
+  "hook": "Britain turned him away three times. So he became a German spy, made up an entire network of agents, and fed Hitler the lie that kept two armored divisions away from Normandy.",
+  "body": [
+   "In early 1941, a Barcelona man named Juan Pujol García walked into the British Embassy in Madrid and offered to spy for Britain. He had no training, no contacts and no particular qualifications. He had run a cinema, studied at a poultry school and survived the Spanish Civil War by deserting from one side to the other, coming out of it with a deep dislike of both fascism and communism. The British were not interested. He came back. They said no again. A third try got the same answer.",
+   "So Pujol tried the other door. He invented a persona, a fanatically pro-Nazi Spanish official who could travel to London, and talked his way into a fake diplomatic passport. The German intelligence service, the Abwehr, took him on in Madrid, gave him invisible ink, a codebook and £600 in expenses, and told him to go to Britain and recruit agents there.",
+   "He never went. He settled near Lisbon and wrote his \"reports from Britain\" out of tourist guidebooks, railway timetables, library reference books, magazines and cinema newsreels. He made howlers no Briton would make: one of his imaginary contacts in Glasgow would \"do anything for a litre of wine,\" a line that got both Scottish drinking habits and British units wrong. Unable to cope with pre-decimal money, he simply listed his expenses item by item. The Germans believed every word. When he reported a convoy that did not exist, the German navy spent real effort hunting it, and British codebreakers reading German traffic started a full-scale hunt for this mysterious spy.",
+   "Once the British realized who he was, they finally said yes. In April 1942 he was brought to London and paired with Tomás Harris, a Spanish-speaking MI5 officer. His first case officer, who spoke no Spanish, gave him the codename Garbo, after the film star, calling him the best actor in the world. Together Pujol and Harris built a fictional spy ring that grew to 27 agents, all paid for by Germany and none of them real. There was a Swiss businessman whose \"widow\" collected a German pension after his invented death, a Venezuelan pair, an ex-seaman, and a Liverpool agent who conveniently fell ill and died when a report was missed. They wrote 315 long letters, averaging about 2,000 words each, and the Germans grew so swamped they stopped bothering to recruit anyone else in Britain.",
+   "The payoff came with the invasion of France. In the months before D-Day, Garbo sent more than 500 radio messages, building up an imaginary army under General Patton aimed at the Pas de Calais. On the night of June 5, the plan was for him to warn the Germans that landings were coming, shortly before they began, when it was too late to help. The German radio operator did not answer his 3 a.m. call until 8 a.m., which let Garbo play the wounded loyalist, protesting that he could not accept such negligence.",
+   "Three days later he sent the message that mattered most. Normandy, he insisted, was a diversion; the main blow was still coming at Calais. The report went up to Hitler's high command. German records show the high command kept two armored and nineteen infantry divisions waiting at Calais through July and August, for an attack that never came.",
+   "Germany awarded him the Iron Cross, presented over the radio. Britain gave him an MBE. Afraid of revenge after the war, he faked his own death from malaria in Angola in 1949 and vanished to Venezuela to run a bookshop. A historian finally tracked him down in 1984, and that June, forty years on, he walked the Normandy beaches."
+  ],
+  "why": "Garbo shows how deception works best: not by inventing a convincing lie from scratch, but by building years of trust first, then spending it all on one decisive moment.",
+  "src": {
+   "title": "Wikipedia: Juan Pujol García",
+   "url": "https://en.wikipedia.org/wiki/Juan_Pujol_Garc%C3%ADa"
+  }
+ },
+ {
+  "id": "2026-12-01-forger",
+  "date": "2026-12-01",
+  "n": 2,
+  "cat": "art",
+  "label": "Art",
+  "kind": "From history",
+  "title": "The forger who had to prove his fakes to escape a traitor's fate",
+  "hook": "In 1945, a Dutch painter faced possible execution for selling a national treasure to Hermann Göring. His defense: it wasn't a Vermeer at all. He had painted it himself.",
+  "body": [
+   "Han van Meegeren grew up with a father who made him write, a hundred times over, that he knew nothing and was capable of nothing. He became a painter anyway, and for a while a successful one. He won a gold medal as a student in Delft, sold popular pictures, and admired the Dutch Golden Age masters, above all Johannes Vermeer. But by the late 1920s the critics had decided he was a skilled copyist with, as one put it, every virtue except originality. He fired back in print, attacking modern art. Whether wounded pride or simple love of money drove what came next is still argued.",
+   "From 1932, in a villa in the south of France, he spent about six years working out how to make a new painting look three centuries old. He bought genuine 17th-century paintings to paint over. He ground his own pigments from materials Vermeer could have used, such as lapis lazuli and white lead, and painted with badger-hair brushes. The hard problem was the paint itself, because centuries-old oil paint is rock hard and fresh paint is not. His answer was a modern plastic, Bakelite, mixed into the paint to harden it. He baked each finished picture at around 100 to 120 degrees Celsius to set it, rolled it over a cylinder to crack the surface like old varnish, and washed India ink into the cracks so they looked full of centuries of dirt.",
+   "Rather than copy a known Vermeer, he painted one that might plausibly have existed: a religious scene, The Supper at Emmaus, modeled loosely on a Caravaggio. In 1937 the eminent art historian Abraham Bredius announced it in The Burlington Magazine as the masterpiece of Vermeer. A society of art patrons bought it for 520,000 guilders and gave it to a museum in Rotterdam. Van Meegeren bought a twelve-bedroom estate in Nice.",
+   "He kept going, and during the German occupation one of his fakes, Christ with the Adulteress, reached Hermann Göring, who traded 137 looted paintings for it. Göring hid it with the rest of his hoard in an Austrian salt mine, where Allied soldiers found it in May 1945.",
+   "Investigators traced the sale back to van Meegeren, and on May 29, 1945, he was arrested for aiding the enemy. Selling Dutch cultural treasure to the Nazis was a grave charge, and he faced a possible death sentence. So he confessed to something smaller: the painting in Göring's hands was not a Vermeer, he said, but a van Meegeren. When nobody believed him, he offered to prove it. From July to December 1945, watched by reporters and court-appointed witnesses, he painted a new \"Vermeer,\" Jesus among the Doctors.",
+   "Scientists confirmed the story, finding Bakelite in the paint and ink in the cracks. The collaboration charge was dropped. At his 1947 trial he was convicted only of forgery and fraud and sentenced to one year. The public loved it: the man who had swindled Göring ranked, in one poll that year, as the second most popular person in the Netherlands, behind only the prime minister. He suffered a heart attack on the last day he could appeal, then a second one, and died on December 30, 1947.",
+   "His own verdict on his career was bleak: his triumph as a counterfeiter, he said, was his defeat as an artist."
+  ],
+  "why": "The case changed how museums judge art, shifting authority from experts' eyes toward lab chemistry, and it remains a classic lesson in how expectations can make experts see what they hope to see.",
+  "src": {
+   "title": "Wikipedia: Han van Meegeren",
+   "url": "https://en.wikipedia.org/wiki/Han_van_Meegeren"
+  }
+ },
+ {
+  "id": "2026-12-01-khipu-hair",
+  "date": "2026-12-01",
+  "n": 3,
+  "cat": "world",
+  "label": "World & culture",
+  "kind": "Recent · 2025",
+  "title": "A lock of hair rewrites who could \"write\" in the Inka Empire",
+  "hook": "The Inka recorded their empire in knotted strings, and historians assumed only elite officials made them. Then researchers tested the hair one maker had woven into a khipu, and found the diet of an ordinary commoner.",
+  "body": [
+   "Picture a thick cord, like a belt, with dozens of thinner colored strings hanging from it like the fringe on a scarf. Each hanging string carries knots of different kinds at different heights. To an outsider it looks like decoration. To a trained reader in the Inka Empire it was a record, of numbers, of tribute, perhaps of stories. This device is called a khipu, and the Inka kept the records of a vast empire this way, in knots rather than an alphabet.",
+   "Who could read and make these strings? Most of what historians knew came from Spanish chroniclers writing after the conquest, and they gave the impression that khipus were the work of a small group of high-ranking bureaucrats. The Inka Empire is often held up as the great exception to the rule that empires need writing; one researcher has argued that khipus simply get overlooked as a form of writing.",
+   "Then the University of St Andrews in Scotland acquired a khipu from southern Peru. Radiocarbon dating placed it around the year 1498, at the height of the Inka Empire, a few decades before the Spanish arrived. Its main cord was dark brown, and Sabine Hyland, the lead researcher, first assumed it was spun from llama or alpaca fiber. Her colleague Kit Lee looked more closely and identified it as human hair. Some strands were about three feet long, which means years of growth. A Harvard khipu specialist not involved in the work said he knew of no other Inka-era khipu whose main cord is made entirely of human hair. The team links this to a known practice: makers sometimes \"signed\" a khipu with a lock of their own hair.",
+   "Hair is a slow-growing diary. As it grows, it locks in chemical traces of what a person eats and drinks, and of where they live. Different foods carry slightly different mixes of the variant forms, or isotopes, of carbon and nitrogen, so by sampling each end of a long strand the team could reconstruct this person's diet over years. The water a person drinks also carries a signature of altitude, recorded in isotopes of hydrogen and oxygen.",
+   "The results pointed to someone living between about 2,400 and 2,800 meters up in the Andes and eating mostly beans and other legumes, grains and root crops. What was missing mattered most. In the Inka world, diet tracked status: elites ate plenty of meat and drank large amounts of maize beer, which Hyland says was nearly impossible for them to avoid. This person's hair showed no sign of either. By the evidence of their own body, the maker of this record was a commoner.",
+   "The study, published in August 2025 in the journal Science Advances, suggests that the ability to make and read khipus was more widespread and inclusive than the Spanish accounts implied. The researchers argue it likely included women too, since women made most Inka textiles, and one early colonial writer described older women keeping track of everything on their khipus. Lee notes it may also connect Inka khipus to the knotted records ordinary villagers kept in the Andes centuries later, a link that she admits is controversial. A Harvard specialist said the finding should send researchers back to re-examine museum khipus."
+  ],
+  "why": "Who counts as literate shapes how we judge whole civilizations; a single strand of hair suggests Inka record-keeping reached far beyond the palace, and that many other khipus may hold their makers' identities in their fibers.",
+  "src": {
+   "title": "University of St Andrews",
+   "url": "https://news.st-andrews.ac.uk/archive/ancient-khipu-string-writing-discovery-upends-history-of-inka-literacy/"
+  }
+ },
+ {
+  "id": "2026-12-01-alphaevolve",
+  "date": "2026-12-01",
+  "n": 4,
+  "cat": "ai",
+  "label": "AI",
+  "kind": "Recent · 2025",
+  "title": "An AI broke a 56-year math record. Humans answered in a month.",
+  "hook": "Since 1969, no one had found a faster way to multiply two small grids of numbers in a certain setting. In 2025 an AI found one, and within weeks three mathematicians had made its trick work without imaginary numbers.",
+  "body": [
+   "Imagine two 4-by-4 grids of numbers, like two small spreadsheets, and you want to combine them in the standard way mathematicians call matrix multiplication: each entry of the answer comes from pairing a row of the first grid with a column of the second, multiplying matching numbers and adding them up. Done the schoolbook way, that takes 64 separate multiplications. Additions are cheap for a computer; multiplications are the expensive part, and since computers multiply enormous grids all day, from graphics to training AI, shaving off even one multiplication in a small case can matter when it is repeated across giant problems.",
+   "In 1969 the mathematician Volker Strassen showed that the schoolbook way is not the best. He found a clever recipe for 2-by-2 grids that uses fewer multiplications by combining numbers before multiplying them. Applying his recipe twice, to a 4-by-4 grid split into 2-by-2 blocks, gets the job done in 49 multiplications. For more than half a century, when the numbers involved could be complex numbers (numbers that include the square root of negative one), nobody had beaten 49.",
+   "In May 2025, Google DeepMind announced AlphaEvolve, an AI system built to invent algorithms. It works a bit like breeding plants. Gemini language models write and rewrite pieces of computer code. An automatic checker scores each new version against a precise, measurable goal. The best-scoring programs are kept and used as parents for the next round of edits, and the cycle repeats, an approach borrowed from evolution. The key requirement is a problem whose answers can be checked automatically, so the system cannot fool itself.",
+   "Among its results was a recipe for multiplying 4-by-4 complex grids using 48 multiplications, the first improvement in this setting in 56 years. DeepMind also pointed the system at more than 50 open problems in mathematics; it matched the best known answers about 75 percent of the time and improved on them in about 20 percent, including a new record in an eleven-dimensional sphere-packing puzzle. Closer to home, a scheduling rule it found for Google's data centers has been recovering, on average, 0.7 percent of the company's worldwide computing power, and it sped up part of the training of the very Gemini models that power it.",
+   "The human response was fast. AlphaEvolve's 48-step recipe relied on complex numbers, which are clumsier for computers to handle than ordinary fractions. In June 2025, researchers Jean-Guillaume Dumas, Clément Pernet and Alexandre Sedoglavic posted a paper giving a 48-multiplication method that uses only rational numbers, the everyday fractions. It works in almost every number system mathematicians care about, with one technical exception, and they used the same idea to tidy up another of AlphaEvolve's results.",
+   "So the record was a relay rather than a solo: a machine searched a vast space of possible recipes and found a door no one had opened in decades, and people quickly walked through it, understood it and made it simpler."
+  ],
+  "why": "AI systems that propose verifiable discoveries, which humans then check, refine and generalize, may be a preview of how much of mathematics and computer science gets done in the coming years.",
+  "src": {
+   "title": "Google DeepMind",
+   "url": "https://deepmind.google/discover/blog/alphaevolve-a-gemini-powered-coding-agent-for-designing-advanced-algorithms/"
+  }
+ },
+ {
+  "id": "2026-12-01-moniac",
+  "date": "2026-12-01",
+  "n": 5,
+  "cat": "econ",
+  "label": "Economics",
+  "kind": "From history",
+  "title": "The student who built Britain's economy out of water and pipes",
+  "hook": "In 1949 a New Zealand student rebuilt a national economy in his landlady's garage, using colored water for money and spare parts from wartime bombers. It worked so well that central banks bought copies.",
+  "body": [
+   "Economics lectures are full of words like \"flows,\" \"leakages\" and \"injections,\" and students nod along without quite seeing anything move. Bill Phillips, a student from New Zealand at the London School of Economics, took the words literally. If money flows through an economy, he reasoned, why not build an economy that money visibly flows through?",
+   "Over one summer in 1949, he did exactly that in his landlady's garage in Croydon, south of London. He scrounged materials, including war-surplus parts from Lancaster bombers. A friend, Walter Newlyn, a junior academic at Leeds University who had studied with him at the LSE, served as his assistant, sanding and gluing clear plastic and contributing his own economics. Newlyn even persuaded his department head at Leeds to advance £100 toward the prototype. The whole machine cost about £400.",
+   "The result stood about two meters tall: a wooden board covered in transparent tanks and tubes, with colored water standing in for money. At the top sat the treasury tank. Opening a tap let water drain down into tanks for public spending on things like health and education. Pumps lifted water back up to the treasury to represent taxes, so raising taxes meant pumping faster. Savings drained water out of the main stream of spending, while investment poured it back in. Imports were water draining away to the outside world; exports were water flowing in. A special tank filled up when people saved more than businesses invested, and ran dry when the reverse went on too long.",
+   "The machine even had a nervous system of sorts. Floats, counterweights, electrodes and cords switched pumps and drains on and off as water levels changed, so a change in one place rippled through the rest. Users set valves to choose a tax rate or an investment rate, then watched: in a viable economy the levels settled into balance, and the results could be read off scales or traced by a plotter. Phillips and Newlyn found they could calibrate it to within about 2 percent accuracy. It had been built as a teaching aid, yet it turned out to be a working economic simulator, a computer that ran on water.",
+   "When Phillips demonstrated it to leading economists at the LSE, it was so well received that he was offered a teaching job there. Somewhere between twelve and fourteen machines were eventually built. The prototype went to Leeds; others went to British universities, Harvard Business School, Melbourne, Istanbul and Rotterdam, where the city gave one to its university as an anniversary present. The Ford Motor Company and the Central Bank of Guatemala are believed to have bought one each.",
+   "Several machines survive. One stands in London's Science Museum. Cambridge keeps one in working order and runs demonstrations, and the Reserve Bank of New Zealand restored another, which was shown at the 2003 Venice Biennale, the international art exhibition, where a plumbing model of the economy took its place among the artworks."
+  ],
+  "why": "The Phillips Machine is an early example of a model you can watch, a reminder that the best way to understand a complex system, whether an economy or an algorithm, is often to build a physical version and see what happens when you turn the dials.",
+  "src": {
+   "title": "Wikipedia: Phillips Machine",
+   "url": "https://en.wikipedia.org/wiki/Phillips_Machine"
+  }
+ },
+ {
   "id": "2026-11-30-bogong-stars",
   "date": "2026-11-30",
   "n": 1,
