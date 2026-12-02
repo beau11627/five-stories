@@ -1,5 +1,125 @@
 [
  {
+  "id": "2026-12-02-citicorp",
+  "date": "2026-12-02",
+  "n": 1,
+  "cat": "eng",
+  "label": "Engineering",
+  "kind": "From history",
+  "title": "The skyscraper that was quietly fixed before a hurricane could topple it",
+  "hook": "In 1978, a question from a student led the engineer of a brand-new Manhattan tower to a terrifying discovery: a strong enough storm could knock it down. What followed was a secret repair job carried out at night while people worked inside.",
+  "body": [
+   "Picture a table with its legs moved from the corners to the middle of each side. It still stands, but it behaves differently when you push on a corner. That was roughly the shape of Citicorp Center, a 59-story tower finished in Manhattan in 1977. Its architect, Hugh Stubbins, and its structural engineer, William LeMessurier, set the building on four giant stilts at the midpoint of each side so that it could hang out over a church, St. Peter's, and a public plaza on the corner of the block.",
+   "To keep such an unusual tower stiff, LeMessurier hid a system of diagonal braces, stacked V-shaped chevrons, inside its walls. On the roof sat a tuned mass damper: a concrete block of roughly 410 tons riding on springs and oil, which slides against the building's sway the way a person shifts their weight on a rocking boat. It made the tower more comfortable, but it ran on electricity and was never meant as a safety device.",
+   "In 1978 an undergraduate architecture student named Diane Hartley was writing a thesis on the building. She worked through how it would handle \"quartering\" winds, the ones that hit a building on the diagonal, at its corners, rather than square onto a face, and concluded the tower was especially vulnerable to them. She called LeMessurier's firm with her questions and spoke with a junior staff member. In LeMessurier's later telling, a student had phoned to say the building could blow over.",
+   "LeMessurier rechecked his own work and did not like what he found. Diagonal winds put extra stress on the bracing. Worse, at a 1974 meeting the welded joints in his design had been swapped for cheaper bolted ones, and the braces had been classified in a way that exempted them from an extra safety margin. Wind tunnel numbers suggested that the weakest joint, on the 30th floor, could fail in a storm that strikes New York about once every 16 years. With the damper running, that stretched to about once every 55 years, but only if the power stayed on during the storm.",
+   "He told the architect, then the bank's top executives, and Citicorp agreed to fix it. Welders put heavy steel plates over more than 200 bolted joints, working through the night and stopping at daybreak as the office workers came back in. Behind the scenes, the team arranged a plan with the police to evacuate a 10-block area, lined up 2,500 Red Cross volunteers, and had three weather services watching storms around the clock.",
+   "In early September 1978, Hurricane Ella came up the East Coast toward New York, then turned out to sea. The welding was finished in October, and the tower could then survive a far rarer storm, even without its damper. A bank press release spoke vaguely of new wind data, and a newspaper strike in the city meant almost nobody looked closer. The public did not learn the real story until 1995, when writer Joe Morgenstern, who had overheard it at a party, published it in The New Yorker.",
+   "Hartley herself did not know her questions had triggered anything until she saw a BBC documentary about the crisis and recognized herself as the unnamed student. The building, now called 601 Lexington, still stands."
+  ],
+  "why": "Engineering ethics courses still teach this case as a model of an expert admitting a mistake and fixing it fast. It also shows how much safety can hinge on one person bothering to check the corner case.",
+  "src": {
+   "title": "99% Invisible: Structural Integrity",
+   "url": "https://99percentinvisible.org/episode/structural-integrity/"
+  }
+ },
+ {
+  "id": "2026-12-02-greenland-seiche",
+  "date": "2026-12-02",
+  "n": 2,
+  "cat": "earth",
+  "label": "Earth science",
+  "kind": "Recent · 2025",
+  "title": "The nine-day hum that rang the whole planet like a bell",
+  "hook": "In September 2023, seismometers around the world picked up a strange pulse repeating every 92 seconds for nine days. The source turned out to be a wave trapped in a remote Greenland fjord, and a new satellite finally caught it in the act.",
+  "body": [
+   "Push a bathtub of water once and it sloshes from end to end, again and again, long after your hand is gone. Scientists call that kind of trapped back-and-forth wave a seiche (pronounced \"saysh\"). Normally a seiche fades quickly unless wind keeps feeding it. In September 2023, a seiche in East Greenland refused to die, and it was big enough to be felt on the other side of the world.",
+   "It began on 16 September 2023, when seismometers across the globe started recording a low hum. It was not the sharp jolt of an earthquake but a steady pulse that repeated about every 92 seconds and went on for nine days. About a month later, a second, similar signal showed up and lasted roughly a week. No one knew what it was.",
+   "Researchers worked backward using satellite images and found fresh scars on the slopes of Dickson Fjord, a remote and uninhabited inlet in East Greenland. Millions of cubic meters of rock and ice had crashed into the water, setting off a tsunami estimated at around 200 meters (650 feet) high. Studies linked the landslides to warming at a glacier below the slope. The fjord's shape, irregular, with steep parallel walls, kept the tsunami from escaping to the open sea. Instead it settled into a giant seiche, sloshing from wall to wall and gently rocking the Earth's crust with each swing.",
+   "That explanation came from two independent teams whose computer models showed the fjord could hold such a wave. But nobody had actually seen it. A Danish military ship reached the area about three days into the event and noticed nothing, because by then the wave was too small to spot from a boat.",
+   "The missing evidence came from space. SWOT, an international satellite launched in December 2022, had finished calibrating only two months before the landslide. Ordinary radar satellites measure sea height along a thin line directly beneath them. SWOT instead carries two antennas on a 10-meter boom and maps water height across a strip about 50 kilometers wide, so it can see whether a water surface is tilted.",
+   "Thomas Monahan, a doctoral student at the University of Oxford, led a study published in Nature Communications in June 2025 that pulled four SWOT passes over the fjord. The images showed the water surface tilted across the channel, with height differences of up to 2 meters, and the tilt flipped direction from one pass to another: the signature of water sloshing side to side. Neither winds from a local weather station nor the tides could explain it, while the size of the tilt matched what the seismic signal predicted. The team also tied the satellite snapshots to tiny ground movements recorded thousands of kilometers away to fill the gaps between passes.",
+   "\"Climate change is giving rise to new, unseen extremes,\" Monahan said. The hum that puzzled seismologists turned out to be a warning bell from one of the fastest-changing corners of the planet."
+  ],
+  "why": "As polar slopes and glaciers change, landslide tsunamis in remote fjords may become more common, and they can threaten ships and coastal towns. Satellites like SWOT give scientists a new way to watch extreme waves where no one is there to see them.",
+  "src": {
+   "title": "University of Oxford: First direct observation of trapped waves that shook the world",
+   "url": "https://www.ox.ac.uk/news/2025-06-03-first-direct-observation-trapped-waves-shook-world"
+  }
+ },
+ {
+  "id": "2026-12-02-hokulea",
+  "date": "2026-12-02",
+  "n": 3,
+  "cat": "world",
+  "label": "World & culture",
+  "kind": "From history",
+  "title": "The canoe that sailed 2,500 miles to settle an argument",
+  "hook": "Some scholars insisted the Polynesians had found their islands by accident, drifting off course. In 1976 a crew in a replica double-hulled canoe, steered by a navigator who used no instruments at all, set out from Hawai'i to prove otherwise.",
+  "body": [
+   "Imagine being dropped in the middle of the Pacific with no compass, no map and no clock, and being told to find an island a few miles wide some 2,500 miles away. For centuries Polynesian voyagers did something like that routinely. Yet by the twentieth century some scholars doubted it was possible. The historian Andrew Sharp revived an older idea that the Pacific islands had been settled by accident, by canoes blown off course and drifting until they happened to bump into land.",
+   "Artist Herb Kane had a different dream: to rebuild one of the great double-hulled voyaging canoes his ancestors had used, a kind of vessel that had vanished from Hawai'i more than 600 years earlier. With anthropologist Ben Finney, sailor Tommy Holmes and others, he founded the Polynesian Voyaging Society, and between 1973 and 1975 they built Hōkūle'a. The plan was to sail her to Tahiti, using only traditional methods, and see whether a deliberate voyage was possible.",
+   "There was one big problem. No Hawaiian still knew how to navigate that way. So the crew turned to Mau Piailug, a master navigator from Satawal, a tiny atoll in Micronesia where long-distance wayfinding had survived. He read the rising and setting points of stars, the sun and moon, and the shape of ocean swells, and kept a constant mental tally of speed and direction. The route was new to him, so before leaving he rehearsed the changing southern sky at a planetarium in Honolulu.",
+   "Hōkūle'a left Maui on 1 May 1976. The challenge was harder than it sounds: Tahiti lies far to the south and also some 500 miles east, while the winds and currents push west, so the canoe had to fight eastward the whole way. South of the equator the North Star disappeared, and Mau steered by other stars, including Antares, which Polynesians called the Fishhook of Maui. A long, frustrating stretch in the windless Doldrums wore down the crew, many of whom were surfers and paddlers rather than ocean sailors. Tempers frayed. Some crew saw the voyage as a scientific experiment, others as an emotional act of cultural reawakening, and the tension built.",
+   "On day 31, Mau's prediction from the day before came true: the atoll of Mataiva appeared on the horizon, less than 200 miles north of Tahiti. On 4 June the canoe sailed into Papeete. The governor declared a public holiday, and more than 17,000 people, over half the island's population, crowded the harbor. So many children scrambled aboard that the stern began to sink.",
+   "The triumph had a bitter edge. The crew's conflict turned physical after landfall, and Mau flew home to Micronesia. In 1978 Hōkūle'a capsized off Moloka'i, and the celebrated surfer and lifeguard Eddie Aikau was lost at sea paddling for help. But Mau came back to teach, and in 1980 his student Nainoa Thompson navigated the round trip to Tahiti himself, without instruments, something no Hawaiian had done in centuries.",
+   "Hōkūle'a has since sailed to New Zealand, Rapa Nui and, from 2013 to 2019, around the world."
+  ],
+  "why": "The voyage turned a scholarly debate into a demonstration and became a symbol of Hawaiian cultural revival and restored pride in traditional navigation. 2026 marked the 50th anniversary of that first voyage.",
+  "src": {
+   "title": "Hōkūle'a archive: 1976 Hawai'i to Tahiti and Back",
+   "url": "https://archive.hokulea.com/holokai/1976/ben_finney.html"
+  }
+ },
+ {
+  "id": "2026-12-02-florence-price",
+  "date": "2026-12-02",
+  "n": 4,
+  "cat": "music",
+  "label": "Music",
+  "kind": "From history",
+  "title": "The lost symphonies hiding in an abandoned Illinois house",
+  "hook": "In 1933 Florence Price became the first Black woman to have a symphony played by a major American orchestra. After her death her music nearly vanished, until a couple renovating a vandalized house in 2009 found stacks of her handwritten scores.",
+  "body": [
+   "In 2009, Vicki and Darrell Gatwood began fixing up a dilapidated house in St. Anne, Illinois. Vandals had been through it, and much of it was ruined by water. But in one corner that had stayed dry, they found piles of old papers: handwritten music, letters and fragments of a diary. Many of them carried the same name, Florence Price. The house had once been her summer home.",
+   "Florence Beatrice Smith was born in Little Rock, Arkansas, in 1887, into a segregated South. She enrolled in 1903 at the New England Conservatory in Boston, one of the few top music schools that admitted Black students. She went home to Arkansas, married a lawyer, raised children and taught music. Rising racial violence and an abusive marriage eventually pushed her north, and in 1927 she moved with her family to Chicago, where she later divorced.",
+   "Chicago opened doors. Price began writing symphonies in 1931, and in 1933 the conductor Frederick Stock and the Chicago Symphony Orchestra performed her Symphony in E minor. No major American orchestra had played a symphony by a Black woman before. Eleanor Roosevelt later praised Price's Third Symphony in her newspaper column, and in 1939, when Marian Anderson sang to a huge crowd at the Lincoln Memorial, one of the songs was Price's arrangement of a spiritual.",
+   "Yet the wider classical world mostly looked away. Serge Koussevitzky, the powerful conductor of the Boston Symphony, ignored her repeated requests to look at her scores. To pay the bills she wrote popular songs and short piano pieces and played organ in movie theaters. She was still composing near the end; her Second Violin Concerto dates from 1952. She died suddenly in 1953.",
+   "Her unpublished manuscripts went to her daughter, who had few connections in the music business. After the daughter died in 1975, the scores were presumed lost. For decades Price was remembered mostly as a footnote.",
+   "The Gatwoods contacted the University of Arkansas, which already held some of her papers. Archivists traveled to Illinois and found that Price's piano had been stolen from the house, but the papers could be saved. Among them were dozens of scores thought to be gone for good, including two violin concertos and her Fourth Symphony. Violinist Er-Gene Kahng premiered the Second Violin Concerto at the University of Arkansas and recorded both concertos. The Fourth Symphony got its premiere with the Fort Smith Symphony in 2018. In a final turn, the Arkansas State Music Teachers Association, which had once refused to admit Price because of her race, honored her posthumously.",
+   "Her First and Third Symphonies have been published and recorded, and a project has set out to record all four. A career that was nearly erased is being heard again."
+  ],
+  "why": "Price's story shows how much of history's art depends on luck: who keeps the papers, and whether anyone opens the box. It also raises a quieter question about how many other composers were never given the stage at all.",
+  "src": {
+   "title": "UA Little Rock Public Radio (KUAR): After lost scores are found in abandoned house",
+   "url": "https://www.ualrpublicradio.org/local-regional-news/2018-05-04/after-lost-scores-are-found-in-abandoned-house-musicians-give-life-to-florence-prices-music"
+  }
+ },
+ {
+  "id": "2026-12-02-stone-age-stews",
+  "date": "2026-12-02",
+  "n": 5,
+  "cat": "food",
+  "label": "Food",
+  "kind": "Recent · 2026",
+  "title": "Burnt crumbs in 7,000-year-old pots reveal Stone Age recipes",
+  "hook": "We picture prehistoric hunter-gatherers living on fish and meat roasted over a fire. Scraps of scorched food stuck inside their cooking pots tell a different story: berries, greens and grasses, combined into dishes that varied from region to region.",
+  "body": [
+   "Anyone who has forgotten a pot of soup on the stove knows the black crust it leaves behind. Archaeologists call that layer a foodcrust, and it turns out to be one of the best records of what people actually ate thousands of years ago. A team led by archaeobotanist Lara González Carretero of the University of York has been reading those crusts, and in March 2026 they reported what they found in the journal PLOS One.",
+   "The pots came from hunter-gatherer-fishers, people who lived by foraging, hunting and fishing rather than farming, across northern and eastern Europe between roughly 6000 and 3000 BC. The team studied 85 pieces of pottery from 13 sites stretching from modern Denmark to the Ivanovo region of eastern Russia. Many of the sites sat near seas, lagoons, rivers and lakes.",
+   "The usual way to study ancient pot residue is chemical: scientists extract the fats soaked into the clay and match them to their sources. That method is good at spotting fish, shellfish, deer fat and dairy, and those all showed up here. But plants leave few fats behind, so they tend to be invisible. That gap had helped feed a picture of these people as eaters of fish and meat.",
+   "So the team also looked at the crusts under powerful microscopes, including electron microscopes, searching for the cell walls of plants, which have distinctive shapes. On 58 of the 85 pieces, they found plant remains: grasses, leaves, legumes, seeds and berries. Among them were goosefoot and beet, and the berries of guelder rose, a shrub whose fruit is mildly toxic if eaten raw.",
+   "The ingredients were not random. Near the border between Ukraine and Russia, cooks often paired freshwater fish with wild grass. Farther east, in central Russia, they combined amaranth with fish. In Denmark, people seemed to favor amaranth flowers. To check their reading, the researchers cooked replica dishes, such as carp with guelder rose berries and goosefoot with beet, in clay pots over an open fire and compared the crusts with the ancient ones. González Carretero noted that guelder rose berries stay bitter when cooked alone but turn sweeter when cooked with fish.",
+   "\"We found that hunter-gatherer-fishers were not living on fish alone,\" the authors wrote. Co-author Oliver Craig said these people were \"remarkably selective\" about what went into the pot. Guelder rose berries, notably, are still part of food traditions in Poland, Ukraine and Russia today, which hints at a culinary thread thousands of years long.",
+   "Not everyone was surprised by the variety. Mark Robinson, an archaeologist at the University of Exeter who was not involved, called the idea that Stone Age people relied mainly on hunting \"fundamentally wrong,\" while noting how little is still known about how foods were combined into meals. Another outside archaeologist suggested that cooking dishes like these may even have helped drive the spread of pottery in the first place."
+  ],
+  "why": "Plant foods rarely survive, so they are easy to leave out of the story of early humans. Better tools are revealing that cuisine, with local tastes and deliberate combinations, is far older than farming.",
+  "src": {
+   "title": "Smithsonian Magazine",
+   "url": "https://www.smithsonianmag.com/smart-news/scientists-discover-microscopic-traces-of-leaves-seeds-and-toxic-berries-on-pots-used-by-stone-age-cooks-thousands-of-years-ago-180988325/"
+  }
+ },
+ {
   "id": "2026-12-01-garbo",
   "date": "2026-12-01",
   "n": 1,
