@@ -1,5 +1,124 @@
 [
  {
+  "id": "2026-12-03-patterson",
+  "date": "2026-12-03",
+  "n": 1,
+  "cat": "sci",
+  "label": "Science",
+  "kind": "From history",
+  "title": "The chemist who dated the Earth and found poison everywhere",
+  "hook": "Clair Patterson set out to learn how old the Earth is. To get the answer he had to scrub lead out of his lab, and discovered it had already gotten into everything, including us.",
+  "body": [
+   "Imagine trying to time an hourglass while someone keeps sprinkling extra sand into the bottom bulb. Every reading comes out wrong, and always in the same direction. That was the problem facing a young chemist named Clair Patterson at the University of Chicago in the late 1940s. He was trying to read one of nature's slowest clocks, and something kept adding grains.",
+   "The clock was uranium. Over immense spans of time, uranium atoms break down, step by step, into lead. Measure how much of each a rock contains and you can work out how long its clock has been running. Patterson, a graduate student under the geochemist Harrison Brown, was assigned the lead half of the job on tiny zircon crystals, while his colleague George Tilton measured the uranium. But Patterson's lead numbers kept coming out too high.",
+   "He eventually realized the extra lead was not coming from the rocks. It was coming from the lab itself: the equipment, the chemicals, the air, even his own hair. When he and Brown moved to Caltech in Pasadena in the early 1950s, Patterson built a laboratory from scratch designed to keep lead out. He scrubbed his apparatus with acid and distilled his own chemicals, and he is often credited with creating one of the first clean rooms in science.",
+   "Then he turned to a rock from space, a piece of the Canyon Diablo iron meteorite. Lead comes in several isotopes, versions of the same element that differ slightly in weight, and their proportions carry the clock's history. Using the meteorite's lead and a mass spectrometer, a machine that sorts atoms by weight, at Argonne National Laboratory, Patterson calculated that the Earth and the solar system are about 4.55 billion years old, give or take 70 million years. His 1956 paper replaced an earlier estimate of about 3.3 billion years, and his figure has stood largely unchallenged ever since.",
+   "That could have been the triumph of a career. Instead it was the start of a fight. Having learned how hard it was to keep lead out of a single room, Patterson began asking how much lead was in the world at large. In the oceans, he found that lead from human activity was arriving at more than 100 times the rate rivers delivered naturally. Ice cores from Camp Century in Greenland and from Antarctica showed lead in the air climbing after tetraethyl lead was added to gasoline. Modern human bones, he reported, held 700 to 1,200 times more lead than 1,600-year-old skeletons from Peru.",
+   "His 1965 paper on contaminated and natural lead environments put him on a collision course with industry. Robert Kehoe, a scientist employed by the Ethyl Corporation, opposed his findings. Patterson argued that the common lead levels everyone called \"normal\" should instead be called \"typical,\" because common is not the same as harmless. It cost him. Research bodies including the US Public Health Service refused him contracts, and in 1971 he was left off a National Research Council panel on atmospheric lead despite being a leading expert on it.",
+   "He kept going. Starting with the 1975 model year, new US cars required unleaded gasoline to protect their catalytic converters, and Patterson's advocacy helped push lead out of standard gasoline by 1986. Leaded fuel for cars was fully banned in the US on January 1, 1996. Patterson did not quite see it; he died on December 5, 1995. By the late 1990s, Americans' blood lead levels had fallen by up to 80 percent."
+  ],
+  "why": "Patterson's story shows how obsessive attention to contamination, the hidden bias in every measurement, can expose a problem nobody was looking for. One stubborn scientist's data helped lower the lead in nearly every American's blood.",
+  "src": {
+   "title": "Wikipedia: Clair Patterson",
+   "url": "https://en.wikipedia.org/wiki/Clair_Patterson"
+  }
+ },
+ {
+  "id": "2026-12-03-amur-falcons",
+  "date": "2026-12-03",
+  "n": 2,
+  "cat": "wild",
+  "label": "Wildlife",
+  "kind": "Recent · 2025–26",
+  "title": "Three tagged falcons, one ocean, and nowhere to land",
+  "hook": "Scientists in India fitted satellite trackers to three Amur falcons. Within a week the birds had crossed the Arabian Sea nonstop to Somalia, and this October two of them came back, nearly 20,000 kilometers later.",
+  "body": [
+   "Picture a bird that cannot swim, cannot float and cannot rest on water setting out across roughly 3,000 kilometers of open sea. If it tires, there is nowhere to stop. That is the gamble Amur falcons take every autumn, and in November 2025 scientists got to follow it almost in real time.",
+   "On November 11, 2025, researchers from the Wildlife Institute of India fitted satellite transmitters to three falcons at the Chiuluan roosting site in Tamenglong district, in the northeastern Indian state of Manipur. Each got a name: Apapang, an adult male; Alang, a young female; and Ahu, an adult female. The tracking project is led by Dr. Suresh of the institute.",
+   "Amur falcons breed in northeastern China and the Russian Far East, and spend the southern summer in Botswana, Zimbabwe and South Africa. Northeast India is the filling station in between. The falcons arrive just as termites pour out of the ground in a mass emergence, and the birds gorge on them. That fat has to carry them over water where there is no food, no fresh water and, for a land bird, no place to rest.",
+   "Then they launched. Apapang covered more than 3,000 kilometers in about 76 hours, crossing central India before heading out over the Arabian Sea. He and Alang reached Somalia on November 18; Ahu arrived the next morning. Apapang's total came to nearly 5,400 kilometers in five days and 15 hours, almost 1,000 kilometers a day, with no break over the sea.",
+   "Ahu's signal went silent in Somalia earlier in 2026, but the other two kept transmitting through the rest of their year: on to southern Africa for the winter, then north again to breed. On October 22, 2026, Apapang and Alang turned up again in Manipur, just 11 days after leaving their breeding grounds in northeastern China. Over the year they had passed through 23 countries on a round trip of nearly 20,000 kilometers. India's environment minister, Bhupender Yadav, announced their return on social media.",
+   "Their safe passage through Northeast India is itself a turnaround. Widespread hunting at stopover sites in the region once threatened the species. A conservation project began in Nagaland in 2013 to tackle it and later spread to Manipur and Assam, with villagers taking on the job of protecting roosts. In 2025, authorities in Manipur's Noney district banned hunting, killing and trading the falcons from November 10 and asked residents to hand their air guns to village authorities until the end of the month.",
+   "As of the latest reports, the two veterans were expected to spend two to three weeks in Tamenglong's hills fattening up on termites, then attempt the same flight again: about six days and nearly 6,000 kilometers to Somalia, half of it over open water."
+  ],
+  "why": "Satellite tags are turning migration from a seasonal mystery into a day-by-day story, and they show how one region's termites, and the goodwill of its villages, hold together a journey that spans two continents.",
+  "src": {
+   "title": "ThePrint",
+   "url": "https://theprint.in/environment/5000-km-in-5-days-satellite-tagged-in-manipur-3-amur-falcons-reach-somalia-in-breathtaking-migration/2787429"
+  }
+ },
+ {
+  "id": "2026-12-03-sequoyah",
+  "date": "2026-12-03",
+  "n": 3,
+  "cat": "lang",
+  "label": "Language",
+  "kind": "From history",
+  "title": "The man who couldn't read invented writing for a nation",
+  "hook": "Sequoyah never went to school and never learned English. Working mostly alone for about twelve years, he built a writing system so easy to learn that within a few years most Cherokee people could read.",
+  "body": [
+   "Imagine watching people stare at marks on paper and then repeat a message from someone hundreds of miles away. If you had never learned to read, it might look like magic. In the early 1800s, Cherokee people had a name for the pages that carried English writing: talking leaves.",
+   "Sequoyah grew up in a Cherokee town in what is now Tennessee, raised by his mother, Wut-teh. He never attended school and never learned English. Lame from early in life, for reasons no one is sure of, he could not easily farm or fight, so he became a craftsman: a silversmith who turned coins into jewelry, and a self-taught blacksmith who built his own forge and bellows and made spurs and bridle bits that people sought out.",
+   "He saw that writing gave white settlers something his people lacked. Knowledge could travel across distances and outlast any one person's memory. Around 1809 he set out to make Cherokee writable. His first idea was a picture or symbol for every word or idea, and it quickly became unmanageable; a language has far too many words. Serving with the Cherokee Regiment at the Battle of Horseshoe Bend in 1813 and 1814, he watched soldiers who could not write letters home or read orders, and his resolve hardened.",
+   "His breakthrough was to stop thinking in words and start thinking in sounds. A language has an enormous number of words but a much smaller set of syllables, the beats you would clap out while saying them. Give each syllable its own symbol and any word can be spelled. By 1821 he had 86 symbols, later trimmed to 85. He borrowed some shapes from English, Greek and Hebrew letters he had seen in print, but they stand for entirely different sounds, so a character that looks like an English letter does not say that letter.",
+   "It was lonely work. Neighbors thought he had lost his mind as his fields went untended, and his wife is said to have burned some of his early work as witchcraft. His first student was his six-year-old daughter, Ayokeh. To prove the system worked, he had local leaders speak words, wrote them down, and had his daughter read them back. He later carried a sealed letter from a leader in Arkansas to Cherokee communities in the east and read it aloud.",
+   "Then it spread fast, because it was so easy. Once you know the symbols, you can read. The linguist and politician Albert Gallatin judged it better than the English alphabet for exactly that reason: Cherokee students could read once they had learned the characters, while English learners might need two years. The Cherokee National Council adopted it officially in 1825, and by 1830 as many as 90 percent of Cherokees were reportedly literate in their own language. In 1828 the Cherokee Phoenix began publishing, the first bilingual newspaper in North America.",
+   "Sequoyah later moved west, was painted in Washington holding his syllabary, and in 1839 helped reunify a divided Cherokee Nation. In 1842 he set out for Mexico to find Cherokee bands who had gone there, and he died around 1843 in Coahuila. The redwood genus Sequoia is named after him."
+  ],
+  "why": "Sequoyah's syllabary shows how a well-designed system, one that matches symbols to the units people actually hear, can turn literacy from years of study into something a whole nation picks up quickly. It is a lesson that still echoes in debates over how to teach reading.",
+  "src": {
+   "title": "Wikipedia: Sequoyah",
+   "url": "https://en.wikipedia.org/wiki/Sequoyah"
+  }
+ },
+ {
+  "id": "2026-12-03-cloud-9",
+  "date": "2026-12-03",
+  "n": 4,
+  "cat": "astro",
+  "label": "Astronomy",
+  "kind": "Recent · 2026",
+  "title": "Hubble confirms a galaxy that never made a single star",
+  "hook": "Fourteen million light-years away floats a ball of hydrogen wrapped in dark matter, with no stars at all. Astronomers think it is a \"failed galaxy\" left over from the early universe, the first of its kind ever confirmed.",
+  "body": [
+   "Think of a galaxy as a house. Dark matter, invisible stuff that has gravity but gives off no light, is the foundation and frame. Gas is the lumber delivered to the site. Stars are what you get when the lumber is finally built into something. Astronomers have long suspected that somewhere there should be frames where the building never happened: dark matter, a pile of gas, and no stars. As astronomer Rachael Beaton of the Space Telescope Science Institute put it, there might be \"a few abandoned houses out there.\"",
+   "Cloud-9 may be the first one anyone has proven. It was spotted in 2023 by FAST, the giant 500-meter radio telescope in China's Guizhou province, which picked up the faint radio signal of neutral hydrogen gas on the outskirts of the spiral galaxy Messier 94, about 14 million light-years away. The Green Bank Telescope and the Very Large Array in the United States confirmed the gas. The name is simple bookkeeping: it was the ninth gas cloud found around M94.",
+   "The question was whether it was truly starless or just a dwarf galaxy too faint to see from the ground. Hubble's Advanced Camera for Surveys settled it. Within the cloud's boundaries, Hubble found hints of perhaps one star; the few other specks turned out to be galaxies far in the background. The team's simulations put the most that any hidden stars could weigh at about 3,000 times the Sun, far too little for a dwarf galaxy. \"We're able to nail down that there's nothing there,\" said lead author Gagandeep Anand.",
+   "What is there is still impressive. The hydrogen core is about 4,900 light-years across and holds roughly a million Suns' worth of gas. That gas appears to be holding steady against the pull of the cloud's gravity, and the only way the numbers balance is if something invisible supplies most of that pull: about 5 billion solar masses of dark matter. That makes Cloud-9 a rare object dominated by dark matter that astronomers can actually point to.",
+   "Objects like this have a clunky name, RELHIC, short for reionization-limited H I cloud, where H I is astronomers' shorthand for neutral hydrogen. They are thought to be natal clouds from the early universe that never formed stars. Size decides their fate. A much bigger clump would have collapsed, lit up with stars and become an ordinary galaxy; a much smaller one would have lost its gas. Cloud-9 sits in between. \"This is a tale of a failed galaxy,\" said principal investigator Alejandro Benitez-Llambay of Milano-Bicocca University.",
+   "The results were published in The Astrophysical Journal Letters in November 2025 and presented at the American Astronomical Society's meeting in Phoenix in January 2026. Not everyone considers the case closed. Kristine Spekkens of Queen's University, who was not part of the study, agreed the Hubble data rule out a dwarf galaxy but noted the cloud's shape is less smooth than expected. Ethan Nadler of UC San Diego said it will be hard to confirm Cloud-9 as a RELHIC while it is one of a kind; finding others would help."
+  ],
+  "why": "Dark matter gives off no light, so it is hard to study directly. A starless cloud like Cloud-9 is a rare place to weigh it, and it supports the long-standing prediction that not every clump of dark matter ever grew a galaxy.",
+  "src": {
+   "title": "ESA",
+   "url": "https://www.esa.int/Science_Exploration/Space_Science/Cloud-9_a_new_celestial_object_found_by_Hubble"
+  }
+ },
+ {
+  "id": "2026-12-03-isabel-godin",
+  "date": "2026-12-03",
+  "n": 5,
+  "cat": "explore",
+  "label": "Exploration",
+  "kind": "From history",
+  "title": "Twenty years apart, then a lone walk out of the Amazon",
+  "hook": "Isabel Godin waited two decades for her husband to come back from French Guiana. When she finally set off down the Amazon to reach him, a party of 42 dwindled until she was the only one left.",
+  "body": [
+   "In the 1730s a team of French scientists arrived in the Andes near Quito on a bold assignment: to be the first expedition to measure the Earth at the equator. The French Geodesic Mission worked in the region from 1735 to 1744. One of its members, the cartographer Jean Godin des Odonais, came away with more than measurements. In 1741 he married Isabel Gramesón, the daughter of a colonial administrator in Riobamba, in today's Ecuador. She was well educated, spoke Spanish, French and Quechua, and understood khipus, the Andean records kept in knotted string.",
+   "In 1749, after his father died, Jean decided to move the family to France. He went ahead alone, traveling down the Amazon to Cayenne in French Guiana to check the route and arrange passage. It was meant to be a scouting trip. Instead, Portuguese and Spanish authorities refused to let him back across their territory. He stayed in Guiana writing pleas, and the years slipped away. In Riobamba, Isabel heard almost nothing from him for most of two decades, and her children died of smallpox.",
+   "In 1765, after appeals from the mission's co-leader Charles Marie de La Condamine, the king of Portugal ordered a boat with thirty oarsmen to carry Jean up the Amazon. Jean, who had written inflammatory letters against the Portuguese, distrusted the offer and got off at the first port. The captain carried on upriver to wait for Isabel. When she heard, she sent her servant Joachim to scout the route; he came back two years later, having found the boat. On October 1, 1769, she set out with a party of 42, including her two brothers, a ten-year-old nephew, three women servants, three Frenchmen and thirty-one Indigenous people.",
+   "The journey unraveled almost at once. Nine days in, they reached the Canelos mission to find it struck by smallpox, with no help to be had. Two Indigenous survivors repaired a forty-foot canoe and the party pressed on downriver. Their Canelos guides deserted. One man drowned trying to retrieve a hat. With the canoe overloaded, the group made camp while Joachim and a Frenchman went ahead to fetch more boats.",
+   "The wait was fatal. Infected insect bites spread through the camp, killing the young nephew, then two of the servants, then the remaining Frenchmen, then Isabel's brothers. The last servant, Heloise, wandered off one night and was never seen again. When Joachim returned he found only bodies, could not identify Isabel's among them, and reported her dead.",
+   "She was not. Isabel wandered alone and starving through the forest for nine days until four Indigenous people found her and helped her reach the Portuguese boat, which had been waiting since the journey began. As she traveled downstream, word of her survival ran ahead of her, and her receptions grew grander at every stop. On July 22, 1770, at Oyapock, she and Jean met again, more than 20 years after he had left.",
+   "They lived in Cayenne for a few years, then sailed for France in 1773 with her father. Jean died at their home in Saint-Amand-Montrond in March 1792, and Isabel died there that September. A South American monkey, Isabel's saki, carries her name."
+  ],
+  "why": "Isabel's ordeal is a reminder that the great scientific expeditions of the 1700s had human costs far beyond the scientists themselves, and that survival in the Amazon often came down to the Indigenous people who knew it.",
+  "src": {
+   "title": "Wikipedia: Isabel Godin des Odonais",
+   "url": "https://en.wikipedia.org/wiki/Isabel_Godin_des_Odonais"
+  }
+ },
+ {
   "id": "2026-12-02-citicorp",
   "date": "2026-12-02",
   "n": 1,
