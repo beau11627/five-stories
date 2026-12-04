@@ -1,5 +1,120 @@
 [
  {
+  "id": "2026-12-04-berlin-tunnel",
+  "date": "2026-12-04",
+  "n": 1,
+  "cat": "spies",
+  "label": "Spies",
+  "kind": "From history",
+  "title": "The spy tunnel the Soviets knew about before the first shovel",
+  "hook": "The CIA and MI6 dug a quarter-mile tunnel under Berlin to wiretap the Red Army. The KGB knew every detail from the planning meeting onward, and let them dig anyway.",
+  "body": [
+   "In the early 1950s, Western intelligence had a problem. The Soviets had moved their most sensitive military traffic off the radio, where it could be intercepted from a distance, and onto telephone and teleprinter landlines. To hear it now, someone would have to physically touch the wires. The British already knew this could work: since 1948 they had been quietly tapping Soviet phone lines in Vienna in a program called Operation Silver. In 1951 they let the Americans in on the secret, and the two services began looking for a bigger prize.",
+   "They found it in Berlin. West German intelligence pinpointed a spot where three important Soviet cables ran less than two meters underground, close to the edge of the American sector. The plan, called Operation Gold, split the work neatly. The Americans would pay most of the bill and dig, since the closest access point was on their side. The British would supply the electronics and splice into the cables. Planning meetings were held in London, and the West Germans were deliberately kept out because their service was thought to be riddled with Soviet informers.",
+   "The cover was a warehouse in the Rudow area of West Berlin, topped by an Army radar station. Its deep basement swallowed the dirt. Digging started in September 1954 under William Harvey, a former FBI man turned CIA officer, and took about six months. The finished tunnel ran roughly 450 meters east into Soviet-controlled territory, about 1.8 meters across and lined with some 1,700 cast-iron plates. Along the way the diggers broke into a forgotten prewar cesspool and flooded the works. At the far end, British telephone engineers made their taps on cables that lay less than half a meter beneath a busy street. The budget, first guessed at $50,000, ended up above $6.5 million.",
+   "For about a year the haul was enormous. Around 90,000 communications were recorded, including traffic to the Soviet military headquarters at Zossen. Roughly 67,000 hours of Russian and German conversation went to London, where a team of 317 Russian émigrés and German linguists transcribed it. The West never cracked the encrypted messages; the value came from officers chatting carelessly on lines they assumed were safe.",
+   "Here is the twist. One of the people in those London planning meetings was George Blake, a British intelligence officer secretly working for the KGB. He reported the tunnel to Moscow before construction even began. The KGB faced a choice: shut the operation down and risk exposing their prize mole, or let the Americans and British dig. They chose to protect Blake. They kept their own top-level traffic on separate overhead lines and did not even tell the Soviet military intelligence service or the East German Stasi what was going on.",
+   "Only after Blake was transferred to another post in 1955 did Moscow feel free to act. On April 21, 1956, Soviet and East German troops \"discovered\" the tunnel and broke in at the eastern end. The West had assumed that, out of embarrassment, the Soviets would hush it up. Instead Moscow publicized it as a \"gangster act,\" and newspapers around the world ran photos. Much of the coverage read as admiration for American engineering. The truth about Blake came out only when he was caught and convicted in 1961. Ever since, historians have argued over whether the tunnel was a triumph or an elaborate waste. Pieces of it now sit in museums in Berlin and Washington."
+  ],
+  "why": "Operation Gold is a classic case study in counterintelligence: an adversary may let you keep collecting precisely because stopping you would reveal how they know. It is a reminder that the value of any intelligence depends on asking who else might be listening.",
+  "src": {
+   "title": "Wikipedia: Operation Gold",
+   "url": "https://en.wikipedia.org/wiki/Operation_Gold"
+  }
+ },
+ {
+  "id": "2026-12-04-noperthedron",
+  "date": "2026-12-04",
+  "n": 2,
+  "cat": "math",
+  "label": "Math & computing",
+  "kind": "Recent · 2025",
+  "title": "The first shape that can't squeeze through a hole in itself",
+  "hook": "For over 300 years, every solid anyone tested could pass through a tunnel drilled in an identical copy of itself. In 2025 two former math-olympiad friends finally found one that can't, and named it the Noperthedron.",
+  "body": [
+   "Hold two identical dice. Could you drill a straight tunnel through one die that is wide enough for the other die to slide all the way through? It sounds impossible, since the tunnel would seem to need to be as big as the die. But in the late 1600s someone bet Prince Rupert of the Rhine, a nephew of England's King Charles I who spent his later years tinkering with glass and metals at Windsor Castle, that it couldn't be done. Rupert won the bet.",
+   "The trick is the angle. Tilt a cube so you look at it along its longest diagonal, corner to corner, and its outline, or shadow, becomes a hexagon that is wider than a square face. The mathematician John Wallis showed in 1693 that a tunnel along that direction leaves just enough room, though barely: a cube 4% bigger would jam. About a century later Pieter Nieuwland found a better tilt that lets through a cube more than 6% larger than the original.",
+   "Mathematicians call this the Rupert property. A shape has it if a copy of itself can pass through a straight hole drilled in it. Mathematicians focus on convex shapes, the kind with no dents or holes, like a gem or a soccer ball. In 1968 the tetrahedron and octahedron were shown to be Rupert. Over the past decade, researchers and hobbyists found passages through the dodecahedron, the icosahedron and even the soccer-ball shape. Some fits are absurdly tight; for one shape, the clearance is about two millionths of its radius. By 2017 it was formally conjectured that every convex polyhedron, meaning every straight-edged solid without dents, can pass through itself.",
+   "Jakob Steininger and Sergey Yurkevich doubted it. The two Austrians met as teenagers at math olympiads, and both later left academia; Steininger works at the national statistics office and Yurkevich at a transportation tech company. Proving that a shape is not Rupert is much harder than proving it is, because you can't just show one tunnel fails. You have to rule out every possible way of tilting both copies.",
+   "Their approach was to treat each pair of tilts as a point on a giant map of possibilities. Pick a point, compare the two shadows, and if the second shadow pokes out past the first, that tilt fails. They then proved two theorems that let them cross off not just one point but a whole surrounding neighborhood at once, including the tricky cases where the shadow only barely pokes out. They chopped the map into about 18 million tiny blocks, checked each one with a computer, and showed every block was ruled out.",
+   "The winning shape has 90 corners and 152 faces: 150 triangles plus two regular 15-sided polygons. A Google engineer named Tom Murphy, who had been generating hundreds of millions of random shapes and finding tunnels through nearly all of them, suggested the name Noperthedron, a mash-up of Rupert and \"nope.\" The paper appeared in August 2025 and overturned the conjecture. One famous suspect, the 62-faced rhombicosidodecahedron, is still unsolved."
+  ],
+  "why": "The proof shows how a computer can settle an infinite question by cleverly dividing it into a finite number of checkable pieces, the same strategy behind other computer-assisted proofs. It is also a reminder that a pattern holding for every example anyone tries is not the same as a theorem.",
+  "src": {
+   "title": "Quanta Magazine",
+   "url": "https://www.quantamagazine.org/first-shape-found-that-cant-pass-through-itself-20251024/"
+  }
+ },
+ {
+  "id": "2026-12-04-year-without-summer",
+  "date": "2026-12-04",
+  "n": 3,
+  "cat": "env",
+  "label": "Environment",
+  "kind": "From history",
+  "title": "One volcano, a snowy June and the birth of Frankenstein",
+  "hook": "In 1816 it snowed in New England in June and harvests failed from Ireland to China. The cause was a volcano half a world away, and its gloom also gave us Frankenstein.",
+  "body": [
+   "In early April 1815, a British official on Java heard booming in the distance and assumed it was cannon fire. It was a volcano, Mount Tambora, on the island of Sumbawa some 800 miles away. On the evening of April 10 it tore itself apart. The mountain lost its top 3,000 feet. Ash columns rose as high as 25 miles, and within a day the ash cloud covered an area about the size of Australia. It was the largest eruption in at least 2,000 years. Of the more than 12,000 people living nearby, fewer than 100 survived the blast itself, and tens of thousands more across the region died afterward from starvation and disease.",
+   "The global effect came from something you could not see. Picture a thin, high haze of tiny droplets acting like a sheet of frosted glass between Earth and the Sun. Tambora threw tens of millions of tons of sulfur dioxide into the stratosphere, the dry upper layer of the atmosphere above the weather. There it turned into droplets of sulfuric acid. Because it almost never rains in the stratosphere, nothing washed them out. The veil spread around the equator in about two weeks and reached the poles in a couple of months. By the winter of 1815 to 1816 it covered the globe, reflecting sunlight back into space.",
+   "Then came 1816, remembered as the Year Without a Summer. On June 6, snow fell in New York and Maine; Quebec City got nearly a foot. June frosts killed crops across New England, and in August there was ice on lakes and rivers as far south as Pennsylvania. People noticed a strange dry fog that reddened the daylight, would not blow away and dimmed the Sun enough to see sunspots with the naked eye. Many New England farmers gave up and moved west to the Midwest.",
+   "Europe fared worse. Cold, wet weather ruined potato, wheat and oat harvests in Ireland and Britain, leading to the worst famine of the century there. Hungary reported brown snow and Italy red snow, tinted by volcanic dust, and London saw snow in August. A typhus epidemic followed in the next few years. In China, cold destroyed rice crops and brought famine, and even tropical Taiwan reported snow and frost. In India, the disrupted monsoon was followed by an outbreak of a new strain of cholera.",
+   "Some of the consequences were stranger. Oat prices rose so high that feeding horses became expensive, and this may have been one of the nudges that led Karl Drais to build an early two-wheeled \"running machine,\" an ancestor of the bicycle. And at Lake Geneva in Switzerland, constant rain kept a group of young writers indoors, including Lord Byron, Percy Bysshe Shelley and Mary Shelley. Trapped by the weather, they entertained one another with ghost stories. Mary Shelley began writing Frankenstein, and Byron wrote a bleak poem called \"Darkness.\"",
+   "All of it, from the June snow in Maine to the ghost stories by the lake, traces back to one mountain on one island, and to a haze too fine to see that hung over the entire planet for more than a year."
+  ],
+  "why": "Tambora shows how quickly global food supplies can break when temperatures drop even briefly, and how particles high in the atmosphere can cool the planet. That same physics is at the center of today's debates over proposals to deliberately dim sunlight to offset climate change.",
+  "src": {
+   "title": "AAAS: The Year Without Summer",
+   "url": "https://www.aaas.org/year-without-summer"
+  }
+ },
+ {
+  "id": "2026-12-04-lignosat",
+  "date": "2026-12-04",
+  "n": 4,
+  "cat": "tech",
+  "label": "Technology",
+  "kind": "Recent · 2024–25",
+  "title": "Japan sent a wooden box into orbit, and it held together",
+  "hook": "An astronaut inspired by thousand-year-old Kyoto temples built a satellite out of magnolia wood, joined without a single nail. It survived space but never said a word.",
+  "body": [
+   "Kyoto is full of wooden shrines and temples that have stood for more than a thousand years through rain, heat and insects. Takao Doi, a Japanese astronaut who flew on the Space Shuttle twice, looked at them and asked a sideways question: if wood lasts that long on Earth, how long might it last in space, where there is no water to rot it and no insects to eat it?",
+   "Doi, now a researcher at Kyoto University, had a practical reason to ask. Most satellites are built from aluminum and other metals. When an old satellite falls back to Earth, it burns up and leaves behind tiny particles of aluminum oxide, which can linger in the upper atmosphere for decades. With projections of 10,000 to 100,000 satellite launches a year, Doi worries that this metal dust could eventually affect the climate. A wooden satellite, by contrast, would burn up into mostly water vapor.",
+   "The first step was to see whether wood could take the punishment. Starting in 2022, Kyoto University researchers mounted wood samples outside the International Space Station for about ten months. When an astronaut brought them home, the team found no cracking, warping, peeling or surface damage, and no change in mass. The winner was honoki, a Japanese magnolia that shrinks very little and has traditionally been used for sword sheaths.",
+   "The satellite, called LignoSat (from the Latin word for wood), is a cube about 10 centimeters on a side, roughly the size of a large coffee mug. Its four-millimeter magnolia panels are locked together with a traditional Japanese hidden dovetail joint, with no nails, screws or glue. That choice was partly about physics: in orbit, temperatures swing from about minus 100 to plus 100 degrees Celsius, and wood and metal expand at different rates, so metal fasteners could pry the wood apart. Safety rules for launching from the space station still required an aluminum frame and some metal parts.",
+   "After a two-year safety review by NASA and JAXA, Japan's space agency, LignoSat launched from Kennedy Space Center in November 2024 and was released from the space station on December 9. It stayed in orbit for about four months. Then came the disappointment: the team never managed to communicate with it. The suspects are antenna-deployment switches that may not have triggered or onboard software that may not have started. That meant planned measurements of strain, temperature, radiation effects and magnetic fields never came back. \"Unfortunately, we didn't receive any of the information we wanted to know about,\" Doi said.",
+   "Yet U.S. military tracking showed the little wooden box stayed in one piece in orbit, which was the core thing the team had set out to prove. A repaired version is planned, and a larger LignoSat-2 with a flat antenna tucked inside is in the works. Doi dreams further still, of growing trees on the Moon or Mars for timber."
+  ],
+  "why": "As satellite launches soar, what spacecraft leave behind when they burn up is becoming a real environmental question. LignoSat is an early test of whether an ancient material and ancient craft techniques can help answer it.",
+  "src": {
+   "title": "KIZUNA (Government of Japan): World's first wooden satellite",
+   "url": "https://www.japan.go.jp/kizuna/2026/04/worlds_first_wooden_satellite.html"
+  }
+ },
+ {
+  "id": "2026-12-04-agloe",
+  "date": "2026-12-04",
+  "n": 5,
+  "cat": "geo",
+  "label": "Geography",
+  "kind": "From history",
+  "title": "The fake town mapmakers invented, and then people built",
+  "hook": "In the 1920s two mapmakers put a made-up hamlet on a Catskills road to catch copycats. Then someone opened a business there and named it after the town that didn't exist.",
+  "body": [
+   "Making a road map in the 1920s meant months of surveying, measuring and checking. Copying someone else's map took an afternoon. So how could a mapmaker prove that a rival had simply traced their work? Every accurate map of the same roads looks basically the same.",
+   "The answer was a booby trap. Otto G. Lindberg, founder of the General Drafting company, and his assistant Ernest Alpers invented a place that did not exist. They scrambled their initials, O.G.L. and E.A., into a new name, Agloe, and dropped it onto a dirt-road intersection near New York Route 206 and Morton Hill Road, north of the town of Roscoe in New York's Catskill Mountains. The idea was simple: if \"Agloe\" ever turned up on someone else's map, the copier had been caught red-handed. Fake entries like this are called copyright traps, and Agloe first appeared on maps in 1925, including the free road maps General Drafting produced for Esso gas stations.",
+   "Then the trap took on a life of its own. In 1930, a company called Agloe Lodge Farms was incorporated, bought a fishing lodge near the spot and renamed it Agloe Lodge. Decades later, members of the family that sold the land said they had let it go for a dollar, and they suspected the buyer was a front for Rand McNally, one of General Drafting's big competitors.",
+   "Sure enough, according to a cartographer who later told the story, Agloe eventually showed up on a Rand McNally map. General Drafting cried foul. But Rand McNally had a clever defense: its information came from Delaware County records, which listed a business named Agloe. The fictional town now had a real business, so it was no longer clearly fictional. The cartographer remembered that business as a general store, though longtime residents say there was never a store there, only the renamed lodge. How the dispute ended isn't recorded.",
+   "Agloe lingered on maps into the 1990s before it was dropped, and it even popped up briefly on Google Maps. In 2014 the U.S. Geological Survey added it to its official database of place names, with a careful label: \"Agloe (Not Official).\" It was a fitting status for a place that began as two men's scrambled initials: not quite real, but now permanently on the record.",
+   "By then it had found a second life in fiction. In John Green's 2008 novel Paper Towns, later a movie, a teenager named Margo runs away and leaves clues that lead her neighbor to Agloe, the most famous of the \"paper towns\" that exist only on maps. Peng Shepherd's 2022 novel The Cartographers goes further, imagining Agloe as a place that becomes real for anyone holding a map that shows it. In a small way, that is exactly what happened."
+  ],
+  "why": "Agloe is a neat example of watermarking: planting a deliberate, harmless error so that copying can be detected. Dictionaries, databases and even AI training data still use the same trick, and Agloe shows how such a trap can blur the line between information and reality.",
+  "src": {
+   "title": "Wikipedia: Agloe, New York",
+   "url": "https://en.wikipedia.org/wiki/Agloe,_New_York"
+  }
+ },
+ {
   "id": "2026-12-03-patterson",
   "date": "2026-12-03",
   "n": 1,
