@@ -108,7 +108,7 @@
    "Agloe lingered on maps into the 1990s before it was dropped, and it even popped up briefly on Google Maps. In 2014 the U.S. Geological Survey added it to its official database of place names, with a careful label: \"Agloe (Not Official).\" It was a fitting status for a place that began as two men's scrambled initials: not quite real, but now permanently on the record.",
    "By then it had found a second life in fiction. In John Green's 2008 novel Paper Towns, later a movie, a teenager named Margo runs away and leaves clues that lead her neighbor to Agloe, the most famous of the \"paper towns\" that exist only on maps. Peng Shepherd's 2022 novel The Cartographers goes further, imagining Agloe as a place that becomes real for anyone holding a map that shows it. In a small way, that is exactly what happened."
   ],
-  "why": "Agloe is a neat example of watermarking: planting a deliberate, harmless error so that copying can be detected. Dictionaries, databases and even AI training data still use the same trick, and Agloe shows how such a trap can blur the line between information and reality.",
+  "why": "Agloe is a neat example of watermarking: planting a deliberate, harmless error so that copying can be detected. Reference works such as dictionaries have used the same trick, and Agloe shows how such a trap can blur the line between information and reality.",
   "src": {
    "title": "Wikipedia: Agloe, New York",
    "url": "https://en.wikipedia.org/wiki/Agloe,_New_York"
