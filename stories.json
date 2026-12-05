@@ -1,5 +1,124 @@
 [
  {
+  "id": "2026-12-05-wald",
+  "date": "2026-12-05",
+  "n": 1,
+  "cat": "math",
+  "label": "Math & computing",
+  "kind": "From history",
+  "title": "The mathematician who studied the bombers that never came home",
+  "hook": "Returning WWII bombers were peppered with bullet holes, and the obvious fix was to armor those spots. Abraham Wald realized the most important evidence was on the planes nobody could inspect.",
+  "body": [
+   "Picture an airfield in 1943. Bombers limp back from missions over Europe, their wings and fuselages dotted with bullet holes. Armor is heavy, so you can't bolt it everywhere. Ask a room of officers where to add it, and the answer seems obvious: where the holes are. The famous story says a quiet mathematician named Abraham Wald looked at the same planes and saw the opposite.",
+   "His reasoning, as it is usually told, goes like this. In combat, hits land more or less evenly all over a plane. So if the planes that come home show few holes in some area, such as the engines, it isn't because that area rarely gets hit. It's because planes hit there mostly didn't make it back. The missing holes are on the missing planes. Statisticians now call this trap survivorship bias: drawing conclusions only from the cases that made it through some filter, while the filter quietly hides the evidence you most need.",
+   "Wald's own path had been a hard filter. He was born in 1902 in Kolozsvár, in Transylvania, then part of Hungary. His family was religiously Jewish, and because he would not attend school on Saturdays, his parents taught him at home until college. He earned a doctorate in mathematics in Vienna in 1931 under Karl Menger, but anti-Jewish discrimination kept him out of a university post. The economist Oskar Morgenstern created a job for him instead. After Nazi Germany annexed Austria in 1938, Wald and his family were persecuted, and he accepted an invitation to the United States, landing at Columbia University.",
+   "During the war he joined Columbia's Statistical Research Group, a team of mathematicians answering military questions. There was an awkward catch: as a native of an enemy country, Wald was officially an \"enemy alien\" and barred from restricted material. A federal court gave him an early hearing and made him a citizen so he could do the work.",
+   "The real record is more subtle than the legend. Wald's analysis survives as a set of eight memoranda, including a 1943 report titled \"A Method of Estimating Plane Vulnerability Based on Damage of Survivors.\" They contain no dramatic order to armor the engines; the group's habit was to answer the question asked and leave the decisions to the military. What Wald built was a method for estimating, from the damage on returning planes alone, how likely a plane was to go down after one hit, two hits and so on. He treated the lost planes as missing data that could still be reasoned about. His colleague W. Allen Wallis later wrote that Wald assumed, on good evidence, that hits were spread evenly, and that the military's instinct had been to protect the parts showing the most damage.",
+   "Wald went on to found a field called sequential analysis. Think of tasting a pot of soup one spoonful at a time and stopping the moment you're sure it needs salt, rather than committing in advance to ten spoonfuls. Sequential tests work the same way, checking the evidence as data arrive and stopping as soon as it is strong enough. His 1947 book on the method became a classic.",
+   "On December 13, 1950, Wald and his wife died when their plane crashed in the Nilgiri Mountains of southern India, where he had been invited on a lecture tour. He was 48. Their son, Robert Wald, grew up to become a noted physicist."
+  ],
+  "why": "Survivorship bias shows up everywhere from success stories about dropouts to studies that only count the companies still in business. Wald's bombers remain the classic picture for teaching anyone to ask: what data is missing, and why?",
+  "src": {
+   "title": "Wikipedia: Abraham Wald",
+   "url": "https://en.wikipedia.org/wiki/Abraham_Wald"
+  }
+ },
+ {
+  "id": "2026-12-05-gwada-negative",
+  "date": "2026-12-05",
+  "n": 2,
+  "cat": "med",
+  "label": "Medicine",
+  "kind": "Recent · 2025",
+  "title": "The only person on Earth whose blood matches only her own",
+  "hook": "A strange antibody turned up in one woman's pre-surgery blood test in 2011. It took years, and a reading of her entire genome, to learn that she carries a blood type no one else is known to have.",
+  "body": [
+   "Imagine every red blood cell wearing a set of tiny ID badges on its surface. Your immune system checks those badges constantly, and if it spots one it doesn't recognize, it makes antibodies to attack it. That is why blood for a transfusion has to be matched so carefully. The badges are called antigens, and A, B and Rh are just the most famous ones. Scientists group related antigens into blood group systems, each controlled by particular genes. Before 2025 there were 47 recognized systems, covering at least 366 antigens.",
+   "In 2011, a woman from Guadeloupe, a French island in the Caribbean, was living in Paris and preparing for surgery. She was 54. Routine blood tests turned up an antibody that a French blood scientist, Thierry Peyrard, later called \"very unusual.\" An antibody is a sign that the immune system is primed against some badge, but nobody could tell which one, or why. At the time, the lab lacked the resources to dig further, and the puzzle sat unsolved.",
+   "In 2019, researchers at the French Blood Establishment, the country's national blood service, came back to the case. They asked for new samples and used high-throughput DNA sequencing, a technology that reads enormous stretches of genetic code quickly, to examine her whole genome, roughly 22,000 genes. This time they found the culprit: a genetic mutation. Each of her parents carried the altered gene, and she had inherited it from both of them.",
+   "The team named her blood type \"Gwada negative,\" after a familiar nickname for Guadeloupe. Peyrard said the name nods to her origins and \"sounds good in all languages.\" The new system it belongs to is called PigZ. In June 2025, the International Society of Blood Transfusion formally recognized it at a meeting in Milan, making it the 48th blood group system known in the world.",
+   "For now, she stands entirely alone. She is the only known carrier, and Peyrard summed up her situation in a striking way: she is the only person in the world who is compatible with herself. In practical terms, the only blood known to be safe for her is her own.",
+   "That is exactly why discoveries like this matter. People with rare blood types can be put at risk by a transfusion that looks like a match on paper but carries an antigen their body rejects. Each newly identified system gives labs another thing to test for, and the French Blood Establishment says identifying new blood groups means better care for patients with rare blood.",
+   "The researchers now hope to find other people who share her mutation. If they exist, they would be the only possible donors for one another, and for her. Until then, a single blood sample from a 2011 checkup has added a new chapter to the map of human blood."
+  ],
+  "why": "Every new blood group system makes transfusions safer for people with rare blood, and this one shows how genome sequencing can finally crack medical mysteries that sat unsolved for years.",
+  "src": {
+   "title": "Smithsonian Magazine",
+   "url": "https://www.smithsonianmag.com/smart-news/doctors-detected-a-mysterious-antibody-in-a-french-womans-body-it-turned-out-to-be-a-brand-new-blood-type-180986866/"
+  }
+ },
+ {
+  "id": "2026-12-05-molasses-flood",
+  "date": "2026-12-05",
+  "n": 3,
+  "cat": "hist",
+  "label": "History",
+  "kind": "From history",
+  "title": "The afternoon a wave of molasses swept through Boston",
+  "hook": "On a mild January day in 1919, a giant storage tank burst and sent a wall of syrup roughly 15 feet high racing through a city neighborhood at about 35 miles an hour.",
+  "body": [
+   "January 15, 1919, was an oddly pleasant day in Boston. The temperature climbed past 40 degrees, unusually mild for a Boston winter, and people in the crowded North End were out working and running errands near the harbor. On Commercial Street stood a huge steel tank, more than 50 feet tall and about 90 feet across, built to hold up to 2.5 million gallons of molasses.",
+   "Molasses might sound like a breakfast ingredient, but this tank served a war. Its owner, the Purity Distilling Company, was part of United States Industrial Alcohol, and the molasses was fermented into industrial alcohol, which was in heavy demand for World War I munitions. The tank went up in 1915 in a rushed, haphazard process. It leaked from the start and often made rumbling noises. At least one employee warned that it was structurally unsound. The company's main response was to re-caulk it.",
+   "Shortly after 12:30 p.m., the tank burst. More than 2 million gallons poured out at once. The wave is usually estimated at around 15 feet high, with some accounts going as high as 40, and it moved at roughly 35 miles an hour. In places it spread about 100 yards wide across two blocks, smashing through everything in its path. Newspapers described it as \"sweet, sticky death.\"",
+   "Help came fast. Police, firefighters and more than 100 sailors from the USS Nantucket rushed in to pull survivors from the wreckage. But the molasses fought them. As it cooled, it grew thicker and harder, trapping people and slowing every rescue. Twenty-one people died, many of them by suffocation, and about 150 were injured. Horses died too. One victim's remains were not recovered until almost four months later.",
+   "Why was a syrup flood so deadly? Think of honey straight from the refrigerator: it barely moves. A 2016 study concluded that the cold weather was part of the answer. As the molasses spread out and chilled in the winter air, it became far more viscous, which made escape and rescue much harder.",
+   "Then came the courtroom battle. Victims filed 119 lawsuits, which were combined into one case that dragged on for five years, with more than 1,500 exhibits and about 1,000 witnesses. The company insisted it was not at fault, blaming sabotage by \"evilly disposed persons.\" In April 1925, the auditor hearing the case, Hugh W. Ogden, rejected the bomb theory and ruled the company responsible, citing poor planning and a lack of oversight. It agreed to pay $628,000 in damages, roughly $8 million today.",
+   "The disaster pushed states across the country toward stricter construction codes. Cleanup took weeks, and the sweet smell hung over the North End for a long time afterward; some accounts say months, others say decades."
+  ],
+  "why": "A rushed wartime build, ignored leaks and a company that blamed saboteurs: the molasses flood became a lasting lesson in why engineering oversight and building codes exist.",
+  "src": {
+   "title": "Britannica: Great Molasses Flood",
+   "url": "https://britannica.com/topic/Great-Molasses-Flood"
+  }
+ },
+ {
+  "id": "2026-12-05-herculaneum-scrolls",
+  "date": "2026-12-05",
+  "n": 4,
+  "cat": "ai",
+  "label": "AI",
+  "kind": "Recent · 2025–26",
+  "title": "AI is reading scrolls that Vesuvius burned to charcoal",
+  "hook": "For nearly 2,000 years, hundreds of scrolls from a Roman villa were lumps of carbon that crumbled at a touch. Now X-rays and machine learning are reading them without opening a single page.",
+  "body": [
+   "Picture a roll of paper that has been baked black in a fire, so brittle that it shatters if you try to unroll it. In the 1750s, an Italian farmer digging a well near the ancient town of Herculaneum struck a lavish villa buried by the eruption of Mount Vesuvius in 79 CE. Inside was a library of hundreds of scrolls, all carbonized by the volcano's heat. Early scholars tried to open them, and many crumbled. Today more than 600 remain unopened.",
+   "The problem is not just fragility. The ancient writers used carbon-based ink, and the scrolls themselves are now carbon too. Trying to spot the letters in an X-ray scan is a bit like hunting for pencil marks on a charcoal briquette. Brent Seales, a computer scientist at the University of Kentucky, spent decades on the problem, and his team showed that machine learning could pick out ink in X-ray scans of carbonized papyrus that human eyes could not see.",
+   "The process works in stages. First, a rolled scroll is scanned with intense X-rays from a synchrotron, a giant ring-shaped machine that accelerates particles to produce extremely bright light. The European facility used for some scans cost 150 million euros from 21 nations, and a single scroll can generate up to 300 terabytes of data. Next, software traces each tightly wound layer and flattens it into a flat digital sheet, a step called virtual unwrapping. Finally, AI models trained to recognize ink mark where the letters are.",
+   "In 2023, Seales teamed up with tech investors Nat Friedman and Daniel Gross to launch the Vesuvius Challenge, offering more than $1 million in prizes and posting the scan data for anyone to try. Within months, a computer science student revealed the first word ever read inside an unopened scroll: \"porphyras,\" Greek for purple. Soon participants had recovered about 2,000 characters from a passage about pleasures such as music and food.",
+   "Then, in 2025, a scroll known as PHerc. 172, kept at Oxford's Bodleian Libraries, gave up its title. It was On Vices, by Philodemus, an Epicurean philosopher who lived in Herculaneum more than a century before the eruption. Two computer scientists at the University of Würzburg, Marcel Roth and Micha Nowak, won $60,000 for deciphering it, while another researcher, Sean Johnson, spotted the title independently. The ink was unusually legible, possibly because it contained something denser, such as lead.",
+   "In June 2026 the project reported far more. Over 70 columns of text have now been recovered from PHerc. 172. A scroll in Naples that had been given a readability score of zero after a failed attempt to open it in the 1980s yielded nearly 1.5 meters of continuous text, possibly a Stoic work linked to the philosopher Chrysippus. And another scroll revealed the title On Gods, Book 8, proving that a work previously known only from its first book ran to at least eight."
+  ],
+  "why": "Hundreds of unopened scrolls may hold lost works of ancient philosophy and literature, and this project is a vivid case of AI doing careful, checkable scholarship alongside human experts.",
+  "src": {
+   "title": "Smithsonian Magazine",
+   "url": "https://www.smithsonianmag.com/smart-news/these-ancient-scrolls-have-been-a-tantalizing-mystery-for-2000-years-researchers-just-deciphered-a-title-for-the-first-time-180986639/"
+  }
+ },
+ {
+  "id": "2026-12-05-hass-avocado",
+  "date": "2026-12-05",
+  "n": 5,
+  "cat": "food",
+  "label": "Food",
+  "kind": "From history",
+  "title": "The mailman who grew the world's favorite avocado by accident",
+  "hook": "A Pasadena letter carrier nearly chopped down a seedling that refused to take a graft. That stubborn tree became the Hass avocado, and he earned less than $5,000 from it.",
+  "body": [
+   "Rudolph Hass was not a botanist. Born in Milwaukee in 1892, he left school after tenth grade, at 15, and spent years selling things door to door, from silk ties to Maytag washing machines. In 1923 he moved to Pasadena, California, and in 1925 he took a job with the post office at 25 cents an hour, hauling heavy mail sacks on foot.",
+   "That same year he bought a small avocado grove in La Habra Heights, planted with Fuerte trees, the leading variety of the time. To start new trees, he bought seeds from a nurseryman in Whittier named A. R. Rideout. Rideout collected avocado seeds wherever he could find them, including restaurant scraps, so nobody knows what tree Hass's famous seed actually came from. Nature had already done the cross-pollinating.",
+   "The plan was to use the seedlings as rootstock. Grafting is a bit like plant surgery: you attach a branch from a proven variety onto a young tree, and the tree grows that variety's fruit. Hass tried at least twice to graft Fuerte branches onto one vigorous seedling, and both times it failed. He thought about cutting it down. A professional grafter named Caulkins advised him to keep it and, in effect, just leave it alone and see what happens.",
+   "The tree produced odd, bumpy fruit with dark green skin that turned purplish-black as it ripened. Hass's children liked it, and the family agreed it tasted as good as the Fuerte, or better. As the harvest grew, Hass sold the extras to his coworkers at the post office and at a roadside stand by the grove.",
+   "In 1935 he patented the tree as US Plant Patent No. 139 and struck a deal with a nurseryman, Harold Brokaw, to receive 25 percent of the proceeds. It should have made him comfortable. Instead, so many growers ignored the patent that over its 17-year life Hass earned less than $5,000 in royalties. A failing heart moved him from walking his route to driving it. In 1948 he planted an 80-acre orchard in Fallbrook, which bore its first crop in 1952. The patent expired that August, and in October he died, weeks after a heart attack, at 60.",
+   "His backyard tree outlived him by half a century. After a ten-year struggle with a root rot disease, the original Hass tree died at 76 and was cut down in September 2002. A 2019 genetic study found the variety is a mix of roughly 61 percent Mexican and 39 percent Guatemalan avocado ancestry.",
+   "By the early 21st century, Hass avocados made up about 80 percent of the avocados grown worldwide, and about 95 percent of California's commercial crop. The next time you mash one into guacamole, you are eating the legacy of a mail carrier's failed graft."
+  ],
+  "why": "One lucky seed from a nursery's scrap pile now accounts for most of the world's avocados, a reminder of how much of our food supply rests on chance and a few patient growers.",
+  "src": {
+   "title": "Wikipedia: Hass avocado",
+   "url": "https://en.wikipedia.org/wiki/Hass_avocado"
+  }
+ },
+ {
   "id": "2026-12-04-berlin-tunnel",
   "date": "2026-12-04",
   "n": 1,
