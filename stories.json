@@ -1,5 +1,125 @@
 [
  {
+  "id": "2026-12-06-paxton-crystal-palace",
+  "date": "2026-12-06",
+  "n": 1,
+  "cat": "eng",
+  "label": "Engineering",
+  "kind": "From history",
+  "title": "The giant lily leaf that taught a gardener to build a palace",
+  "hook": "In 1850, Britain's experts had 245 designs for a great exhibition hall and none that would work. The winner came from a gardener who had floated his daughter on a lily pad.",
+  "body": [
+   "Picture a leaf more than four feet across, floating on still water, strong enough to hold up a small child. Flip it over and you see why: thick ribs radiate out from the center like the spokes of a wheel, and thinner cross-ribs lash the spokes together. The result is light, flexible and surprisingly stiff. In 1849 an English gardener named Joseph Paxton turned that leaf over, studied its underside, and went on to design one of the most famous buildings of the nineteenth century.",
+   "Paxton was a farmer's seventh son, born in Bedfordshire in 1803, who started work as a garden boy at 15. While working at the Horticultural Society's gardens in Chiswick, he caught the eye of the 6th Duke of Devonshire, who made him head gardener at Chatsworth, one of England's grandest estates, when Paxton was only about 20. He arrived at around 4:30 in the morning and had finished a full morning's work before 9. Over the following years he built an arboretum, a rock garden and a fountain twice the height of Nelson's Column. He also became obsessed with glasshouses. His Great Conservatory at Chatsworth, begun in 1836, was the largest glass building of its time and a testing ground for putting up iron and glass in prefabricated, factory-made pieces.",
+   "Then came the lily. Seeds of the giant Amazon water lily, then called Victoria regia, had sprouted at Kew Gardens but never flowered. In 1849 a seedling was given to Paxton, who entrusted its care to his gardener Eduard Ortgies. Within two months its leaves were four and a half feet wide, and a month later it bloomed. Paxton tested a leaf by floating his daughter Annie on it, then designed a new glasshouse for the plant whose structure borrowed the leaf's pattern of ribs and cross-ribs.",
+   "Meanwhile, London had a problem. Britain was planning a Great Exhibition for 1851 in Hyde Park, and a Royal Commission held an international competition for the building. It received 245 designs. Only two were even remotely suitable, and all of them would take too long to build and were too permanent, while the public and Parliament were already uneasy about building in the park. Paxton, who was also a director of the Midland Railway, mentioned an idea to its chairman, John Ellis. Ellis gave him nine days to produce plans.",
+   "At a Midland Railway board meeting in Derby, Paxton reportedly doodled on a sheet of blotting paper and then held up his first sketch: a vast, airy hall of iron and glass. That scrap survives today in the Victoria and Albert Museum. When some commissioners resisted, Paxton went around them and published his design in the Illustrated London News, where it was widely acclaimed.",
+   "The numbers that followed still astonish. The building stretched 1,848 feet long, 408 feet wide and 108 feet high, and used about 4,500 tons of iron and more than 293,000 panes of glass. Because the parts were standardized, about 2,000 men put it up in just eight months, and glaziers working from special rolling trolleys moved so fast that one man fixed 108 panes in a single day. It became known as the Crystal Palace. Paxton was knighted, along with engineer Charles Fox and building committee chairman William Cubitt.",
+   "After the exhibition, the palace was taken down and rebuilt at Sydenham in south London, where it stood until a fire destroyed it in 1936. Its deeper legacy was the method: an enormous building assembled quickly from identical, mass-produced parts, worked out by a self-taught gardener who had looked very closely at a leaf."
+  ],
+  "why": "The Crystal Palace proved that huge buildings could be assembled from standardized factory-made parts, and it is a famous early case of biomimicry, the practice of borrowing designs from living things that engineers still use today.",
+  "src": {
+   "title": "Wikipedia: Joseph Paxton",
+   "url": "https://en.wikipedia.org/wiki/Joseph_Paxton"
+  }
+ },
+ {
+  "id": "2026-12-06-leopard-cats-china",
+  "date": "2026-12-06",
+  "n": 2,
+  "cat": "arch",
+  "label": "Archaeology",
+  "kind": "Recent · 2025",
+  "title": "China's first village cats were a different species entirely",
+  "hook": "For about 3,500 years, the cats hunting mice around Chinese farms weren't house cats at all but wild leopard cats. Ancient DNA shows the house cat only arrived along the Silk Road during the Tang dynasty.",
+  "body": [
+   "Imagine a farming village thousands of years ago. Grain draws mice and rats, and the rodents draw a small spotted cat that slips in at night to hunt them. Everyone benefits, and nobody necessarily owns the cat. Archaeologists have long found cat bones at early Chinese settlements and assumed they were part of the familiar story of the house cat spreading around the world. A new genetic study says that story was about the wrong animal.",
+   "In a paper published in November 2025 in the journal Cell Genomics, a team at Peking University analyzed ancient DNA from 22 cats recovered at 14 archaeological sites in China. The remains spanned about 5,400 years, from the Neolithic Yangshao culture to the 20th century. DNA matters here because the bones of different small cats can look alike, but their genes reveal which species they belonged to.",
+   "The result was a surprise. Every cat from before roughly AD 200 turned out to be a leopard cat, a native wild species with spotted fur. Leopard cats are not the ancestors of today's pets, which descend from wildcats of the Near East and Africa. Yet for about 3,500 years, leopard cats were the cats living around Chinese farms, drawn by the rodents that thrived near fields. A bowl from around 168 BC even shows a spotted cat with a long striped tail that looks very much like one.",
+   "Biologists call this kind of arrangement commensalism: one species benefits from living near another without being domesticated by it. Kathryn Lord of UMass Chan Medical School, who was not involved in the study, suggested the leopard cats were opportunists that lived near people but not in their homes, and were probably less tame than house cats.",
+   "Then the leopard cats vanished from the record. After the Han dynasty, around the third century AD, they disappear from human sites, during a period of wars and economic and population decline. When stability and food returned, leopard cats could have come back, but by then a rival was on its way. Paleogeneticist He Yu of Peking University says house cats filled the same niche and won out partly because they were tamer.",
+   "The earliest true house cat in the study came from Tongwan City, a site in Shaanxi province, dated to between AD 706 and 883, during the Tang dynasty. Its maternal line traced back to Near Eastern wildcats, and cats of the same era from Kazakhstan carried matching genetic signatures, pointing to travel along the Silk Road trade routes. By reconstructing its genome, the team concluded it probably had short fur and was white or white-spotted. Fittingly, in Chinese paintings from the Tang era to the 20th century, 85 percent of the cats shown have some white.",
+   "The leopard cats didn't disappear from the world, only from the hearth. They still live wild in Beijing's suburbs, drawn by trash and rodents, and they are one parent of the modern Bengal cat breed. As geneticist Elinor Karlsson put it, adapting to human environments \"is an evolutionary process like everything else.\""
+  ],
+  "why": "The study shows that living alongside people isn't a one-way road to domestication: wild animals move in when human settlements help them and drift away when they don't, a pattern still playing out in cities today.",
+  "src": {
+   "title": "EurekAlert! (Peking University): The late arrival of domestic cats in China",
+   "url": "https://www.eurekalert.org/news-releases/1108686"
+  }
+ },
+ {
+  "id": "2026-12-06-wojtek-bear",
+  "date": "2026-12-06",
+  "n": 3,
+  "cat": "hist",
+  "label": "History",
+  "kind": "From history",
+  "title": "The bear who enlisted, drank beer and hauled shells at Monte Cassino",
+  "hook": "Army rules banned pets, so a Polish unit found a loophole: they enlisted their bear cub as a private, with a pay book and a serial number. He finished the war a corporal.",
+  "body": [
+   "On April 8, 1942, Polish troops traveling across Iran, from the port of Pahlavi toward Tehran, met a young Iranian boy with an unusual find: a brown bear cub whose mother had been shot by hunters. The soldiers were far from home, and the cub was very small. Neither side knew it yet, but the bear was about to join an army.",
+   "Accounts differ on exactly how the cub changed hands. One says soldiers bought him from a shepherd near Hamadan. Another credits an 18-year-old refugee named Irena Bokiewicz, who urged Lieutenant Anatol Tarnowiecki to buy him. For three months he lived at a refugee camp near Tehran, mostly in Irena's care. At first he had trouble swallowing, so he was fed condensed milk from an old vodka bottle. In August 1942 he was given to a Polish transport unit, later called the 22nd Artillery Supply Company, and the men named him Wojtek.",
+   "He grew up as one of the troops. He ate fruit, marmalade, honey and syrup, drank coffee in the mornings, and developed a taste for beer, which became his favorite reward. He also ate or smoked cigarettes. He wrestled with the soldiers, learned to salute, and on cold nights slept beside them to keep them warm.",
+   "Then the company hit a bureaucratic wall. British transport regulations banned mascots and pets. The solution was pure army logic: if a bear couldn't travel as a pet, he could travel as a soldier. Wojtek was officially drafted into the Polish Army as a private, with his own pay book, rank and serial number, 253, and two assigned caretakers, Henryk Zacharewicz and Lew Worzowski.",
+   "His service took him through Iraq, Syria and Egypt to Italy, where in 1944 Polish forces fought in the Battle of Monte Cassino. By then he weighed about 200 pounds. According to the story his comrades told, he watched the men unload 100-pound crates of artillery shells, a job that normally took four men, copied them, and carried crates himself without ever dropping one. Historians have debated how accurate that is, though at least one British soldier's account supports it. The company adopted a new emblem, a bear carrying an artillery shell, and Wojtek was later promoted to corporal. Visiting generals and statesmen made a point of meeting him.",
+   "After the war the company was posted to Scotland, near Hutton in Berwickshire, and a Polish-Scottish association made Wojtek an honorary member. When the unit was demobilized in November 1947, he went to live at Edinburgh Zoo. Journalists and former soldiers came to see him, and he was a frequent guest on the BBC children's program Blue Peter. He died at the zoo on December 2, 1963, aged 21, weighing nearly 1,100 pounds and standing more than six feet tall.",
+   "Today statues and memorials to Wojtek stand in Edinburgh, Kraków, Szczecin, Sopot, Grimsby and London, and in 2019 a marble statue was unveiled at Cassino itself. Not bad for an orphaned cub found by a roadside in Iran, who joined an army because of a rule about pets."
+  ],
+  "why": "Wojtek's story keeps alive the lesser-known journey of the Polish soldiers who fought for the Allies through the Middle East and Italy in World War II, far from their own occupied country.",
+  "src": {
+   "title": "Wikipedia: Wojtek (bear)",
+   "url": "https://en.wikipedia.org/wiki/Wojtek_(bear)"
+  }
+ },
+ {
+  "id": "2026-12-06-blatten-glacier",
+  "date": "2026-12-06",
+  "n": 4,
+  "cat": "env",
+  "label": "Environment",
+  "kind": "Recent · 2025",
+  "title": "A Swiss village emptied nine days before a glacier buried it",
+  "hook": "In May 2025, scientists watching a crumbling peak above the village of Blatten raised the alarm. Residents were gone by May 19. Nine days later, a torrent of rock and ice destroyed most of the village.",
+  "body": [
+   "Picture a heavy load of gravel dumped onto a sheet of ice on a slope. The weight presses down, the base of the ice can start to melt, and that meltwater acts like grease. If the load keeps growing, the ice can begin to creep downhill, then speed up, then slide. That, in rough terms, is what scientists think may have happened above the Swiss village of Blatten in the spring of 2025, and the most remarkable part of the story is not what was destroyed but who wasn't there.",
+   "Blatten sat in a valley in southwestern Switzerland, beneath the Birch Glacier and a peak called the Kleiner Nesthorn. Scientists had kept watch on the glacier since it released several damaging avalanches in the 1990s. Over the past decade, the measurements showed something odd: while the glacier's steep upper sections thinned, the ice near its lower end grew up to 50 feet thicker, insulated by a blanket of rock that had fallen onto it.",
+   "In mid-May 2025, the rocky slopes above the glacier began to fail. Rockfalls became frequent and debris piled up on the lower glacier. Authorities made a hard call, and by May 19 Blatten's residents had been evacuated. Countries like Switzerland watch dozens of glaciers using drones, satellites, sensors and ground measurements, and the readings here were alarming. By May 27, according to a report from the Swiss Federal Institute of Technology in Zurich, known as ETH Zürich, the glacier was moving an estimated 33 feet a day.",
+   "On the afternoon of May 28, it let go. A rock and ice avalanche swept down the valley side, ran about 1.6 miles down the valley, and surged as high as 790 feet up the opposite slope. It buried most of Blatten, destroying about 90 percent of the village, and dammed the Lonza River, which then flooded part of what was left. NASA's Landsat 9 satellite photographed the debris the next day. Swiss authorities reported one person missing.",
+   "The avalanche was exceptionally large for the Alps, and big slides from gently sloping glaciers are relatively rare. The causes are still being studied. Besides the weight of rock on the ice, some scientists point to thawing permafrost, the permanently frozen ground that helps hold high mountain slopes together, though they say they cannot yet link it to this rockfall. A note from Swiss researchers said climate change likely contributed.",
+   "For glaciologist Rachel Carr of Newcastle University, Blatten was \"the least worst scenario\": monitoring and a timely evacuation meant the village was empty when it was destroyed. But the case also shows the limits of science. Researchers still cannot predict which glacier will collapse next, or when, and ETH Zürich glaciologist Daniel Farinotti said he would pay a lot of money to be able to answer that question. The risk is highest in the Himalayas and Andes, where many communities depend on farming and herding that a single collapse can wipe out for years.",
+   "Blatten's mayor, Matthias Bellwald, promised that the village would be rebuilt, and offered residents a dry piece of comfort: the glacier, he noted, cannot collapse twice."
+  ],
+  "why": "Blatten has become a case study in how close monitoring and early evacuation can turn a deadly disaster into a costly but survivable one, a lesson that matters for the millions of people worldwide who live downstream of melting glaciers.",
+  "src": {
+   "title": "NASA Earth Observatory: Glacier Collapse Buries Swiss Village",
+   "url": "https://science.nasa.gov/earth/earth-observatory/glacier-collapse-buries-swiss-village-154387/"
+  }
+ },
+ {
+  "id": "2026-12-06-pheasant-island",
+  "date": "2026-12-06",
+  "n": 5,
+  "cat": "world",
+  "label": "World & culture",
+  "kind": "From history",
+  "title": "The tiny island that changes countries every six months",
+  "hook": "In the river between Spain and France sits an island smaller than two acres. It is Spanish for half the year and French for the other half, and it once hosted the talks that ended a war.",
+  "body": [
+   "Imagine sharing a car with your neighbor: you get it for six months, they get it for the next six, and the two families have kept the deal going for more than a century. Now make the car an island and the neighbors two countries. That is Pheasant Island, a sliver of land in the Bidasoa River between the Spanish town of Irun and the French town of Hendaye.",
+   "The island is tiny: about 1.7 acres, roughly 650 feet long and 130 feet wide as of 2018, and only about 20 feet above the water at its highest point. Nobody lives there, and despite the name there are no pheasants; the name may come from a misreading of a French word connected to passage or tolls. It is also slowly eroding, and the two towns have taken steps to stabilize its banks.",
+   "Its great moment came in 1659. France and Spain had spent years at war and needed a neutral patch of ground to make peace, and an island in the middle of the border river fit perfectly. There, Spain's Luis Méndez de Haro and France's chief minister, Cardinal Mazarin, held 24 conferences that produced the Treaty of the Pyrenees. A stone monument in the middle of the island marks the meeting.",
+   "The island's next role was royal. The young French king, Louis XIV, met his future wife, Maria Theresa of Spain, there, and a year later, at what became known as the Meeting on the Isle of Pheasants, she said goodbye to her father, King Philip IV, before crossing into France. The island played matchmaker again in 1721, when Louis XV met his intended bride, Mariana Victoria of Spain. That match fell through, and he married Marie Leszczyńska instead.",
+   "The modern arrangement is wonderfully bureaucratic. The island is a condominium, a territory ruled jointly by two countries, and it is often called the smallest in the world. Spain's naval commander at Hondarribia holds authority from February 1 to July 31, and a French official holds it from August 1 to January 31. That French post, a regional deputy director for the sea and coast, still carries the title \"viceroy of Pheasant Island.\" One past holder was the naval officer Julien Viaud, better known as the novelist Pierre Loti. Alternating rule has been in force since 1902.",
+   "Day to day, the mayors of Irun and Hendaye look after the island in turn. Municipal workers come over every six months to clean and garden, and naval personnel from San Sebastián and Bayonne land every five days to check on it. The public is almost never allowed on, except on rare heritage days or at the twice-yearly handover, which comes with flags, delegates and diplomats. At low tide it can sometimes be reached on foot from the Spanish side.",
+   "There is one more twist. The official border follows the river's deepest channel, which runs along the island's northern, French-facing shore, so on a map the whole island sits on the Spanish side of the line. Yet the two countries chose to share it anyway, turning a scrap of riverbank into a small working symbol of peace that has changed hands, right on schedule, for more than 120 years."
+  ],
+  "why": "Shared sovereignty is rare and often contentious, but Pheasant Island shows a low-stakes version that has run smoothly for over a century, alongside other jointly governed places from Lake Constance to Antarctica.",
+  "src": {
+   "title": "Wikipedia: Pheasant Island",
+   "url": "https://en.wikipedia.org/wiki/Pheasant_Island"
+  }
+ },
+ {
   "id": "2026-12-05-wald",
   "date": "2026-12-05",
   "n": 1,
