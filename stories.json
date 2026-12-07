@@ -1,5 +1,120 @@
 [
  {
+  "id": "2026-12-07-elizebeth-friedman",
+  "date": "2026-12-07",
+  "n": 1,
+  "cat": "spies",
+  "label": "Spies",
+  "kind": "From history",
+  "title": "The English major who broke three Nazi Enigma machines",
+  "hook": "She was hired to hunt for secret messages hidden in Shakespeare. Instead she cracked rumrunners' codes and a Nazi spy network in South America, and J. Edgar Hoover took the credit.",
+  "body": [
+   "In 1916, a young English literature graduate named Elizebeth Smith took an odd job on a country estate in Geneva, Illinois. Riverbank Laboratories belonged to a wealthy textile merchant, George Fabyan, and her first assignment was to help a researcher named Elizabeth Wells Gallup prove that Francis Bacon had hidden secret messages inside the works of Shakespeare. The theory was wrong, and decades later Elizebeth would co-write the book that demolished it. But the work taught her how to look for patterns in text, and it introduced her to a plant biologist on the staff, William Friedman.",
+   "The two married in May 1917, and it was Elizebeth who drew William into codebreaking. When the United States entered World War I, Fabyan set up a cipher department under the couple and offered its services to the government. They trained codebreakers for several agencies and worked out many of the principles of modern cryptology. Fabyan was so determined to keep them that he intercepted their mail, but in 1921 they left for government work in Washington.",
+   "Then came Prohibition. Picture a smuggler's boat sitting just offshore, radioing in Morse code to contacts on land about where and when to drop its liquor. To keep the Coast Guard from listening in, the smugglers scrambled their messages using ciphers, systems that swap or shuffle letters according to a secret rule. The Coast Guard hired Elizebeth Friedman in 1922, on a temporary basis, to clear a backlog of these intercepts. Over three years she solved more than 12,000 messages by hand, work that fed into some 650 prosecutions. In 1931 she was put in charge of a small team, making her the head of the only American codebreaking unit ever run by a woman.",
+   "She also had to explain her work to juries. She testified as an expert witness in 33 cases, including a 1933 New Orleans trial of agents of the Consolidated Exporters Corporation that ended with five ringleaders convicted. In 1935, her decoding of 23 messages helped the United States defeat a $350,000 Canadian claim over a sailing vessel called the I'm Alone, by showing who really owned it. In 1937 she broke a complex Chinese cipher for Canadian investigators chasing an opium gang, without knowing the language.",
+   "During World War II her unit moved under the Navy, and it became the main American source of intelligence on Operation Bolívar, a clandestine German network in South America led by an SS agent named Johannes Siegfried Becker. Her team solved several cipher systems, including three Enigma machines, the German cipher devices that Britain's Bletchley Park was also attacking. The two groups solved the machines independently, at about the same time. Over the war her team decoded about 4,000 messages sent over 48 radio circuits.",
+   "Yet the public credit went elsewhere. The FBI under J. Edgar Hoover ran a publicity campaign after the war that never mentioned Friedman or the Coast Guard, and she had sworn a Navy oath to keep her role secret until she died. She did. When she died in 1980, at 88, her role was still largely unrecognized. Her wartime work was not declassified until 2008. Today an NSA building carries her name alongside her husband's."
+  ],
+  "why": "Much of modern signals intelligence rests on methods she helped invent, and her story is a sharp reminder that secrecy can erase the people who did the work from the history books.",
+  "src": {
+   "title": "Wikipedia: Elizebeth Smith Friedman",
+   "url": "https://en.wikipedia.org/wiki/Elizebeth_Smith_Friedman"
+  }
+ },
+ {
+  "id": "2026-12-07-flipping-plankton",
+  "date": "2026-12-07",
+  "n": 2,
+  "cat": "sci",
+  "label": "Science",
+  "kind": "Recent · 2026",
+  "title": "Ocean plankton keep flipping their spirals, all at once, worldwide",
+  "hook": "For millions of years, tiny sea shells have suddenly switched from coiling right to coiling left across entire oceans. A 2026 study argues each flip is the fossil fingerprint of a hidden species taking over the planet.",
+  "body": [
+   "Look closely at a snail shell and you will see it spirals one of two ways, like a screw thread that turns either clockwise or counterclockwise. Biologists call this handedness. Now shrink that shell to microscopic size, pierce it with tiny holes, and put it on a single-celled creature drifting in the open ocean. That is a planktonic foraminifer, or foram. When forams die, their shells rain down and pile up on the seafloor, layer upon layer, leaving a record of the ocean's past.",
+   "In some species of foram, almost every individual coils the same way, in some cases up to 97 percent. Stranger still, the favored direction sometimes reverses, and the switch seems to happen at the same moment in widely separated oceans. The Swiss micropaleontologist Hans Bolli noticed these shifting preferences in the early 1950s. In 1959, David Ericson of Columbia University's Lamont Geological Observatory studied one North Atlantic species and found left-coiling shells during ice-age cold spells and right-coiling ones in warmer times. He proposed that temperature flipped the shells, which would have made them a handy natural thermometer.",
+   "The tidy explanation did not hold. In 2006, the geneticist Kate Darling showed that the left- and right-coiling forms of Ericson's species were actually two separate species, each with its own direction. The right-coiling one now has its own name. In 2013, Yurika Ujiié found that handedness in several species from several oceans did not track temperature at all. The flips were real, but nobody knew what drove them.",
+   "In May 2026, the University College London micropaleontologist Bridget Wade and colleagues pulled together five decades of studies covering about 56 million years, publishing their synthesis in the Proceedings of the National Academy of Sciences. The pattern was everywhere. One species switched to mostly left-coiling about 15.4 million years ago. Another flipped left around 15.1 million years ago, then back to right around 10 million years ago. A third has coiled almost entirely right for the last 860,000 years, but before that it lurched back and forth in worldwide shifts that each took only a few thousand years.",
+   "That speed is the clue. The authors argue the flips happen too quickly to be gradual evolution. Instead, they point to cryptic species: groups that look identical but are genetically distinct, often living in different bodies of water. Every so often one of these hidden groups gains an advantage and sweeps across the oceans, replacing the others. Wade compared it to the way COVID-19 variants rose and replaced one another. Most such takeovers leave no trace in the fossils. Only when the winner happens to coil the opposite way does the sweep become visible. In this view, coiling direction is not useful in itself; it is just a label that happens to show who won.",
+   "Not everyone thinks the case is closed. The genetic cause of coiling is still unknown, lab-grown forams do not reliably reproduce the fossil ratios, and Darling and Ujiié note that a flip that looks instant in the rock could have taken a thousand years or more, carried along by ocean currents. Darling, though, is blunt about what the switches mean: \"Flipping, in my opinion, means they've speciated.\""
+  ],
+  "why": "Scientists read foram shells to reconstruct ancient oceans and climates, so knowing that a flip can mark a hidden species takeover rather than a temperature change matters for reading that record correctly. It also shows evolution can move in sudden global sweeps, much like a virus.",
+  "src": {
+   "title": "Quanta Magazine",
+   "url": "https://www.quantamagazine.org/why-do-these-fossil-shells-flip-their-spirals-every-few-millennia-20260911/"
+  }
+ },
+ {
+  "id": "2026-12-07-yap-stone-money",
+  "date": "2026-12-07",
+  "n": 3,
+  "cat": "econ",
+  "label": "Economics",
+  "kind": "From history",
+  "title": "The island where money sat on the seafloor and still counted",
+  "hook": "On the Pacific island of Yap, money came as limestone wheels up to 12 feet across, hauled hundreds of miles by canoe. When one sank in a storm, its owners simply kept spending it.",
+  "body": [
+   "Imagine a stone wheel taller than a grown man, with a hole in the middle, propped up in a jungle clearing. The largest surviving one, on Rumung island near the village of Riy, is 3.6 meters (12 feet) across, half a meter thick and weighs about 4,000 kilograms. Most are far smaller, around a foot or two across. These are rai stones, the traditional money of Yap, an island group in Micronesia in the western Pacific.",
+   "The strange part is that Yap has none of this stone. The pale calcite formed as flowstone on cave walls in Palau, about 400 kilometers away. Yapese legend says a man named Anagumang, sent by a god with seven companions, first found it there. Getting it home was an ordeal. A village chief would authorize an expedition of dozens of young men that could last for years. They carved rough disks in the caves, shaped and polished them with tools of stone or giant clam shell, drilled out the center, and paddled home by canoe on a return route that could exceed 1,000 kilometers. Big stones rode on bamboo rafts that were set adrift on the currents and later recovered and towed. Men died at the quarries and at sea, and stones were often lost.",
+   "A stone's worth depended on its size and craftsmanship, but above all on its history. A stone that cost lives to bring home was worth more. Rai changed hands at marriages, in inheritances, in political deals and alliances, and as ransom for warriors killed in battle, but only rarely for something as ordinary as food.",
+   "Here is the clever part. Because the big stones were too heavy to move, nobody moved them. Ownership lived in the community's memory, in the spoken history of each stone. To pay someone, you did not roll a boulder to their house; everyone simply agreed that the stone now belonged to them, and that transfer became part of its story. One famous stone fell from a canoe into the Pacific during a storm on the voyage home. Everyone agreed it still existed down on the seafloor, so it went on being traded, even though no one alive had seen it.",
+   "Then came a lesson in inflation, which is what happens when the supply of money grows and each piece buys less. In 1871 an Irish-American named David Dean O'Keefe was shipwrecked near Yap. He used iron tools and European ships to help the Yapese bring back far larger stones, far faster, in exchange for copra and sea cucumbers. The Yapese valued these easy new stones less than the old ones, and the flood of supply dragged down the currency's worth. The trade ended in the early 1900s amid Spanish and German trade disputes.",
+   "In 1991 the economist Milton Friedman held up Yap as a mirror. He compared it to the gold vault at the Federal Reserve Bank of New York, where bars change owners without ever leaving the building. A 2022 paper by Jo Lindsay Walton pushed back, arguing that Western writers have often used Yap to argue their own economic debates rather than to understand Yapese history. Today about 6,000 large stones remain on Yap, still used in traditional exchanges and stamped onto the state's license plates."
+  ],
+  "why": "Yap makes vivid an idea that bank databases and digital currencies rely on today: money is, at bottom, a shared record everyone agrees to trust about who owns what.",
+  "src": {
+   "title": "Wikipedia: Rai stones",
+   "url": "https://en.wikipedia.org/wiki/Rai_stones"
+  }
+ },
+ {
+  "id": "2026-12-07-rubber-carbon-black",
+  "date": "2026-12-07",
+  "n": 4,
+  "cat": "tech",
+  "label": "Technology",
+  "kind": "Recent · 2026",
+  "title": "Why soot makes tires tough: a century-old puzzle finally cracked",
+  "hook": "For about 100 years, tire makers have mixed soot into rubber to make it strong, without truly knowing why. In 2026, 1,500 computer simulations finally gave an answer, and it comes down to rubber's stubborn refusal to change volume.",
+  "body": [
+   "Stretch a rubber band and watch it: it gets longer and thinner at the same time. Plain rubber like that is soft and floppy, nowhere near strong enough to bear heavy loads. But mix in carbon black, a fine soot-like powder, and the result is tough enough for tires, industrial seals, aerospace and power-plant parts, and medical devices. That basic recipe has barely changed in about a century.",
+   "What nobody could fully explain was why it works. Scientists argued about it for decades, and in practice tire companies buy many grades of carbon black and pick among them by trial and error. That is a lot of guesswork for a global tire industry worth roughly $260 billion, and for parts where failure matters. David Simmons, an engineering professor at the University of South Florida, points to the 1986 Challenger disaster, which he attributes to a rubber gasket that got too cold.",
+   "Three explanations had competing fans. In one, the carbon particles link up into chain-like networks inside the rubber. In another, they act like glue, stiffening the rubber around them. In a third, they simply take up space, forcing the remaining rubber to stretch farther. Each captured part of the truth, and none was complete on its own.",
+   "The trouble is that the action happens at a scale far too small to watch directly. So Simmons, postdoctoral scholar Pierre Kawak and doctoral student Harshad Bhapkar built it in a computer instead, using molecular dynamics, a kind of simulation that tracks how hundreds of thousands of individual atoms push and pull on one another. They ran 1,500 simulations, about 15 years of computing time spread across many processor cores over several months. Their first models did not match real-world measurements, so they reworked them using ideas from older research until they did. The study appeared in the Proceedings of the National Academy of Sciences in April 2026.",
+   "The answer has a technical name, Poisson's ratio mismatch, but a kitchen-drawer picture explains it. Poisson's ratio describes how much a material thins sideways when you stretch it. Now think of a sealed syringe full of water: pulling the plunger is hard, because the water refuses to expand. Rubber is like that water; it strongly resists changing its volume. Normally it dodges the problem by thinning as it stretches. But the carbon black particles act like tiny props that keep the rubber from thinning. Stretched with no way to slim down, the rubber would have to grow in volume, and it fights back. That resistance is the extra stiffness and strength.",
+   "The old theories, it turns out, were not rivals. Particle networks, sticky surfaces and space-filling all feed the same volume-resisting effect, which the team describes as the first complete explanation of rubber reinforcement. The practical hope is to escape tire designers' \"Magic Triangle\" of fuel efficiency, grip and durability, where improving two usually costs the third, by designing on purpose instead of by trial and error."
+  ],
+  "why": "Many everyday materials are still tuned by trial and error; understanding the mechanism could mean longer-lasting, grippier, more fuel-efficient tires and safer rubber parts in planes and power plants. It also shows simulation reaching places experiments cannot.",
+  "src": {
+   "title": "University of South Florida News",
+   "url": "https://www.usf.edu/news/2026/usf-scientists-solve-100-year-old-mystery-behind-rubber-that-powers-modern-life.aspx"
+  }
+ },
+ {
+  "id": "2026-12-07-allegri-miserere",
+  "date": "2026-12-07",
+  "n": 5,
+  "cat": "music",
+  "label": "Music",
+  "kind": "From history",
+  "title": "The forbidden Vatican song a teenage Mozart carried out in his head",
+  "hook": "A haunting psalm was supposedly locked inside the Sistine Chapel, under threat of excommunication. Then 14-year-old Mozart heard it once and wrote it down from memory. At least, that's the legend.",
+  "body": [
+   "Around 1638, Gregorio Allegri, a singer in the papal choir, set Psalm 51 to music. Its first word in Latin, Miserere, means \"have mercy,\" and the piece was written for the exclusive use of the Sistine Chapel during Tenebrae, the solemn services of Holy Week before Easter. It became one of the most famous pieces of music in the world precisely because, for generations, you were supposed to be able to hear it in only one room.",
+   "Its sound is simple to picture. Two choirs, one of five voices and one of four, take turns singing verses of the psalm, alternating with plain chant, a single melody sung in unison. The choral verses use a style called falsobordone, in which voices chant the words together in rich chords rather than weaving separate melodies. At the very end both choirs join for a nine-voice finale. The whole thing lasts about 12 to 14 minutes. Crucially, the Sistine singers decorated it with ornaments, little flourishes and embellishments that were passed down by ear and rarely written on paper.",
+   "Legend grew around that exclusivity. According to one popular telling, the piece was never to leave the chapel, \"under threat of excommunication.\" An often repeated claim says only three authorized copies existed outside the Vatican, held by Emperor Leopold I, the King of Portugal and the scholar Padre Martini.",
+   "Enter Wolfgang Amadeus Mozart, 14 years old, visiting Rome with his father Leopold during Holy Week of 1770. As the story goes, he heard the Miserere at a Wednesday service, went back to their lodgings, where he shared a bed with his father, and wrote out the entire piece from memory that same day. He reportedly went back to hear it again and check his score. A few months later Pope Clement XIV summoned him back to Rome, praised his genius, and on July 4, 1770, made him a knight of the Order of the Golden Spur. In 1771 the music historian Charles Burney published an edition in London, and the secret was out.",
+   "It is a wonderful story, and historians have poked holes in it. The only source is a letter Leopold wrote to his wife on April 14, 1770, which contains confusing and seemingly contradictory statements. Copies were in fact circulating in Rome, and the piece had been performed in London since around 1735, so Mozart, who spent 1764 and 1765 in London, may have heard it before. He had also visited Padre Martini, owner of one of those copies, on the way to Rome. The Sistine singers' unwritten ornaments, together with the chapel's exclusive claim on the piece, are what fed the legend of secrecy.",
+   "The twist is that the version most people love today is not quite Allegri's. Its famous soaring high C, a dazzling test for the boy soprano who sings it, traces back to an edition by William Smyth Rockstro published in 1880, which Wikipedia's account calls the subject of \"a most bizarre musicological error.\" A 1963 recording by the choir of King's College, Cambridge, made that version a global favorite."
+  ],
+  "why": "The Miserere shows how legends attach themselves to genius, and how much music lives in performance traditions passed person to person rather than in the notes on a page.",
+  "src": {
+   "title": "Wikipedia: Miserere (Allegri)",
+   "url": "https://en.wikipedia.org/wiki/Miserere_(Allegri)"
+  }
+ },
+ {
   "id": "2026-12-06-paxton-crystal-palace",
   "date": "2026-12-06",
   "n": 1,
