@@ -1,5 +1,120 @@
 [
  {
+  "id": "2026-12-08-leavitt-yardstick",
+  "date": "2026-12-08",
+  "n": 1,
+  "cat": "astro",
+  "label": "Astronomy",
+  "kind": "From history",
+  "title": "The deaf “computer” who handed astronomers a ruler for the universe",
+  "hook": "Paid 30 cents an hour to study photographs of the sky, Henrietta Leavitt noticed that certain stars blink at a pace that gives away their true brightness. That clue let Hubble prove the universe is vastly bigger than anyone thought.",
+  "body": [
+   "Imagine standing on a dark country road, looking down a long row of streetlights. If you knew every bulb was exactly the same strength, you could tell how far away each one was just from how dim it looked. Astronomers around 1900 had no such luck. A faint star might be a weak star close by or a brilliant one unimaginably far away, and nothing in its light said which. What they needed was a “standard candle,” a kind of star whose true brightness you could know in advance. The person who found one was not allowed to operate a telescope.",
+   "Henrietta Swan Leavitt was born in Lancaster, Massachusetts, in 1868, a minister's daughter who studied Greek, philosophy, analytic geometry and calculus at the school that became Radcliffe College, and took her first astronomy course in her final year. An illness after college left her progressively deaf. She started at the Harvard College Observatory as an unpaid volunteer, one of the women director Edward Pickering employed as “computers.” Women there could not run the telescopes, so they pored over the glass photographic plates the telescopes produced, measuring and cataloging stars by eye. When Leavitt finally drew a wage, it was 30 cents an hour.",
+   "Pickering assigned her the variable stars, stars whose brightness rises and falls, in the Large and Small Magellanic Clouds, two hazy patches of the southern sky. The plates came from a Harvard telescope in Arequipa, Peru. By comparing plates taken on different nights, Leavitt identified 1,777 variable stars. In a 1908 paper she slipped in an observation that would turn out to be enormous: the brighter variables seemed to have longer periods, meaning they took longer to complete one cycle of brightening and dimming.",
+   "In 1912 she followed up with 25 stars of one particular type, called Cepheid variables, in the Small Magellanic Cloud. Her key insight was beautifully simple. All of those stars sat in the same distant cloud, so they were all at roughly the same distance from Earth. Any difference in how bright they looked therefore had to be a real difference in how bright they were. When she plotted brightness against the logarithm of the period, a scale on which every doubling of the blink time is an equal step, the points fell along a straight line. As she put it, “a straight line can be readily drawn.” Time the blink, and you know the star's true power. The Cepheids were the streetlights.",
+   "One piece was missing: her line showed how bright Cepheids were compared with one another, not in absolute terms. About a year later the Danish astronomer Ejnar Hertzsprung measured the distances to several Cepheids in our own galaxy, which pinned the scale in place. Harlow Shapley then used the method to show that the Sun sits far from the center of the Milky Way. In 1923 and 1924 Edwin Hubble found Cepheids in the Andromeda nebula and other fuzzy patches, and their blink rates proved those patches were separate galaxies, far outside our own. Hubble later combined Leavitt's yardstick with measurements of galaxies' light to show that the universe is expanding. He often said she deserved a Nobel Prize.",
+   "She never knew how far her line would reach. Shapley became the observatory's director in 1921 and made her head of stellar photometry, the measurement of starlight, but she died of stomach cancer that December, at 53. In 1924 the Swedish mathematician Gösta Mittag-Leffler set out to nominate her for the Nobel Prize, only to learn she had been dead for three years. The prize is not awarded posthumously. Astronomers now call her discovery Leavitt's law."
+  ],
+  "why": "Every distance to another galaxy rests on her straight line. It is also a perfect classroom example of how a log scale can turn a messy pattern into a simple linear relationship, and of careful data work outrunning the people at the telescope.",
+  "src": {
+   "title": "Wikipedia: Henrietta Swan Leavitt",
+   "url": "https://en.wikipedia.org/wiki/Henrietta_Swan_Leavitt"
+  }
+ },
+ {
+  "id": "2026-12-08-hummingbird-tag",
+  "date": "2026-12-08",
+  "n": 2,
+  "cat": "wild",
+  "label": "Wildlife",
+  "kind": "Recent · 2025–26",
+  "title": "A hummingbird flew Alabama to Alaska, and strangers' phones tracked it",
+  "hook": "A rufous hummingbird carrying a solar tag the weight of a rice grain flew 4,055 miles in 38 days, the longest hummingbird migration ever recorded. Its trail was picked up by whatever smartphones happened to be nearby.",
+  "body": [
+   "Tracking a bird is, at heart, a weight problem. A goose can carry a GPS backpack. A hummingbird, and most of them weigh less than five grams, can carry almost nothing; researchers try to keep any device under about 3 percent of an animal's body weight. That has left the journeys of the smallest migrants largely a mystery, pieced together from leg bands that tell you where a bird started and, with a lot of luck, where someone happened to catch it again.",
+   "A team led by animal physiologist Emma Rhodes of the University of Memphis tried something new. In the spring of 2025 they glued a tag called BlūMorpho between the shoulder blades of 11 hummingbirds near coastal Alabama and the Florida Panhandle: four rufous hummingbirds and seven ruby-throated hummingbirds. Each tag weighs 0.06 grams, about as much as a grain of rice. It has no battery and stores no data. A tiny solar panel charges a capacitor, a component that holds a small burst of electricity, and the tag spends it sending out a short signal every three seconds.",
+   "That signal is the clever part. It uses Bluetooth, the same short-range radio your phone uses to talk to wireless earbuds. Any compatible smartphone or computer within about 200 meters can hear the chirp and relay it to the researchers. Instead of building receivers along a migration route, the team let the birds fly past the devices people already carry. Older systems, such as the Motus network of radio towers, can only hear a tag when it passes near one of their towers.",
+   "One adult male rufous hummingbird, tagged on March 27, 2025, in Lillian, Alabama, made the trip of the study. His pings traced a path across northern Mexico and then up the Pacific Flyway, the great western bird highway along the coast. On May 3 he turned up in Juneau, Alaska. He had covered about 4,055 miles, or 6,526 kilometers, in 38 days, the longest hummingbird migration ever recorded. The previous record belonged to a female rufous banded in Florida in 2010 and later found in Alaska about 3,500 miles away.",
+   "The other birds were surprising in quieter ways. Members of the same species did not follow a single script. Another rufous wandered a winding 23-day route through eastern states, including a loop of about 214 miles into Tennessee. Two ruby-throated males tagged on the same day flew north on nearly parallel paths about 50 miles apart, while a third ruby-throated bird went southeast, from Alabama into Florida. The team published the results in 2026 in the journal Ecology and Evolution.",
+   "The method has real limits. The solar tags go quiet at night, and in remote country with no phones nearby, a bird simply drops off the map. The glue gave out after an average of about 47 days, and the long-term effects of wearing a tag are still unknown. But both species are declining, and the researchers argue that knowing where individual birds actually go is exactly what conservation planning has been missing."
+  ],
+  "why": "For the tiniest migrants, conservationists have mostly been guessing about routes and stopovers. A tag light enough for a hummingbird, read by the phones we already carry, starts turning those guesses into maps.",
+  "src": {
+   "title": "Gizmodo: Scientists finally found a way to track hummingbirds",
+   "url": "https://gizmodo.com/scientists-finally-found-a-way-to-track-hummingbirds-and-one-just-broke-a-migration-record-2000844838"
+  }
+ },
+ {
+  "id": "2026-12-08-tea-heist",
+  "date": "2026-12-08",
+  "n": 3,
+  "cat": "food",
+  "label": "Food",
+  "kind": "From history",
+  "title": "The botanist in disguise who smuggled tea out of China",
+  "hook": "In 1848 a Scottish plant hunter dressed as a Chinese official and walked into tea country to steal an empire's secret. Most of his plants died, but what he learned changed the world's tea supply anyway.",
+  "body": [
+   "By the 1840s Britain ran on tea, and China controlled the world's supply. Britain had been paying for much of it with opium smuggled into China, and when Chinese officials destroyed confiscated opium, Britain sent warships. The British East India Company, which ruled much of India, wanted a way out of depending on China altogether: grow its own tea in India. For that it needed plants from the very best Chinese gardens, and people who knew how to turn leaves into a drink worth buying.",
+   "The man it chose was Robert Fortune, a Scottish botanist who had grown up poor and learned his trade with his hands rather than in a university. He had already spent years collecting plants in China and written a travel book about it. In 1848 the Company sent him into China's interior, which was closed to foreigners. His instructions told him to “avail yourself of every opportunity of acquiring information” about growing tea.",
+   "To get there, he became someone else. Fortune wore the clothing of a Chinese mandarin, a high official, while his servant, Wang, walked ahead announcing him as a wise official from a distant province. Disguise was not unusual for European travelers of the era, but Fortune used it to reach remote parts of Fujian, Guangdong and Jiangsu that few Europeans had ever seen.",
+   "At a tea factory in the Wu Si Shan hills he learned two things that startled the British. First, green tea and black tea come from the very same plant; the difference lies entirely in how the leaves are processed. Second, the green tea made for export was being colored with Prussian blue, a pigment, and gypsum, the mineral in plaster. By Fortune's estimate it came to more than half a pound of the stuff per hundred pounds of tea. British drinkers had been paying for dye. He brought samples home, and they were displayed at the Great Exhibition in London in 1851.",
+   "Stealing knowledge was one thing; moving living plants across oceans was another. Fortune used Wardian cases, sealed glass boxes that work like miniature greenhouses, to keep his tea plants alive on the voyage to India. He is also widely reported to have brought skilled Chinese tea makers to India on contract, to teach planters and gardeners the craft that no book described.",
+   "Then came the twist. Most of the Chinese plants set out in India's northwestern provinces died. British taste ran to strong, dark tea, and the native Assam variety already growing in India turned out to suit it better than Fortune's Chinese selection. Nor was he the first to carry Chinese tea plants to India. But the expertise he gathered helped build the tea industries of Assam and Sri Lanka, and within his lifetime India overtook China as the world's largest tea grower. Writer Sarah Rose has called it “the greatest single act of corporate espionage in history.” Fortune himself, she says, believed plants belonged to everyone. He died in London in 1880."
+  ],
+  "why": "It is a classic case of industrial espionage reshaping a global economy, and a reminder that the hardest thing to copy is usually know-how, not the raw material itself.",
+  "src": {
+   "title": "Smithsonian: The Great British Tea Heist",
+   "url": "https://www.smithsonianmag.com/history/the-great-british-tea-heist-9866709/"
+  }
+ },
+ {
+  "id": "2026-12-08-alexandria-lighthouse",
+  "date": "2026-12-08",
+  "n": 4,
+  "cat": "arch",
+  "label": "Archaeology",
+  "kind": "Recent · 2026",
+  "title": "How the Lighthouse of Alexandria shrugged off 18 earthquakes",
+  "hook": "A new 3D rebuild of the ancient world's most famous lighthouse, shaken by simulated quakes, suggests its builders gave it a hidden advantage: an unusually thick base set directly on natural ground.",
+  "body": [
+   "Picture a tower about 100 meters tall, roughly the height of a 30-story building, standing at the mouth of a busy harbor more than 2,000 years ago. A fire burns at its top by night, and a mirror flashes sunlight by day, guiding ships past the reefs and shoals into port. This was the Pharos, the lighthouse of Alexandria in Egypt. Ptolemy I commissioned it and his son Ptolemy II finished it; the work took 12 years and cost 800 talents of silver. Its name became the everyday word for “lighthouse” in Greek, French (phare) and Spanish (faro).",
+   "The tower came with a legend, too. Its architect is usually said to be Sostratus of Cnidus, and the Greek writer Lucian told a story that Sostratus carved his own name into the stone, covered it with plaster bearing the king's name, and waited for the plaster to crumble away. Whatever the truth, the building outlasted everyone involved. It stood for almost 1,600 years on a coast that shakes, through 18 recorded earthquakes. Quakes in 796 and 951 damaged it, and in 956 the top 20 meters fell. A powerful earthquake in 1303 finally put the light out, and by 1480 Sultan Qaitbay had built a fort on the site from its fallen stone.",
+   "The question of how it lasted so long has been taken up by Isabelle Hairy, an archaeologist and architect with France's national research agency, CNRS, who has led underwater excavation of the ruins in Alexandria's harbor since 1997. Divers have recorded 4,896 stone blocks and almost 3,000 fragments of construction metal scattered across about two hectares of seafloor. That is less than a tenth of the original building. In June 2025 the team raised its largest pieces, including the lintel and side posts of a monumental doorway weighing 70 to 80 tonnes. Some stones in the base turned out to be recycled from Old Kingdom pyramids.",
+   "Volunteer engineers from La Fondation Dassault Systèmes then helped turn the evidence into a 3D model, combining the excavated blocks with pictures of the lighthouse on ancient coins, lamps, mosaics and engraved glass, and with medieval Arabic descriptions. The result is surprisingly intricate: a causeway on 16 arches leading to an entrance 13 meters high, and inside, 67 rooms over nine levels, linked by a ramp wide enough for two horsemen to ride side by side. The exterior was built as three stacked sections whose proportions follow harmonic ratios.",
+   "Then the team shook it. They ran seismic simulations on the model with earthquakes up to magnitude 6.5. The tower's secret, they concluded, was an unusually thick base resting directly on natural ground, which let it ride out quakes lasting up to 10 seconds without major damage. Hairy called it the most significant civil engineering feat of the ancient world, and “surprisingly modern.”",
+   "The excavation also turned up something nobody expected: pieces of a previously unknown monument, an Egyptian-style pylon, the massive gateway familiar from Egyptian temples, built using Greek techniques. It is a small, fitting detail for a city where two building traditions met."
+  ],
+  "why": "Ancient builders had no science of earthquakes, yet they made a skyscraper that outlasted 16 centuries of them. Virtual models now let researchers test those builders' choices, and the lighthouse's name still shines in the words for lighthouse across Europe.",
+  "src": {
+   "title": "Popular Science: Lighthouse of Alexandria survived 18 earthquakes",
+   "url": "https://www.popsci.com/technology/lighthouse-of-alexandria-earthquake-simulation/"
+  }
+ },
+ {
+  "id": "2026-12-08-new-york-paris-race",
+  "date": "2026-12-08",
+  "n": 5,
+  "cat": "sport",
+  "label": "Sport",
+  "kind": "From history",
+  "title": "The 1908 car race from New York to Paris, the long way",
+  "hook": "Six cars left Times Square in a snowy February to drive to Paris by way of Alaska and Siberia. The winner rolled in 169 days later and needed a stranger's bicycle lamp to finish.",
+  "body": [
+   "In 1908 the automobile was still an unreliable novelty, and outside the cities America had few roads worth the name. So two newspapers, the New York Times and the Paris daily Le Matin, sponsored a race to settle what a car could really do. The plan was audacious: drive west from New York across the United States, ship the cars to Alaska, drive across it, make a 150-mile sea crossing from Nome over the Bering Strait to Siberia, then motor across Russia and Europe to Paris. The prize was a trophy weighing 1,400 pounds.",
+   "On February 12, 1908, a quarter of a million people lined Broadway, and at 11:15 a.m. a gunshot in Times Square started the race. Six cars from four nations rolled out with 17 men aboard: three French cars, a De Dion-Bouton, a Motobloc and a Sizaire-Naudin; a German Protos; an Italian Züst; and an American Thomas Flyer from Buffalo. The Flyer's crew included driver Montague Roberts and George Schuster, a 35-year-old mechanic and test driver for the Thomas company.",
+   "Crossing America in winter was brutal. The cars met foot-deep snow in upstate New York, then blizzards, freezing cold and sandstorms. Where no road existed at all, crews drove straddling railroad tracks, bouncing from tie to tie for hundreds of miles. The Italians accused the Americans of cheating by using rail lines and a trolley car. Still, the Thomas Flyer reached San Francisco in 41 days, 8 hours and 15 minutes, the first winter crossing of the United States by car.",
+   "Then the plan fell apart. The Flyer landed in Valdez, Alaska, on April 8, and Schuster concluded that a car could only cross Alaska if it was taken apart and hauled by dogsled. The organizers rerouted everyone: back to Seattle, by steamer across the Pacific to Japan, then on to Vladivostok, with the Americans credited 15 days for their wasted detour. Siberia in the spring thaw was worse than snow. At times progress was measured in feet. The Flyer sank into a mudhole and lost a day to repairs, and a single wrong turn cost Schuster 15 hours.",
+   "The Germans got to Paris first. Lieutenant Hans Koeppen's Protos arrived on July 26 at 6:15 p.m. But the Protos had ridden a train from Ogden, Utah, to Seattle and skipped Japan, and its penalties came to 30 days. When the Thomas Flyer reached Paris on July 30, after some 16,700 kilometers, it won by 26 days, still the largest winning margin in motorsport. Even the finish had a snag: at the Place de l'Opéra a policeman stopped the car because it had no lights, until a man on a bicycle pulled off his headlamp and set it in the Flyer beside Schuster. Schuster was the only American to travel the whole way. The Züst came in third that September.",
+   "Fame did not save the maker. The Thomas company collapsed five years later, and at its auction the winning car was simply lot 1829, the “Famous New York to Paris Racer.” Today the Flyer and its trophy sit in the National Automobile Museum in Reno, Nevada, and Schuster was inducted into the Automotive Hall of Fame in 2010."
+  ],
+  "why": "The race helped persuade the public that cars were reliable machines, not toys, and its tales of mud and railroad ties fed loud calls for better roads, the first step toward the highways we now take for granted.",
+  "src": {
+   "title": "Wikipedia: 1908 New York to Paris Race",
+   "url": "https://en.wikipedia.org/wiki/1908_New_York_to_Paris_Race"
+  }
+ },
+ {
   "id": "2026-12-07-elizebeth-friedman",
   "date": "2026-12-07",
   "n": 1,
