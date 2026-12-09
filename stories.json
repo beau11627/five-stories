@@ -1,5 +1,122 @@
 [
  {
+  "id": "2026-12-09-kettering-plesetsk",
+  "date": "2026-12-09",
+  "n": 1,
+  "cat": "spies",
+  "label": "Spies",
+  "kind": "From history",
+  "title": "The schoolboys who found a secret Soviet rocket base by radio",
+  "hook": "In 1966 a physics class in an English market town, armed with a £25 army-surplus radio and a wire strung between buildings, worked out that the USSR was launching satellites from a site it would not admit existed for another 17 years.",
+  "body": [
+   "Picture a police siren passing you on the street. As it races toward you the pitch climbs, and the instant it goes by the pitch drops. Nothing about the siren changed; its motion squeezed the sound waves together as it approached and stretched them apart as it left. Physicists call this the Doppler effect, and it works for radio waves as well as sound. In 1966, a physics teacher in Kettering, England, decided his pupils should hear it for themselves, from satellites.",
+   "The teacher was Geoff Perry, who taught at Kettering Grammar School in Northamptonshire and was fascinated by spaceflight. A colleague, Derek Slater, was a radio enthusiast who helped him put together the kit: an old Second World War army receiver called a CR 100, bought for about £25, a borrowed signal generator, and a length of wire strung between two school buildings as an aerial. The setup lived at the back of the physics classroom. Boys came in before lessons and during lunch breaks to log the signals as satellites passed overhead.",
+   "The lesson was meant to be simple. A satellite's radio tone should rise as it approached, fall as it moved away, and the shape of that change told you how close it came and how fast it was going. With enough passes, you could work out its orbit. But the class noticed that one Soviet satellite, Kosmos 112, sounded slightly different from the rest, and when they worked out its path the numbers did not fit.",
+   "Every orbit is tilted at some angle to the equator, and that tilt is set largely by where the rocket took off. The Soviet Union's known launch site was Baikonur, in Kazakhstan. Using the satellite's tilt, the boys traced its track around an old globe with a piece of wire and found it could not have come from Baikonur. When a second launch gave them more data, the tracks converged on a spot more than 2,000 miles away, in northern Russia near a place called Plesetsk.",
+   "Perry sent the result to a specialist journal and the local paper, and at first hardly anyone cared. Then a television crew turned up, and the story went around the world. Shortly before Christmas 1966, The New York Times reported on a secret Soviet missile base first identified by grammar school pupils. Headlines claimed the schoolboys had beaten the Americans to it.",
+   "They almost certainly had not. Western intelligence very likely already knew about Plesetsk; it just kept that knowledge classified. One of the pupils, Bob Christy, later said he assumed the Soviets knew the site existed too, and that what the school did was make it public. One historian has suggested the story also suited Western governments, because it made a supposedly secret Soviet program look faintly ridiculous. The USSR did not acknowledge Plesetsk until 1983.",
+   "The tracking never stopped. Perry's pupils and volunteers around the world became the Kettering Group, which kept listening to Soviet satellites for decades and often deduced what they were for from the coded signals they sent home. Perry was made an MBE in 1973. Another former pupil, Michael Sinnett, summed it up: what started as a physics lesson became a world event."
+  ],
+  "why": "This is open-source intelligence decades before the term was common: careful measurement of publicly available signals by people with no clearance at all. Today amateur analysts track satellites, ships and aircraft the same way, and sometimes reveal what governments would rather keep quiet.",
+  "src": {
+   "title": "The Daily Star: Kettering Cosmos, how school children exposed a Soviet secret",
+   "url": "https://www.thedailystar.net/science/kettering-cosmos-how-school-children-exposed-soviet-secret-1209694"
+  }
+ },
+ {
+  "id": "2026-12-09-mona-lisa-theft",
+  "date": "2026-12-09",
+  "n": 2,
+  "cat": "art",
+  "label": "Art",
+  "kind": "From history",
+  "title": "The theft that made the Mona Lisa the world's most famous painting",
+  "hook": "Before 1911, the Mona Lisa wasn't even the most famous painting in its own room at the Louvre. Then a handyman carried it out under his smock, and crowds lined up to stare at the empty wall.",
+  "body": [
+   "On Monday, August 21, 1911, the Louvre was closed, as it was every Monday. Around seven in the morning a man in the white smock worn by museum workers walked in through a staff door. His name was Vincenzo Peruggia, an Italian handyman who had done work at the museum. In the empty Salon Carré he lifted a small painting on wood off its four iron pegs, carried it to a service stairway, and stripped away its protective case and frame. A plumber, assuming he was a fellow employee, unlocked a door for him, and he walked out into Paris with Leonardo da Vinci's portrait under his clothes.",
+   "Nobody noticed for more than a day. It was a painter who had come to make a copy who finally saw the bare hooks and raised the alarm. The museum shut for a week. When it reopened, people streamed in to look at the blank space where the painting had hung; one of them was the writer Franz Kafka. Newspapers around the world ran the story, and The New York Times reported that 60 detectives were on the case.",
+   "The investigation was a comedy of errors. Police arrested the poet Guillaume Apollinaire and questioned the young Pablo Picasso. Rumors blamed the German Kaiser and even the American banker J.P. Morgan. Detectives searched passengers on ocean liners. They interviewed Peruggia twice, yet never treated him as a serious suspect. His thumbprint was on the glass case, and his fingerprints and photograph were already in police files, but nobody compared them.",
+   "Meanwhile the most wanted painting in the world sat in a trunk in Peruggia's room in Paris, where it stayed for about two years. In late 1913 he saw advertisements from antique dealers in an Italian newspaper and wrote to a Florence gallery owner, Alfredo Geri, signing himself Leonardo V. Geri brought along Giovanni Poggi, director of the Uffizi Gallery, who confirmed the painting was genuine. Police arrested Peruggia at his hotel on December 12, 1913, after 28 months on the run.",
+   "Peruggia claimed he was a patriot returning an Italian treasure taken by Napoleon. Experts doubt that, since his letters home talked about making his fortune, and he had earlier tried to sell it to a dealer in London who laughed at him. Still, the Italian court was sympathetic. He was sentenced to a year and 15 days and served only about seven months after an appeal. Soon after the trial, the First World War broke out and pushed him off the front pages for good.",
+   "The real twist is what the theft did to the painting. Critics had only begun calling the Mona Lisa a masterwork in the 1860s, and before 1911 it was known mostly inside the art world. Two years of headlines, wanted posters and wild theories turned it into a household name almost overnight. Peruggia stole a painting and returned a celebrity."
+  ],
+  "why": "Fame is not purely a measure of quality; stories, scandal and media attention can make one object stand for an entire art form. The same dynamics shape which songs, books and online posts become iconic today.",
+  "src": {
+   "title": "Wikipedia: Vincenzo Peruggia",
+   "url": "https://en.wikipedia.org/wiki/Vincenzo_Peruggia"
+  }
+ },
+ {
+  "id": "2026-12-09-sperm-whale-vowels",
+  "date": "2026-12-09",
+  "n": 3,
+  "cat": "lang",
+  "label": "Language",
+  "kind": "Recent · 2025",
+  "title": "Slow down a sperm whale's clicks and you hear vowels",
+  "hook": "Sperm whales talk in bursts of clicks. When linguists stripped out the timing and sped the sound up, two distinct vowel-like sounds appeared, plus combinations that resemble the 'oi' in 'coin.'",
+  "body": [
+   "Say \"ah,\" then \"ee,\" and notice that your voice box does the same job both times. What changes is the shape of your mouth, which boosts some pitches and damps others. Those boosted bands of sound are called formants, and they are how listeners tell vowels apart. A vowel, in other words, is not one tone but a recognizable pattern of emphasis layered on top of a buzz.",
+   "Sperm whales do not hum or sing. They communicate with clicks, short sharp pulses grouped into rhythmic packets called codas. A coda might be a handful of clicks in a particular pattern, and whales trade codas back and forth in what looks like conversation. For decades, researchers analyzed codas mainly by counting the clicks and measuring the gaps between them, the way you might study Morse code.",
+   "Project CETI, short for Cetacean Translation Initiative, has spent about five years listening to sperm whales using tags, buoys and underwater and aerial drones. Its team includes marine biologists, roboticists, cryptographers and AI researchers. In 2024 the group reported that coda rhythms combine like a kind of phonetic alphabet, a set of building blocks rather than a fixed list of signals.",
+   "The new step came from a linguist, Gašper Beguš of the University of California, Berkeley, who leads CETI's language work. He used a type of machine learning called a generative adversarial network, which pits two programs against each other until one learns to produce convincing imitations of the data; studying what the program learned can reveal which features of a sound matter. That pointed the team away from click timing and toward the sound inside each click.",
+   "Whale clicks are made by structures called phonic lips, which work far more slowly than human vocal folds. When the researchers removed the long gaps and sped the clicks up, the spectral patterns looked strikingly like human speech. They found two distinct vowel-like patterns, which they labeled with the letters a and i, along with several diphthongs, pairs of vowels sliding into each other. The i sound could be long or short, as vowels are in some human languages, and some coda types showed a preference for the a sound.",
+   "The study, published in November 2025, comes with heavy caveats. Nobody knows what any of these sounds mean, and the vowel comparison is an analogy rather than proof that whales have language as humans do. Beguš himself has stressed that the AI only points researchers in a direction and humans still have to do the detailed analysis. But he argues the whales produce these sounds deliberately, and almost all of them do it.",
+   "\"We have a case of underwater vowels,\" Beguš said. The ocean may have been full of them all along, hidden because we were listening at the wrong speed."
+  ],
+  "why": "It shows how a change of perspective, here literally a change of playback speed, can reveal structure that was invisible in decades of data. It also hints that some features of human speech may have evolved more than once in very different animals.",
+  "src": {
+   "title": "UC Berkeley: Sperm whales communicate in ways similar to humans",
+   "url": "https://ls.berkeley.edu/node/1987"
+  }
+ },
+ {
+  "id": "2026-12-09-fram-drift",
+  "date": "2026-12-09",
+  "n": 4,
+  "cat": "explore",
+  "label": "Exploration",
+  "kind": "From history",
+  "title": "The explorer who froze his ship into the ice on purpose",
+  "hook": "Wreckage from a ship crushed off Siberia washed up years later in Greenland. Fridtjof Nansen read that as a map, built a ship shaped to be squeezed upward by ice, and let the Arctic carry him for three years.",
+  "body": [
+   "In 1879 the American naval ship Jeannette froze into the sea ice north of Siberia. The ice slowly crushed it, and its crew set out for the Siberian coast; only 11 of the 33 men survived. Then something odd happened. A few years later, objects from the Jeannette turned up on the coast of Greenland, thousands of miles away on the other side of the Arctic. Greenlanders had long gathered driftwood that seemed to come from Siberia, too.",
+   "A young Norwegian scientist named Fridtjof Nansen saw what those clues implied. The ice over the Arctic Ocean was not a still lid but a slow river, flowing from the Siberian side across the top of the world toward Greenland. If wreckage could ride that current, so could a ship, as long as the ice did not destroy it. His plan was to sail into the pack deliberately, freeze in, and let the drift carry him across, perhaps right past the North Pole.",
+   "The trick was the hull. Most ships have steep sides, so when ice floes press together they grip the hull like a vise. Nansen's ship, the Fram, was built with a rounded, bowl-like bottom. When the ice squeezed, there was nothing for it to grab, and the ship would be pushed up and ride on top instead of being crushed.",
+   "Nansen and 12 men left Norway in 1893 with supplies for about five years, sailed east along the Siberian coast and pushed into the ice north of the Lena River. The design worked. The Fram drifted, locked in the ice, for more than a thousand days. But the current did not carry it over the Pole, and it never got much past 86 degrees north.",
+   "So in 1895 Nansen and one companion, Hjalmar Johansen, left the ship with dogs, sleds and kayaks to try for the Pole on skis. Ridges of jumbled ice stopped them a little beyond 86 degrees north, and they turned south toward Franz Josef Land, a group of islands hundreds of miles away. There they spent the winter in a stone hut, living on bear and walrus and burning blubber for heat. The next June they reached an English base at Cape Flora and found their way home. In August 1896 the Fram broke free and reached Norway too, and the two parties were reunited in Tromsø.",
+   "Nansen did not reach the Pole, but the drift was a scientific triumph. It ended the old idea of an open sea around the Pole, showed the Arctic basin was deep ocean, and confirmed the transpolar drift that had carried the Jeannette's wreckage. Nansen also noticed the ice moved at an angle to the right of the wind, which he blamed on Earth's rotation. The scientist V. W. Ekman later turned that observation into the standard mathematical theory of wind-driven ocean currents."
+  ],
+  "why": "Nansen's idea of freezing a research platform into the ice became a scientific method: more than 50 drifting stations have followed, and today satellites and buoys track the same Arctic drift as the ice thins.",
+  "src": {
+   "title": "Woods Hole Oceanographic Institution: Nansen and the drift of the Fram",
+   "url": "https://www2.whoi.edu/site/beaufortgyre/history/nansen-and-the-drift-of-the-fram-1893-1896"
+  }
+ },
+ {
+  "id": "2026-12-09-oldest-ice-core",
+  "date": "2026-12-09",
+  "n": 5,
+  "cat": "earth",
+  "label": "Earth science",
+  "kind": "Recent · 2025",
+  "title": "Drilling 2.8 kilometers down for air that is 1.2 million years old",
+  "hook": "A European team spent four Antarctic summers at minus 35°C to pull up ice holding bubbles of ancient air. Their target is a mystery: about a million years ago, Earth's ice ages suddenly changed their rhythm, and nobody knows why.",
+  "body": [
+   "Imagine a snowfall that never melts. Each year's snow lands on the last, gets pressed into ice, and traps tiny pockets of the air above it. Thousands of years later, those layers are a library. The chemistry of the ice records how cold it was, and the bubbles are actual samples of the old atmosphere, carbon dioxide and all. Drill deep enough into the right patch of Antarctica and you can read backward through time.",
+   "For years the record stood at about 800,000 years, from a core drilled by a European project called EPICA. That was long enough to reveal the familiar pattern of ice ages, cold glacial periods alternating with warm spells. But it was not long enough to reach one of the strangest events in Earth's recent history.",
+   "Until roughly a million years ago, the ice ages came and went about every 41,000 years. Then, in a shift known as the Mid-Pleistocene Transition, the rhythm stretched to about every 100,000 years, and nobody has a settled explanation for why. Scientists suspect greenhouse gases played a part. To test that, they need air from before and during the change, which means ice older than anything yet recovered.",
+   "The follow-up project, Beyond EPICA Oldest Ice, brought together 12 institutions from 10 European countries, coordinated by Italy and funded by the European Union. The team picked a spot called Little Dome C, near the Concordia research station in East Antarctica, after years of surveying for ice that was old, thick and undisturbed. Then 16 scientists and support staff camped there each summer for four years, working at an average temperature around minus 35°C.",
+   "In early January 2025 the drill hit bedrock, 2,800 meters down. The upper 2,480 meters hold a continuous climate record, with some stretches packing as much as 13,000 years of history into a single meter of ice. Analysis of the ice puts its age at about 1.2 million years, and possibly older. Below that lies about 210 meters of heavily deformed ice of unknown origin. Dorthe Dahl-Jensen of the University of Copenhagen chairs the science consortium, and Julien Westhoff led the work in the field as chief scientist, capping roughly a decade of collaborative planning. Along the way the team even found a layer of ash at 969 meters, from an eruption of Antarctica's Mount Berlin about 70,000 years ago.",
+   "The cores went into an ice storage cave in Antarctica. Next comes the slow work of extracting the trapped gases and reading what they say. One sobering comparison is already possible. The Italian scientist Carlo Barbante noted that today's carbon dioxide levels are about 50 percent above the highest levels of the past 800,000 years. And the drill itself may have one more gift: Richard Alley of Penn State, who was not involved, pointed out that reaching bedrock could reveal Earth history older than any of the ice above it."
+  ],
+  "why": "Knowing how carbon dioxide and ice sheets behaved during the last great reshuffling of Earth's climate gives scientists a real-world test of how the climate system responds to change, which is exactly what we need to understand now.",
+  "src": {
+   "title": "University of Copenhagen: Historic drilling campaign reaches 1.2-million-year-old ice",
+   "url": "https://news.ku.dk/all_news/2025/01/historic-drilling-campaign-reaches-more-than-1.2-million-year-old-ice/"
+  }
+ },
+ {
   "id": "2026-12-08-leavitt-yardstick",
   "date": "2026-12-08",
   "n": 1,
