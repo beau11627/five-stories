@@ -1,5 +1,123 @@
 [
  {
+  "id": "2026-12-10-magnetar-gold",
+  "date": "2026-12-10",
+  "n": 1,
+  "cat": "astro",
+  "label": "Astronomy",
+  "kind": "Recent · 2025",
+  "title": "The 20-year-old signal that showed a star spraying out gold",
+  "hook": "In 2004 a dead star let loose a blast so strong it touched Earth's atmosphere. A faint glow afterward went unexplained for two decades, until astronomers realized they had been watching gold being made.",
+  "body": [
+   "Picture a refrigerator magnet, then imagine one more than ten trillion times stronger. That is roughly the field wrapped around a magnetar, a kind of neutron star. A neutron star is what is left when a massive star dies in a supernova and its core collapses into a tiny, extraordinarily dense remnant. In a magnetar, that monstrous magnetic field stores energy, and every so often the star releases it in a violent outburst.",
+   "On December 27, 2004, one of them did exactly that. Several satellites, including the European Space Agency's INTEGRAL observatory, caught a burst of gamma rays, the most energetic form of light, from a magnetar called SGR 1806-20, about 30,000 light-years away in our own galaxy. In half a second it released more energy than the Sun produces in a quarter of a million years. It was bright enough to disturb the upper layers of Earth's atmosphere from across the galaxy.",
+   "Astronomers worked out what caused the main blast. But the data held a loose end. After the giant flash, INTEGRAL recorded a dimmer gamma-ray glow from the same spot that lingered for several hours. A team described it in 2005, but nobody had a convincing explanation, and the puzzle sat in the archives.",
+   "Almost twenty years later, Anirudh Patel, a doctoral student at Columbia University working with astrophysicist Brian Metzger, was asking a different question: what elements could a magnetar flare forge? A giant flare can blast pieces of the star's crust into space, and inside that ejected material a rapid chain of nuclear reactions can build heavy elements. Shortly before the flare's 20th anniversary, Patel made rough calculations of the gamma-ray light those newborn elements would give off as their radioactive forms decayed. The predicted peak brightness and timing matched the mysterious 2004 afterglow. Eric Burns, a gamma-ray astronomer at Louisiana State University, brought the archival observations into the work, and records from two more spacecraft, NASA's RHESSI and Wind, backed up the result.",
+   "The team's conclusion, published in April 2025, was that the lingering glow was the signature of heavy elements being made in real time, and that this single flare produced a total mass of them greater than the planet Mars. Until then, only one kind of event had been confirmed to create the heaviest elements: the collision of two neutron stars, which Metzger had predicted in 2010 and which was observed in 2017. The magnetar flare became the second.",
+   "That matters because neutron star collisions have a timing problem. They tend to happen long after a galaxy's first stars die, too late to explain heavy elements found in very old stars. Magnetars, by contrast, existed early in cosmic history. The researchers estimate that giant flares like this one could account for about a tenth of our galaxy's elements heavier than iron, including some of the gold and platinum on Earth. As Metzger put it, the platinum in his wedding band \"may have been forged in such a cataclysmic event.\""
+  ],
+  "why": "Where gold comes from is one of astronomy's big open questions, and this result came not from a new telescope but from rereading old data with a new idea, a reminder that archives can hide discoveries for decades.",
+  "src": {
+   "title": "Columbia University News",
+   "url": "https://news.columbia.edu/node/8205"
+  }
+ },
+ {
+  "id": "2026-12-10-frances-kelsey",
+  "date": "2026-12-10",
+  "n": 2,
+  "cat": "med",
+  "label": "Medicine",
+  "kind": "From history",
+  "title": "The new FDA reviewer who refused to approve thalidomide",
+  "hook": "In 1960, a pharmacologist on her second assignment at the FDA kept saying no to a sleeping pill already sold in more than 40 countries. Then the babies abroad began to be born.",
+  "body": [
+   "In 1936 a young Canadian pharmacologist named Frances Oldham, fresh from a master's degree at McGill University, wrote to Dr. Eugene Geiling at the University of Chicago about joining his lab. The reply that offered her a place was addressed to \"Mr. Oldham.\" Geiling, it seems, assumed she was a man. She took the job anyway, and she later wondered whether a different first name would have cost her the chance.",
+   "The lab soon found itself solving a deadly mystery. In 1937 a medicine called Elixir Sulfanilamide was killing people, and the Food and Drug Administration asked Geiling's team to find out why. The culprit was the liquid the drug was dissolved in: diethylene glycol, the chemical used in antifreeze. The elixir killed 107 people, and the outcry led to a 1938 law requiring companies to show a drug was safe before selling it. She finished her PhD in 1938. By the time of her next big test, she was Dr. Frances Kelsey.",
+   "In 1960 she joined the FDA as a medical reviewer, one of just three people responsible for judging whether new drugs were safe. The system had soft spots. Many reviewers were part-time and underpaid, and if the agency did not act within 60 days, a drug was approved automatically. Kelsey's second application, a light workload that let her read it closely, was for a sedative called Kevadon from the company Richardson-Merrell. Its generic name was thalidomide, and it was already sold in more than 40 countries.",
+   "Kelsey was not impressed. The evidence of safety leaned on testimonials from doctors rather than careful studies. Then she read a December 1960 report in the British Medical Journal describing peripheral neuritis, painful nerve damage in the hands and feet, in people taking the drug. A simple sleeping pill, she reasoned, should not be capable of that. If it could reach and damage nerves, what might it do to a developing fetus?",
+   "Merrell resubmitted and pushed back, arguing that thalidomide was safer than the barbiturates then widely used as sleeping pills. Kelsey wrote to the company directly, suspecting it knew about the nerve damage and had not disclosed it. She kept asking for better data. The company grew frustrated, but the drug stayed off American pharmacy shelves.",
+   "Meanwhile, abroad, the answer to her question was arriving. Thalidomide taken in pregnancy caused severe birth defects. About 10,000 infants worldwide were affected, and many more died before birth, with thousands of cases in West Germany, Britain and Canada. Merrell withdrew its application in April 1962. Even unapproved, the drug still reached more than 1,200 American doctors and as many as 20,000 patients, and 17 American babies were born with defects. Without Kelsey, the toll could have been vastly larger.",
+   "That year Congress passed the Kefauver-Harris Amendment, which for the first time required oversight of clinical trials, informed consent from participants, and proof that a drug actually works. President Kennedy gave Kelsey the President's Award for Distinguished Federal Civilian Service; she was only the second woman to receive it. She went on to lead the FDA's office for scientific investigations for decades, retired at 90, and died in 2015 at 101."
+  ],
+  "why": "The rules that every new medicine still faces, from controlled trials to informed consent, grew directly out of this near miss, and they rest on one reviewer's willingness to ask an awkward question and keep asking it.",
+  "src": {
+   "title": "Smithsonian Magazine",
+   "url": "https://www.smithsonianmag.com/science-nature/woman-who-stood-between-america-and-epidemic-birth-defects-180963165/"
+  }
+ },
+ {
+  "id": "2026-12-10-moving-sofa",
+  "date": "2026-12-10",
+  "n": 3,
+  "cat": "math",
+  "label": "Math & computing",
+  "kind": "Recent · 2024–25",
+  "title": "How big a couch can you carry around a corner?",
+  "hook": "Anyone who has moved apartments knows the problem. Mathematicians spent nearly 60 years on the pure version, and the answer turned out to be a strange telephone-shaped couch drawn in 1992.",
+  "body": [
+   "Imagine carrying a couch down a narrow hallway that turns a sharp right angle. Push it straight and it jams at the corner. Tilt it up and you cheat, so suppose you cannot: the couch is a flat shape sliding on the floor, and the hallway is exactly one unit wide on both legs. You may slide it and rotate it any way you like. What is the largest floor area a couch can have and still make the turn?",
+   "The mathematician Leo Moser posed this \"moving sofa problem\" in 1966. Easy answers come quickly. A square one unit on a side slides to the corner, then slides down the new hallway. A half-circle of radius one does better: push it to the corner and spin it around its middle. Its area is about 1.57. But mathematicians suspected far better shapes existed.",
+   "In 1968 John Hammersley found one that looks like an old telephone handset: two quarter-circles joined by a rectangle, with a half-circle bite taken out of the bottom. The bite lets the couch hug the inside corner while it pivots. Its area is about 2.2074. Hammersley also proved that no sofa could ever beat about 2.8284. That left a gap between the best couch anyone had found and the most anyone could rule out.",
+   "In 1992 Joseph Gerver of Rutgers University tweaked the telephone into something subtler: a shape stitched together from 18 separate curved and straight pieces, with an area of about 2.2195. That number cannot even be written using familiar quantities like pi or square roots. Gerver showed that nudging its outline slightly would never make a bigger sofa that still fit, and he believed it was the best possible. Proving that was another matter. Later work narrowed the gap with heavy computer help, and experts assumed any final proof would need computers too.",
+   "Jineon Baek first met the problem in a blog post, and at first he treated it as a way to unwind. He had started graduate school at the University of Michigan in 2016, then left for four years of military service in South Korea. When he returned in 2021 he made the sofa his main project. His adviser, the algebraist Michael Zieve, agreed to supervise even though the problem lay far from his own expertise.",
+   "Baek's key move was a kind of stand-in score. He first showed that the best sofa must look broadly like Gerver's. Then he built a quantity that is always at least as large as any sofa's true area, matches the area exactly for Gerver's couch, and behaves like a simple curve with a single peak, like a ball thrown in the air. Because the stand-in can never fall below the real area, and its highest point lands precisely on Gerver's sofa, no other couch can beat it. He posted the 119-page proof online in November 2024, with no computer calculations at all. When Quanta Magazine reported on it in early 2025, it was still being checked by reviewers.",
+   "Gerver, then 75, said he felt lucky to see the question settled in his lifetime. Zieve said the proof showed \"real, significant new ideas.\""
+  ],
+  "why": "A problem any mover can picture resisted professional mathematicians for almost 60 years, and the solution came from a clever change of question rather than brute computing power.",
+  "src": {
+   "title": "Quanta Magazine",
+   "url": "https://www.quantamagazine.org/the-largest-sofa-you-can-move-around-a-corner-20250214/"
+  }
+ },
+ {
+  "id": "2026-12-10-great-hedge-india",
+  "date": "2026-12-10",
+  "n": 4,
+  "cat": "hist",
+  "label": "History",
+  "kind": "From history",
+  "title": "The giant thorn hedge Britain grew across India to tax salt",
+  "hook": "For decades, a living wall of thorns guarded by thousands of men split India in two, all to stop people carrying salt. Then it vanished so completely that even historians forgot it.",
+  "body": [
+   "In 1995 Roy Moxham, a conservator at the University of London library, was reading an old memoir by a British official in India when he hit a passing mention of a hedge. Not a garden hedge: a barrier of thorns that had once run across much of the subcontinent. Intrigued, he went looking for it, first in the colonial archives in London and then on three trips to India. Almost nobody he met had ever heard of it.",
+   "The hedge existed because of salt. Everyone needs salt, which made it a dependable thing to tax. By 1788 the British East India Company had raised the tax in Bengal more than tenfold. But salt was cheaper in the regions outside the company's control, so smugglers carried it in. The company's answer was a line of customs posts, begun in 1803 and steadily extended, that became known in 1843 as the Inland Customs Line.",
+   "By 1869 the line was a continuous barrier of about 2,500 miles, stretching from the Himalayas toward the Bay of Bengal, roughly the distance from London to Constantinople. Early on, guards piled up cut thorn branches, but termites, rats, fire and storms kept destroying them. So officials began to grow the barrier instead. Under commissioner Allan Octavian Hume in the late 1860s, crews tested native thorny shrubs and planted them in rows, watering them from wells and trenches. Where nothing else would grow, they used prickly pear cactus.",
+   "The result was formidable: at least 8 feet tall and 4 feet thick, and in places 12 feet high and 14 feet deep. At its peak the living hedge ran at least 1,300 kilometers, or more than 800 miles, with dry hedge and stone walls filling out much of the rest of the line. A road ran beside it, and at the peak of operations around 14,000 men patrolled it. Hume compared it to the Great Wall of China.",
+   "The human cost was real. Inside the line, people ate on average about half as much salt per year as people outside it, below what was given to British soldiers and even prisoners. Smuggling convictions nearly tripled over a decade, and armed gangs fought the guards; in one 1877 clash, 112 smugglers overwhelmed two customs men and killed them.",
+   "Then, in 1879, the line was abandoned almost overnight. The government had taken control of salt where it was produced, including the great Sambhar Salt Lake, and taxed it there instead, so there was nothing left to guard. Left untended, the hedge faded, and later roads were laid over much of its route. The salt tax itself lasted until 1946; the 1930 Salt Satyagraha protest against it led to some 80,000 imprisonments.",
+   "In 1998, after an older man who remembered the hedge guided him there, Moxham found what may be the last remnant: a raised embankment in Etawah district, Uttar Pradesh, topped with clusters of thorny acacia. He told the story in his 2001 book, The Great Hedge of India."
+  ],
+  "why": "It is a vivid example of how far a government will go to enforce a tax on a necessity, and of how a structure that once shaped millions of lives can disappear from memory within a century.",
+  "src": {
+   "title": "Wikipedia: Inland Customs Line",
+   "url": "https://en.wikipedia.org/wiki/Inland_Customs_Line"
+  }
+ },
+ {
+  "id": "2026-12-10-abu-simbel-move",
+  "date": "2026-12-10",
+  "n": 5,
+  "cat": "eng",
+  "label": "Engineering",
+  "kind": "From history",
+  "title": "How the world sawed a mountain temple into blocks and moved it uphill",
+  "hook": "When a new dam threatened to drown Ramesses II's colossal temples, engineers cut them into more than a thousand pieces and rebuilt them on higher ground, keeping a 3,000-year-old trick of sunlight intact.",
+  "body": [
+   "Around the 13th century BCE, workers for the pharaoh Ramesses II carved a temple straight into a sandstone cliff beside the Nile at Abu Simbel, in the region called Nubia. Four seated statues of the king, each 21 meters tall, guard its entrance. Over the centuries the desert buried the temple in sand, and it was recovered in 1813. It was one of ancient Egypt's grandest monuments, and in 1959 it was about to vanish.",
+   "Egypt was building the Aswan High Dam to irrigate farmland and generate electricity. The reservoir behind it, Lake Nasser, would flood a long stretch of the Nile valley, and many ancient monuments with it. Egypt and Sudan asked UNESCO for help, and on March 8, 1960, the organization launched an international campaign to save the monuments of Nubia. The French culture minister André Malraux called it \"a kind of Tennessee Valley Authority of archaeology.\" The lake was due to fill by 1966, so the clock was running.",
+   "Proposals poured in. One historian summed them up as damming, lifting, flooding and floating: wall the temple off behind its own dam, jack the whole cliff upward, leave it underwater, or float it. In 1963 planners chose a plan from a Swedish engineering firm that was far cheaper. They would cut the temple into blocks, carry them uphill, and put it back together. The method needed lots of hand labor, which helped win American support, because the United States held a surplus of Egyptian currency from food sales that could pay local workers.",
+   "First, a temporary dam held back the rising river while crews built roads, a power station and housing for thousands of workers. Starting in late 1963, they sliced the rock with wire saws and power saws, while stonecutters worked on the faces of the statues by hand so the cuts would be precise. Because the sandstone was fragile, they injected it with epoxy resin to keep it from crumbling. More than a thousand blocks, many weighing around 30 tons each, were numbered, lifted away and stored. The dismantling finished in April 1966.",
+   "Rebuilding took more than two years. The temples were reassembled 64 meters higher and 180 meters back from the river, inside an artificial hill held up by huge concrete domes, so the rooms carved \"into the mountain\" now sit beneath a made-to-measure mountain. Engineers also reproduced the original alignment with the sun, so that twice a year the morning light still reaches deep into the sanctuary and falls on the statue of Ramesses. The relocated temple was inaugurated on September 22, 1968.",
+   "The full Nubian campaign cost about 80 million dollars, half of it donated by some 50 countries, and between 1960 and 1980 it rescued 22 monuments, including the temple complex at Philae. The original site of Abu Simbel now lies more than 200 feet below the surface of Lake Nasser."
+  ],
+  "why": "It showed that dozens of countries would pay to save one region's heritage from a modern megaproject, a tension between development and the past that still plays out around new dams today.",
+  "src": {
+   "title": "UNESCO World Heritage Centre",
+   "url": "https://whc.unesco.org/en/story-abu-simbel"
+  }
+ },
+ {
   "id": "2026-12-09-kettering-plesetsk",
   "date": "2026-12-09",
   "n": 1,
