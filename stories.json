@@ -1,5 +1,125 @@
 [
  {
+  "id": "2026-12-11-ai-phage",
+  "date": "2026-12-11",
+  "n": 1,
+  "cat": "ai",
+  "label": "AI",
+  "kind": "Recent · 2026",
+  "title": "An AI wrote a virus from scratch, and sixteen of them came alive",
+  "hook": "A team asked an AI model to write the complete genome of a virus. They built 302 of its designs in a lab, and sixteen of them woke up and started hunting bacteria.",
+  "body": [
+   "Think of a virus as a very short instruction booklet. It has no body of its own. All it carries is a strip of genetic code, a few thousand chemical letters long, telling a cell it invades how to build more copies of the booklet. One of the simplest booklets biologists know belongs to a virus called ΦX174, a bacteriophage, meaning a virus that infects bacteria rather than people. It attacks E. coli, it is about 5,400 letters long, it has eleven genes, and in 1977 it became the first DNA genome anyone ever read from end to end. Half a century of study has made it the fruit fly of viruses: everybody knows what every line of its booklet is supposed to say.",
+   "Which is why a group at Stanford and the Arc Institute chose it as a test. They had been building what are called genomic language models — the same basic machinery as a chatbot, but trained on DNA instead of English. Feed it enough genetic sequence and it learns which letters tend to follow which, the way a text model learns that \"once upon a\" is usually followed by \"time.\" Their model, Evo 2, had read more than two million phage genomes. Then they fine-tuned it on roughly fifteen thousand genomes from ΦX174's close relatives and asked it to write new booklets of its own.",
+   "The model produced 302 candidate genomes that survived the team's quality filters. Seventeen of those turned out to be impossible to manufacture as physical DNA. The remaining 285 were synthesized, dropped into bacterial cells, and watched. Most did nothing. Sixteen booted up. They assembled themselves into working viruses, infected E. coli, and killed it. Some killed faster than the natural ΦX174 they had been modeled on. The results were published in the journal Science in August 2026, and the researchers describe them as the first complete, functional genomes written by a machine.",
+   "The most interesting of the sixteen did something no human engineer had managed. One design borrowed a shortened version of a DNA-packaging protein from a distant, unrelated phage and dropped it into the ΦX174 framework, where it worked. An equivalent swap had been tried by conventional genetic engineering and had produced nothing viable. Samuel King, the study's first author, called the arrangement \"quite a new configuration.\" The model had, in effect, found a joint that human intuition had declared impossible.",
+   "It is worth being precise about how creative this is. An independent analysis by an Oxford researcher found that the viable genomes averaged about 97 percent identity to the ΦX174 template and sat inside the range of diversity natural phages already display. The model was not inventing a new branch of life. It was writing competent variations on a well-studied theme — which is what you would expect from a system trained to predict the next letter, and still a long way from nothing.",
+   "The practical hope is medical. Antibiotic-resistant bacteria are a growing problem, and phage therapy — treating an infection by siccing its natural viral predator on it — has existed for a century but has always been limited by supply. You need a phage that matches the exact strain making someone sick, and finding one means hunting through sewage and soil. A model that can draft candidates on demand would change that arithmetic. In the lab, a cocktail of the designer phages successfully attacked E. coli strains that had already evolved resistance to the natural virus. A comparable mix of wild phages could not.",
+   "The obvious worry sits right next to the obvious promise. The team deliberately trained their models on no human pathogens at all, precisely so the system could not sketch something dangerous, and the viruses they made cannot infect people. But the method is now public, and commentators at the Johns Hopkins Center for Health Security have argued that oversight needs to catch up fast."
+  ],
+  "why": "This is the first time a generative model has written a working genome rather than a sentence, which makes it both a plausible route to new treatments for drug-resistant infections and the clearest test yet of whether biosecurity rules can keep pace with AI tools.",
+  "src": {
+   "title": "IEEE Spectrum",
+   "url": "https://spectrum.ieee.org/ai-designed-virus"
+  }
+ },
+ {
+  "id": "2026-12-11-harrison-longitude",
+  "date": "2026-12-11",
+  "n": 2,
+  "cat": "tech",
+  "label": "Technology",
+  "kind": "From history",
+  "title": "The carpenter who solved longitude and spent forty years getting paid",
+  "hook": "A self-taught village joiner built a watch that knew where it was in the ocean to within two miles. The committee holding the prize money spent the next decade explaining why that didn't count.",
+  "body": [
+   "Latitude, how far north or south you are, is easy: the sun climbs higher in the sky as you go toward the equator, so measure its noon height and you know your line. Longitude, how far east or west, has no such mark, because the whole sky turns. The trick, known for centuries, was to carry the time: if you know it is exactly noon where you are standing, and you also know it is 3 p.m. back in London, then you are three hours of the Earth's rotation west of London — an eighth of the way around the globe. The problem was the second half of that sentence. Nothing existed that could keep London's time on a ship.",
+   "Pendulum clocks, the most accurate instruments on Earth, were useless at sea. A pendulum depends on gravity pulling it through a fixed swing, and a deck that pitches, rolls, heats and corrodes destroys the swing. Ships therefore navigated by dead reckoning — speed, heading, elapsed time, hope — and ran onto rocks they believed were a hundred miles away. In 1714 Parliament put up £20,000 for anyone whose method could fix a ship's longitude to within thirty nautical miles, and set up a Board of Longitude, largely astronomers, to judge the entries.",
+   "John Harrison was born in 1693 and trained as a carpenter. He had no connections, no university, and an unnerving talent: by the mid-1720s he was building wooden longcase clocks that kept time to about a second a month, better than anything else in the country. He decided he could get a portable clock to within three seconds a day. His first attempt, later called H1, was a brass machine the size of a cabinet with no pendulum at all, using paired weighted bars linked by springs, so that the sea pushed them in opposite directions and cancelled itself out. On a 1736 trial voyage to Lisbon, Harrison told the officers on the way home that they were approaching the Lizard, not the Start as they believed. He was right; the ship was sixty miles off its reckoning.",
+   "The Board agreed £500 for a better version and he vanished into the work. H2 was finished and never tested, because Harrison found a flaw in it he could not forgive. H3 absorbed nineteen years. Then, around 1752, he changed his mind about the whole approach. Instead of a cabinet, he built a watch — five inches across, ticking five times a second, with a fast balance borrowed from a design by the watchmaker John Jefferys. This was H4. In 1761 his son William carried it to Jamaica. After roughly two months at sea it had lost five seconds, an error of about two miles of longitude: inside the prize's strictest limit, by a wide margin.",
+   "The Board declined to pay. One voyage, they said, proved nothing; the watch might have been lucky. A second trial to Barbados in 1764 produced a ten-mile error, still inside the Act's limit. The Board then required Harrison to hand over the watch and explain every part of it, had the Astronomer Royal, Nevil Maskelyne, test it at Greenwich for ten months, and reported that it performed poorly in his care. Maskelyne had his own competing method, based on measuring the moon's position against the stars — a method no clockmaker could patent and astronomers would administer.",
+   "Harrison, now in his seventies, went around them. He petitioned King George III, who had H4's successor tested at his own private observatory and reportedly declared that the old man had been treated shabbily. Parliament eventually paid Harrison £10,000, on top of £4,315 in earlier advances, and a final £8,750 in 1773. The official £20,000 prize was never awarded to anyone.",
+   "He died on 24 March 1776, his eighty-third birthday, and the vindication was posthumous. Chronometers of his kind were at first ruinously expensive; later makers simplified them, and by the early 1800s a captain could buy one and know where he was."
+  ],
+  "why": "Harrison's fight is the standard case study in what happens when a practical outsider's solution threatens the professional method of the people holding the purse — and his watch is the ancestor of every timing-based navigation system since, GPS included, which works on exactly the same logic of comparing clocks.",
+  "src": {
+   "title": "Royal Museums Greenwich",
+   "url": "https://www.rmg.co.uk/stories/time/harrisons-clocks-longitude-problem"
+  }
+ },
+ {
+  "id": "2026-12-11-yongle-giraffe",
+  "date": "2026-12-11",
+  "n": 3,
+  "cat": "world",
+  "label": "World & culture",
+  "kind": "From history",
+  "title": "The giraffe that sailed to China and was declared a unicorn",
+  "hook": "In 1414 a Chinese fleet came home from Bengal with an animal nobody at court had seen. The obvious conclusion was that heaven had just endorsed the emperor.",
+  "body": [
+   "The Yongle Emperor had a legitimacy problem. He was the third Ming emperor, and he had taken the throne after the death of his nephew Jianwen in a civil war that he started. Rulers in that position look for signs that the cosmos approves, and Chinese tradition supplied a specific one: the qilin, sometimes translated as the Chinese unicorn, a gentle hoofed creature with horns and a strange coat that was said to appear only during the reign of a genuinely virtuous sovereign. Nobody had ever produced one. They were understood to be real and simply very rare.",
+   "Yongle also had the largest navy the world had yet seen. Between 1405 and 1433 he dispatched a series of enormous expeditions under the admiral Zheng He, with hundreds of ships and tens of thousands of men, which sailed through Southeast Asia and the Indian Ocean to Arabia and the coast of East Africa. The fleets traded, surveyed, intimidated, collected tribute and carried envoys home for audiences at court. The fourth expedition left China in 1413, and part of it reached Bengal.",
+   "There, in 1414, the Chinese met a delegation from Malindi, a city on the coast of what is now Kenya. The Malindi envoys had brought a gift suitable for a distant emperor, and they handed it over: a giraffe. The animal was loaded aboard and sailed thousands of miles to Nanjing.",
+   "Consider what the court had to work with. Here was a creature taller than a house, with cloven hooves like a deer, a mild temperament, a coat patterned in bright irregular panels, and two short horns covered in skin rather than bare bone — and the qilin was specifically described as having skin-covered horns. The correspondence was not a stretch for anyone who wanted it. Officials proclaimed that a qilin had arrived, that heaven had spoken, and that the emperor's virtue was confirmed. A year later Malindi sent another giraffe, along with a zebra and an oryx, and the fifth expedition brought back more.",
+   "The strangest part of the story is what Yongle did next, which was to decline the compliment. According to the court record he waved off the supernatural reading, telling his officials that it was more important to maintain good government than to celebrate omens — a politically shrewd move, since a ruler who accepts heaven's endorsement has also accepted that heaven can withdraw it. He nonetheless wanted the arrival commemorated. The court painter Shen Du produced an official image, a work usually known as Tribute Attendant with Giraffe, showing a keeper leading the animal on a rope. Shen Du did not paint what he saw so much as what it meant: in the painting the giraffe's spots are rendered as neat overlapping fish scales, a detail from qilin iconography, and the inscribed poem beside it makes the identification explicit. The painting hangs today in the Philadelphia Museum of Art.",
+   "The scholar Sally Church, who has studied the episode, reads it as a careful piece of stagecraft by everyone involved: the envoys knew what a strange animal was worth diplomatically, the officials knew what a qilin was worth politically, and the emperor knew what distance from the claim was worth personally. The giraffe, presumably, knew that Nanjing was warmer than the Indian Ocean.",
+   "It did not last. Yongle died in 1424, and in 1433 the voyages stopped altogether as the court turned inward, restricted private overseas trade, and let the great ships rot at their moorings. Within a few decades China had the shipyard records but not the ships, and the sea route from Malindi to Nanjing closed for centuries. No record survives of what became of the giraffes."
+  ],
+  "why": "It is one of the clearest examples on record of a real observation being absorbed into an existing belief system rather than overturning it — and the abrupt end of the voyages nine years later is still the standard case study in how a great power can choose to stop looking outward.",
+  "src": {
+   "title": "Science News",
+   "url": "https://www.sciencenews.org/blog/wild-things/giraffes-sailed-medieval-china"
+  }
+ },
+ {
+  "id": "2026-12-11-birdseye-labrador",
+  "date": "2026-12-11",
+  "n": 4,
+  "cat": "food",
+  "label": "Food",
+  "kind": "From history",
+  "title": "A fox trapper in Labrador watched fish freeze and built an industry",
+  "hook": "Clarence Birdseye was raising foxes on the Labrador coast when he noticed something about how the Inuit caught fish in winter. Seventeen years later he sold the idea for $22 million.",
+  "body": [
+   "Freezing food was not a new idea in 1912. Cold storage warehouses existed; frozen fish was sold in New York. It was just bad. Thawed, it came out mushy, gray and watery, and the trade's assumption was that this was simply what freezing did to food. The reason has to do with the speed of the process. Water inside a cell expands as it freezes, and if it freezes slowly the ice has time to organize itself into large crystals, which puncture cell walls like splinters. When the ice melts, the cell's contents run out. Freeze the same food fast enough and the crystals never get large; the walls hold; the cell is more or less intact when it thaws.",
+   "Nobody had put that together commercially when Clarence Birdseye arrived in Labrador. He was a naturalist by temperament and training, the sixth of nine children, a boy who taught himself taxidermy by correspondence course and was advertising his own taxidermy lessons at eleven. His Amherst classmates called him \"Bugs\" for his insect collecting. Money ran out and he left college in 1908, and he spent the next several years working for the Department of Agriculture: shooting coyotes in New Mexico and Arizona, then trapping small mammals in Montana whose ticks a colleague used to work out the transmission of Rocky Mountain spotted fever.",
+   "The Labrador assignment ran on and off from 1912 to 1915, and he liked it enough to buy land at Muddy Bay and set up a ranch raising foxes for fur. The Inuit taught him to fish through thick ice, and that is where he saw the thing he would spend his life on. At around minus forty, a fish pulled from a hole and laid on the ice froze almost instantly, stiff within moments. Months later, thawed out, it tasted like fresh fish. Not acceptable fish. Fresh fish. He already knew what the frozen fillets in New York tasted like, and the gap between the two was the whole business.",
+   "Getting from observation to machine took him seven years and two failures. In 1922 he ran experiments at a refrigeration company and founded Birdseye Seafoods, which chilled fish fillets in a blast of air at minus forty-three degrees Celsius. It went bankrupt in 1924 — the freezing worked, the customers did not materialize. He immediately tried again with a different idea: freeze the food inside its retail carton, pressed between refrigerated metal plates, so that the package and the product came out as one brick. He patented it the same year.",
+   "In 1925 he moved the operation to Gloucester, Massachusetts, and built the device that made the whole thing viable: a double belt freezer, in which cold brine chilled two stainless steel belts and packaged fish rode between them. In 1927 came the multiplate freezer, which remained the backbone of commercial food freezing for decades. These were not conceptual breakthroughs so much as engineering ones. He had to make fast freezing cheap, continuous and repeatable before anyone would care about his Labrador fish.",
+   "In 1929 Birdseye sold the company and its patents to Goldman Sachs and the Postum Company — soon to be General Foods — for $22 million, something over $300 million in today's money. Marjorie Merriweather Post, who owned Postum, toured the plant and reportedly offered him a vice presidency on the spot. The new owners launched the Birds Eye brand, and in 1930 ran the first real retail test: twenty-six frozen items in eighteen grocery stores in Springfield, Massachusetts. That test is usually treated as the birth of the frozen food aisle.",
+   "He never stopped tinkering. His later patents include a brining machine, a fish-scaling device and consumer meat packaging, and he co-wrote a book on growing woodland plants. He died of a heart attack in a New York hotel in 1956, at sixty-nine, and his ashes were scattered at sea off Gloucester."
+  ],
+  "why": "Birdseye is the cleanest example of a discovery that was not a discovery at all — the Inuit had been flash-freezing fish for generations — but a recognition that an existing practice could be industrialized, which is how a startling share of modern food technology actually happened.",
+  "src": {
+   "title": "Wikipedia: Clarence Birdseye",
+   "url": "https://en.wikipedia.org/wiki/Clarence_Birdseye"
+  }
+ },
+ {
+  "id": "2026-12-11-mangrove-rebound",
+  "date": "2026-12-11",
+  "n": 5,
+  "cat": "env",
+  "label": "Environment",
+  "kind": "Recent · 2026",
+  "title": "Forty years of satellite images show the mangroves quietly coming back",
+  "hook": "Mangrove forests have been the standard example of a habitat in free fall. A four-decade satellite audit published this year found that they stopped falling about sixteen years ago, and are now gaining.",
+  "body": [
+   "A mangrove is a tree that has solved a problem most plants cannot survive: it grows in salt water, in mud, in the tidal zone where land and sea argue. The forests they form are tangled, ugly from the air, and disproportionately valuable. Their root mats hold shorelines together, break storm surges before those surges reach villages, shelter the juvenile fish that coastal fisheries depend on, and bury carbon in waterlogged sediment where it cannot oxidize, at rates per acre that outperform rainforest. For thirty years the standard line about them has been straightforwardly grim: cleared for shrimp ponds, rice paddies and beachfront, vanishing at a percent or two a year.",
+   "A study published in Science in June 2026, led by Zhen Zhang of Tulane University, went back and checked that line against the pictures. The team assembled four decades of satellite imagery of the world's coasts, from the 1980s through 2023, and tracked not just whether mangrove cover existed but how dense it was — the difference between a thin fringe of young saplings and a closed canopy where the crowns touch.",
+   "The decline was real. Between the 1980s and about 2010, the world lost nearly 2,900 square kilometers of mangrove forest, mostly to deforestation and coastal development. But the trend did not continue. Over roughly the last sixteen years of the record, gains outpaced losses, and by 2023 the net change across the whole four decades came to about a one percent decline — far smaller than previous estimates had suggested. Closed-canopy forest, the kind that does the most carbon storage and the most storm protection, expanded globally. The rate of degradation has dropped sharply since the 1980s. \"Mangroves are now showing a net increase globally,\" said Daniel Friess of Tulane's Mangrove Lab.",
+   "Some of the recovery is deliberate. Mangrove restoration has become a popular form of coastal engineering, cheaper than seawalls and better at absorbing waves, and dozens of countries now protect existing stands by law. But a surprising amount of it is the forest simply taking advantage of human retreat. Shrimp ponds built in cleared mangrove are often abandoned after a decade or two, when disease or soured soil makes them unprofitable, and mangroves walk straight back into them. In sediment-heavy river deltas, new mudflats keep forming at the river mouth and the forest colonizes them as fast as they appear.",
+   "There is also a form of expansion that is less cheerful than it looks. In the Mississippi River Delta, where mangrove cover has been climbing since about 2012, the researchers attribute the growth mainly to warming: cold snaps used to kill mangrove seedlings north of a certain line, and as that line moves poleward the trees move with it. The flip side showed up in Texas in 2021, when a single extreme freeze wiped out much of a decades-long expansion in one week.",
+   "The authors are careful not to oversell any of it. Replacement is not restoration: a ten-year-old stand of thin young trees stores less carbon and holds a shoreline less well than the mature forest it replaced, and much of the new area is young. Deforestation has not stopped, only slowed, and it continues wherever coastal land is worth more as farm or development. Zhang's own summary is blunt: \"The most immediate and effective way to protect mangroves is to stop deforestation.\"",
+   "Still, the headline is unusual for this genre. A habitat that everyone had written into the loss column has been, for a decade and a half, quietly moving the other way, and nobody noticed because nobody had looked at the whole coastline at once."
+  ],
+  "why": "Mangroves sit at the intersection of carbon accounting and storm defense, so whether they are shrinking or growing changes both climate inventories and the risk calculations of every low-lying coastal country — and this is one of the rare large-scale environmental audits that came back better than expected.",
+  "src": {
+   "title": "Tulane University",
+   "url": "https://news.tulane.edu/pr/global-mangrove-forests-rebound-offering-hopeful-sign-climate-and-coastal-resilience"
+  }
+ },
+ {
   "id": "2026-12-10-magnetar-gold",
   "date": "2026-12-10",
   "n": 1,
