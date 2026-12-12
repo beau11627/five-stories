@@ -1,5 +1,121 @@
 [
  {
+  "id": "2026-12-12-pig-war",
+  "date": "2026-12-12",
+  "n": 1,
+  "cat": "world",
+  "label": "World & culture",
+  "kind": "From history",
+  "title": "The pig that nearly started a war between Britain and America",
+  "hook": "In 1859 an American farmer shot a British company's pig in his potato patch. Within weeks, hundreds of troops and dozens of naval guns were facing off over it.",
+  "body": [
+   "In 1846 the United States and Britain signed the Oregon Treaty, which settled where the border between the American Northwest and British territory would run. On land it was simple: the 49th parallel. Out at sea it was not. The treaty said the line would follow \"the channel\" separating Vancouver Island from the mainland. The trouble was that there were two channels, Haro Strait to the west and Rosario Strait to the east, and between them sat the San Juan Islands. Each country read the treaty in the way that gave it the islands.",
+   "For a few years the ambiguity was mostly a matter for mapmakers. Then people moved in. In December 1853 the Hudson's Bay Company, the British trading giant, set up a sheep farm called Belle Vue on San Juan Island, and over six years the flock grew from 1,369 animals to more than 4,500. Meanwhile American settlers arrived and staked claims, and by the spring of 1859 eighteen of them had claimed land on ground the company used for grazing. Two governments, one island, and no agreement on whose laws applied.",
+   "On June 15, 1859, an American named Lyman Cutlar found a company pig rooting in his garden and shot it. British authorities threatened to arrest him and to evict the Americans. The settlers asked the U.S. Army for protection, and Brigadier General William S. Harney obliged by sending Captain George E. Pickett and a company of the 9th U.S. Infantry. Pickett landed on July 27 with 64 soldiers.",
+   "Then both sides kept adding. British Governor James Douglas sent warships, starting with HMS Tribune and its 31 guns, with orders to remove Pickett without an armed clash. In August an American lieutenant colonel arrived with 171 more men. By the end of that month 461 Americans were dug in with 14 field cannons, plus eight heavy naval guns hauled off a U.S. warship into an earthen fort. Facing them, British ships carried 52 guns in all. Over a pig.",
+   "What stopped it was a British admiral who refused to play along. Rear Admiral Lambert Baynes declined to open fire, telling Douglas he would not \"involve two great nations in a war over a squabble about a pig.\" Washington sent General, Winfield Scott, who arrived in October and negotiated a pullback. In November the two sides agreed to something unusual: they would share the island. Royal Marines built English Camp on the north end in March 1860, American soldiers held American Camp on the south, and in time officers from the two camps were sharing whisky and cigars at a settler's home.",
+   "That arrangement lasted about twelve years. In the 1871 Treaty of Washington the two countries agreed to let a neutral party decide, and the question went to Kaiser Wilhelm I of Germany, who handed it to a three-man commission that met in Geneva for nearly a year. On October 21, 1872, it ruled for the United States: the border would run through Haro Strait, and the San Juans were American. The Royal Marines left that November, and the last U.S. troops left by July 1874.",
+   "The final casualty count for the whole affair was one. As the National Park Service puts it, the only casualty was a pig."
+  ],
+  "why": "It is a textbook case of how a vague phrase in a treaty can sit harmless for years and then turn dangerous when people and property arrive, and of how individual commanders choosing restraint can keep an incident from becoming a war.",
+  "src": {
+   "title": "National Park Service: The Pig War",
+   "url": "https://nps.gov/sajh/learn/historyculture/the-pig-war.htm"
+  }
+ },
+ {
+  "id": "2026-12-12-snow-flies",
+  "date": "2026-12-12",
+  "n": 2,
+  "cat": "wild",
+  "label": "Wildlife",
+  "kind": "Recent · 2026",
+  "title": "The wingless flies that go for a walk at minus 6 °C",
+  "hook": "Most insects shut down for winter. Snow flies wait for it, stroll across the snow to find mates, and turn out to carry a genome full of surprises.",
+  "body": [
+   "In the early 2000s a neuroscientist named Marco Gallio was cross-country skiing in northern Sweden when he noticed something that should not have been there: small insects walking across the snow. Not dead ones blown in by the wind, but live ones, moving with purpose. They were snow flies, small wingless insects that spend the coldest part of the year crawling over snow to find mates and lay eggs. Gallio, now at Northwestern University, never quite stopped thinking about them.",
+   "To see why they are strange, think of what cold does to a small animal. A cold-blooded creature's body runs at roughly the temperature of its surroundings, so as the air chills, its chemistry slows like syrup in a fridge. Most insects deal with winter by going dormant and riding it out. Snow flies do the opposite. In field and lab tests they actually prefer temperatures below freezing, stay active down to about minus 6 °C (21 °F), and keep moving until they freeze at around minus 8 °C. Even then they have a trick: earlier work by John Tuthill at the University of Washington showed that if one leg starts to freeze, a snow fly can shed that leg to stop the ice from spreading into its body.",
+   "Gallio teamed up with Marcus Stensmyr at Lund University, Tuthill, and the genome scientist Erez Lieberman Aiden to read the snow fly's complete set of genes for the first time. Their results, published in Current Biology in March 2026, compared it with fruit flies, with related insects that do not like the cold, and with an Antarctic midge. Some of the snow fly's genes matched nothing in any database. Gallio said that at first he thought they \"must have sequenced some alien species.\"",
+   "Using AlphaFold, an AI tool that predicts the 3D shape of a protein from its gene, the team found that some of those mystery genes make proteins shaped like the antifreeze molecules of Antarctic fish. Antifreeze proteins are the body's version of a road crew salting the street: they interfere with ice before it can grow into damaging crystals. The flies also carry insect antifreeze genes, which can be far more potent than the fish kind. To test whether these mattered, the team put one snow fly antifreeze gene into ordinary fruit flies, and those flies became far more likely to survive freezing.",
+   "The more startling clue involved heat. Some snow fly genes resemble ones that hibernating mammals use to burn energy for warmth in brown fat. When the researchers cooled snow flies alongside other insects, the snow flies stayed a couple of degrees Celsius warmer, without any sign of shivering. An insect making its own heat would be unusual, and other scientists want direct biochemical proof before calling it settled. One also wants the flies' blood freezing point measured directly.",
+   "There was one more adaptation. A receptor that normally warns an animal of harmful conditions, including painful cold, turned out to be roughly 30 times less sensitive in snow flies than in fruit flies and mosquitoes. In effect, the cold does not hurt them the way it would hurt their relatives. As Stensmyr put it, \"They should be dead, by all accounts.\""
+  ],
+  "why": "Antifreeze proteins and ways of producing body heat are of real interest for preserving cells, tissues and food in the cold, and this tiny fly shows evolution assembling several cold-survival tools in one animal.",
+  "src": {
+   "title": "Northwestern University news",
+   "url": "https://news.northwestern.edu/stories/2026/03/some-like-it-cold-snow-flies-create-their-own-heat-to-avoid-freezing"
+  }
+ },
+ {
+  "id": "2026-12-12-brunelleschi-dome",
+  "date": "2026-12-12",
+  "n": 3,
+  "cat": "archi",
+  "label": "Architecture",
+  "kind": "From history",
+  "title": "Florence built a cathedral with a 180-foot hole in its roof",
+  "hook": "For decades Florence's great cathedral had a gaping opening where its dome should be, because nobody knew how to build one. Then a man with a cracked egg said he did.",
+  "body": [
+   "Florence started its new cathedral in 1296 with plans by the architect Arnolfo di Cambio, and then things kept going wrong. Work stalled after Arnolfo died in 1310 and stalled again when the Black Death arrived in 1348. In 1367 the city's cathedral works board chose a bold design by Neri di Fioravante: a huge eight-sided dome, 180 feet across, built as two shells, one inside the other, an idea that came from Persia. A model of it was put on display inside the church. There was just one problem. No one knew how to actually build it.",
+   "Picture making an arch out of bricks. Until the last brick goes in at the top, the arch cannot hold itself up, so builders traditionally put up a temporary wooden frame, called centering, to support it until it is finished. For a dome 180 feet wide and soaring high above the floor, that frame would need an impossible forest of timber. Another option, buttresses, outside supports that push back against a dome's tendency to spread, was not part of the plan either. So for decades the cathedral stood with a vast open space where its crowning glory was supposed to be.",
+   "In 1418 the board held a competition. Among the entrants was Filippo Brunelleschi, who made what National Geographic calls a startling and radical proposal: he would build the dome without any supporting structure at all. He would not, however, explain exactly how. According to the famous story, he challenged his rivals to stand an egg upright on a marble slab. When they failed and it was his turn, he cracked the bottom of the egg and set it standing. His point, as he argued it, was that once a trick is revealed anyone can copy it: if he showed them his methods, they could build the dome without him.",
+   "In 1420 the board approved his plan, with a catch. He had to share the job, and the plans, with Lorenzo Ghiberti, his longtime rival. Ghiberti's supporters accused Brunelleschi of straying from Fioravante's design, of structural mistakes, and of making the interior too dark. Brunelleschi pressed on. In 1426, once the dome's base reached the agreed height, he was cleared to keep going without supports. In 1429 cracks appeared under the weight, and he reinforced the structure with iron and wood.",
+   "Lifting building material to a dome that would rise to 374 feet was its own puzzle, so he invented machines for it: hoists with cogs, shafts, several speeds and a reversing gear. Leonardo da Vinci later studied them. The work survived money shortages, wage cuts and missing materials through the 1430s, and in 1436 Pope Eugenius IV consecrated the finished cathedral.",
+   "Brunelleschi also won the contest for the lantern, the small structure on top of the dome, but he died in 1446 before it was placed. It was completed in 1471, capped by a copper ball designed by Andrea del Verrocchio. His tomb was rediscovered in the cathedral crypt in 1972. The dome above it is still the largest brick-and-mortar dome in the world."
+  ],
+  "why": "Brunelleschi's dome is a reminder that a design on paper is not the same as knowing how to build it, and that some of the Renaissance's biggest leaps were in practical engineering, like hoists and construction methods, rather than in art alone.",
+  "src": {
+   "title": "National Geographic",
+   "url": "https://www.nationalgeographic.com/history/history-magazine/article/this-renaissance-superdome-took-more-than-100-years-to-build"
+  }
+ },
+ {
+  "id": "2026-12-12-mary-anning",
+  "date": "2026-12-12",
+  "n": 4,
+  "cat": "paleo",
+  "label": "Paleontology",
+  "kind": "From history",
+  "title": "The fossil hunter whose finds were published under men's names",
+  "hook": "Mary Anning survived a lightning strike as a baby, dug sea monsters out of seaside cliffs, and corrected the most famous anatomist in Europe. She was never allowed into the society that studied her finds.",
+  "body": [
+   "In 1800, in the English seaside town of Lyme Regis, a neighbor holding a 15-month-old baby was sheltering under an elm tree when lightning struck it. Three women under the tree were killed. Onlookers carried the baby home and revived her in a hot bath, and a local doctor called her survival a miracle. Her name was Mary Anning, and she would grow up to become one of the most important fossil collectors who ever lived.",
+   "The cliffs around Lyme Regis constantly crumble into the sea, and as they do they expose the remains of animals that lived there when it was ocean floor. Mary's father, Richard, was a cabinetmaker who supplemented his income by selling fossils to tourists, and Mary went fossil hunting with him from the age of five or six. When he died in 1810 at 44, he left the family in debt, and fossils became a way to survive.",
+   "Around 1811 her brother Joseph found a four-foot skull in the cliff. Mary later found the rest of the skeleton. It belonged to what is now known as an ichthyosaur, a dolphin-shaped marine reptile, and it sold for about £23. That was the start. In 1823 she uncovered a nearly complete skeleton of a plesiosaur, a reptile with a small head, flippers and an absurdly long neck. It was so strange that Georges Cuvier, the most respected anatomist in Europe, suspected a fake: the neck had 35 vertebrae, far more than seemed plausible. The Geological Society of London examined the evidence and concluded the fossil was genuine. Cuvier admitted he had been hasty and wrong.",
+   "In 1828 she found a partial skeleton of a pterosaur, a flying reptile, the first found outside Germany. She also looked closely at certain stones, then called bezoar stones, and suggested to the geologist William Buckland in 1824 that they were fossilized feces. Buckland published the idea in 1829 and named them coprolites, credited to her. It was a small, earthy insight with a big payoff: fossil droppings reveal what ancient animals ate.",
+   "Credit like that was not the norm. As a woman, Anning could not join the Geological Society, and could not even attend its meetings as a guest. Gentleman geologists frequently published descriptions of her specimens without mentioning her. Money was a constant worry. An 1820 auction of fossils organized on her family's behalf raised £400, but it is unknown how much reached them, and in 1835 she lost about £300 in a bad investment. Buckland helped secure her a pension of £25 a year. The cliffs themselves were dangerous: in October 1833 a landslide killed her terrier, Tray, and nearly killed her too.",
+   "Anning died in 1847 at 47. The Geological Society that had excluded her published a eulogy for her by the geologist Henry De la Beche, the first it had given for a woman, and a stained-glass window in her memory was unveiled in 1850. The society did not admit women as members until 1904. In 2010 the Royal Society named her one of the ten British women who most influenced the history of science. The popular claim that she inspired the tongue twister \"She sells seashells by the seashore,\" by the way, has no evidence behind it."
+  ],
+  "why": "Anning's ichthyosaurs, plesiosaurs and pterosaur were among the first clear glimpses of the strange reptiles that once filled Earth's seas and skies, and her story is a sharp example of how much science depended on people the scientific establishment would not admit.",
+  "src": {
+   "title": "Wikipedia: Mary Anning",
+   "url": "https://en.wikipedia.org/wiki/Mary_Anning"
+  }
+ },
+ {
+  "id": "2026-12-12-ancient-tuna",
+  "date": "2026-12-12",
+  "n": 5,
+  "cat": "arch",
+  "label": "Archaeology",
+  "kind": "Recent · 2026",
+  "title": "People were chasing giant tuna 44,000 years ago",
+  "hook": "A global study of fish bones finds that tuna fishing began in a cave in East Timor 44,000 years ago, and that for most of history the catch was tiny compared with today's.",
+  "body": [
+   "Imagine heading out in a boat not much bigger than a canoe to go after a huge, powerful fish, armed with little more than a harpoon. The archaeologist Emma Elliott Smith compares it to Moby Dick, \"but 44,000 years ago with a tuna.\" That is the oldest scene in a new account of how humans came to hunt tuna and billfish, published in the Proceedings of the National Academy of Sciences in October 2026.",
+   "The study, led by Torben Rick, a curator at the Smithsonian Institution, with Elliott Smith of the University of New Mexico as senior author, gathered evidence from 18 scientists around the world. Their main evidence was fish bones, the leftovers of ancient meals, collected from hundreds of archaeological sites, backed up with historical records, accounts of traditional fishing, and ancient art. Put together, the bones form a world map of when and where people started catching these big, fast, open-ocean fish.",
+   "The oldest evidence comes from a cave in East Timor, where fishhooks and tuna bones date back about 44,000 years. But that was an early outlier. In most of the world, tuna fishing began no more than about 10,000 years ago. Bones from Greece become common from around then, Japan and Korea join about 7,000 years ago, and by 5,000 years ago several regions show clear signs of tuna hunting. Billfish, the group that includes swordfish and marlin, show up later, first in the Mediterranean around 10,000 years ago.",
+   "What decided who fished for tuna was largely the shape of the seafloor. Tuna live in deep water, and nearly every early fishery sat near a feature that brought deep water close to shore, like an underwater canyon or a deep channel. Where the coast slopes gently into wide shallows, as in the southeastern United States and Brazil, the fish stayed out of reach, and offshore fishing began much more recently. In the Caribbean, people had lived on the islands for thousands of years before they started catching tuna, between about 3,000 and 1,300 years ago, mostly near spawning grounds where the fish gathered seasonally.",
+   "Tuna were never just food. The Chumash of California performed a ceremonial dance named for the swordfish. Songs in Oceania describe trolling for tuna as sacred. Billfish appear in rock art in Chile and tuna in Mediterranean frescoes, and in ancient Greece the first tuna of the season was sacrificed to Poseidon. As Rick put it, \"It wasn't just subsistence.\"",
+   "The point that matters most for today is scale. Even the large-scale Mediterranean tuna trade, which began about 3,000 years ago, likely removed only thousands of tons over millennia. Industrial fishing arrived about 100 to 150 years ago, and today roughly 6 million tons of tuna are caught every year. Yet fisheries managers often measure a species' health against data that starts in the 1950s, or for some species the early 2000s. By then, the authors argue, the industrial era was already well underway."
+  ],
+  "why": "If our idea of a healthy fish population starts in the 1950s, we may be measuring against an ocean that was already depleted, and archaeology can offer a much longer baseline for managing fish that sit at the top of the ocean food web.",
+  "src": {
+   "title": "EurekAlert! (Florida Museum of Natural History)",
+   "url": "https://www.eurekalert.org/news-releases/1153848"
+  }
+ },
+ {
   "id": "2026-12-11-ai-phage",
   "date": "2026-12-11",
   "n": 1,
