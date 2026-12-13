@@ -1,5 +1,120 @@
 [
  {
+  "id": "2026-12-13-operation-bernhard",
+  "date": "2026-12-13",
+  "n": 1,
+  "cat": "spies",
+  "label": "Spies",
+  "kind": "From history",
+  "title": "The prison-camp workshop that forged Britain's money",
+  "hook": "Nazi Germany ran the biggest counterfeiting operation in history with prisoners inside a concentration camp. When the job switched to dollars, the forgers realized that finishing could cost them their lives, so they slowed down.",
+  "body": [
+   "In September 1939, only weeks into the Second World War, an SS official named Arthur Nebe pitched an unusual weapon: fake British pound notes, dropped from planes over Britain. Flood a country with convincing counterfeit cash, the thinking went, and people stop trusting money at all. Reinhard Heydrich approved. The economics minister, Walther Funk, objected that it would break international law, but Hitler gave the final go-ahead. Britain heard about the scheme within two months, when a Russian émigré tipped off a British ambassador, Michael Palairet.",
+   "The first attempt, called Operation Andreas, began in Berlin in 1940 under Alfred Naujocks, with day-to-day work run by Albert Langer, a mathematician and code-breaker. The team split the job into three puzzles: paper, printing plates and serial numbers. British notes were made from rag paper with no wood fiber in it, and the first German batches came out the wrong color because they used new rags; washed, worn rags fixed that. Other samples looked right in daylight but dull under ultraviolet light, until Langer matched the chemistry of British water. To make believable serial numbers, he studied twenty years of currency records. The engravers spent about seven months on the tiny figure of Britannia and nicknamed her \"Bloody Britannia.\"",
+   "That first unit fizzled. Naujocks fell out with Heydrich and was removed in late 1940, and Langer left in early 1942. Then in July 1942 Heinrich Himmler revived the project with a new purpose: not wrecking Britain's economy, but paying for Germany's cash-starved intelligence services. SS Major Bernhard Krüger combed the camps for prisoners with printing, engraving and banking skills and walled them off in two barracks at Sachsenhausen concentration camp.",
+   "Their treatment was strikingly different from the horror around them. They got extra rations, cigarettes, newspapers, a radio and even a ping-pong table, and Krüger addressed them with the polite German \"Sie\" rather than the contemptuous \"du.\" Production began in January 1943 and peaked at about 65,000 notes a month. Because crisp new money looks suspicious, prisoners aged the notes by passing them hand to hand, folding them, pinning them and scribbling on them. The best grade went to neutral countries and spies. Counterfeit pounds paid the agent known as \"Cicero\" for secrets stolen from the British embassy in Ankara, and £100,000 in fakes helped buy information used in the 1943 raid that freed Mussolini.",
+   "In May 1944 the order came to forge American dollars, which were harder, with silk threads in the paper and raised ink. The prisoners understood their situation precisely: their skill was the only thing keeping them alive, and finishing the job might end that protection. So they worked slowly, and Krüger appears to have quietly allowed it. A convicted forger, Salomon Smolianoff, was brought in that August. By January 1945 both sides of a $100 note were done, but the paper still fell short.",
+   "As the Reich collapsed, the unit was moved to Mauthausen and then to tunnels in Austria. Crates of notes and the printing equipment were sunk in Lake Toplitz. At Ebensee camp an order to kill the forgers was pending, but delays split the group, the guards fled, and American troops liberated the camp around May 6, 1945. Estimates of the total run from about £132 million to £300 million. The Bank of England had stopped issuing notes of £10 and above in 1943 and did not release a new £5 note until 1957. Krüger was never charged, because forging enemy currency was not a war crime, and divers were still pulling soggy fakes from Lake Toplitz decades later."
+  ],
+  "why": "Money works only because people trust it, and this was an attempt to turn that trust into a weapon. It is also a stark case of captives using the one lever they had left: time.",
+  "src": {
+   "title": "Wikipedia: Operation Bernhard",
+   "url": "https://en.wikipedia.org/wiki/Operation_Bernhard"
+  }
+ },
+ {
+  "id": "2026-12-13-lyme-acorns-mice",
+  "date": "2026-12-13",
+  "n": 2,
+  "cat": "med",
+  "label": "Medicine",
+  "kind": "Recent · 2026",
+  "title": "A 35-year tick count found the culprit wasn't the deer",
+  "hook": "Everyone blamed deer for the ticks that spread Lyme disease. After three and a half decades of counting in one New York forest, scientists found a better forecast lies in a falling acorn, two years earlier.",
+  "body": [
+   "Picture an oak forest in an autumn when the trees go overboard and the ground is carpeted with acorns. Ecologists call this a mast year: every so often, oaks all produce an enormous crop at once. A hiker crunching through the leaves would never think of it as a warning. But researchers at the Cary Institute of Ecosystem Studies in Millbrook, New York, have learned that a bumper acorn crop quietly predicts a worse tick season two summers later.",
+   "Lyme disease is the most frequently reported tick-borne illness in the United States, with nearly 500,000 Americans diagnosed each year. It is caused by a bacterium, Borrelia burgdorferi, carried mainly by blacklegged ticks. These ticks live about three years and pass through stages: tiny larvae, then nymphs, then adults. The nymphs are the stage most likely to infect people. Since 1991 the Cary team has been tracking ticks, animals and plants across a 2,000-acre forest in Dutchess County. In 2026, Richard Ostfeld and colleagues pulled nine of the project's biggest surprises together in a paper in the Proceedings of the National Academy of Sciences.",
+   "The first surprise concerns deer. For decades, the standard story was that deer drive tick numbers, because adult female ticks feed on them before laying eggs. But across the full 35-year record, the researchers found no statistically significant link between how many deer there were and how many nymphs turned up. A weak connection did appear in shorter stretches of the data, which is how the idea gained support. As Ostfeld put it, \"the whole data set in its entirety shows no such thing.\"",
+   "The real lever turned out to be mice. White-footed mice are excellent hosts for larval ticks, giving them a good blood meal, and they pass the Lyme bacterium along efficiently. After a year with lots of mice, the forest had roughly 40 percent more nymphs the following year. And what makes mice boom? Acorns. A heavy mast feeds the mice, so their numbers swell the next year; those mice then feed and infect a big crop of larvae, which become nymphs the year after. Count the acorns, and you get about two years of warning.",
+   "The share of ticks actually carrying the bacterium proved harder to pin down. Early in the study it tracked mouse numbers, but that link faded. The likely reason is that skunks, squirrels and opossums also feed larval ticks, and most of them rarely pass on the infection. In years when those animals are plentiful, they soak up tick meals and dilute the share of infected nymphs, even when mice are abundant too.",
+   "Weather delivered one more surprise. Lab experiments had suggested extreme heat or cold would kill blacklegged ticks, but in the field the ticks survived just fine, probably by burrowing into soil and leaf litter. Harsh winters may do less to thin them than people assume. Warmer years were followed by fewer nymphs, yet warmth also helps mice, so the two effects pull in opposite directions, and how a changing climate will shift the risk is still uncertain. The team plans to keep counting."
+  ],
+  "why": "A pattern that shows up in a few years of data can vanish over decades, which is why long-running studies are so valuable. Here, an acorn survey could give health officials roughly two years' notice of a bad Lyme season.",
+  "src": {
+   "title": "Cary Institute of Ecosystem Studies",
+   "url": "https://www.caryinstitute.org/news-insights/press-release/35-year-study-reshapes-our-understanding-lyme-disease-ecology"
+  }
+ },
+ {
+  "id": "2026-12-13-carrington-telegraph",
+  "date": "2026-12-13",
+  "n": 3,
+  "cat": "astro",
+  "label": "Astronomy",
+  "kind": "From history",
+  "title": "The night telegraph operators unplugged their batteries and kept talking",
+  "hook": "In September 1859 a storm from the Sun lit the sky so brightly that miners got up to make breakfast in the middle of the night, and a telegraph line ran for two hours on power from the sky.",
+  "body": [
+   "On the morning of September 1, 1859, Richard Carrington, an English amateur astronomer and heir to a brewing fortune, was doing what he often did: sketching sunspots at his private observatory. Just before noon, a patch of brilliant white light burst out among the spots. It drifted across them for about five minutes and then faded. Another English observer, Richard Hodgson, saw it independently. They had witnessed the first solar flare anyone had ever recorded.",
+   "What happened next is easier to picture if you think of the Sun hurling a giant cloud of magnetized gas into space. Astronomers now call this a coronal mass ejection. This one crossed the roughly 150 million kilometers to Earth in about 17.6 hours, astonishingly fast, possibly because an earlier eruption had cleared the way. When it slammed into Earth's magnetic field, the field shook like a struck bell; that shaking is called a geomagnetic storm. At Kew Observatory near London, Balfour Stewart's magnetometer, an instrument that tracks the strength and direction of Earth's magnetism, recorded the disturbance. Carrington suspected a link between what he saw and what Kew measured, but stayed cautious: \"one swallow does not make a summer.\"",
+   "Then the sky lit up. Auroras, normally a polar sight, glowed as far south as Cuba, Hawaii, south-central Mexico and even Colombia, close to the equator, as well as Queensland in Australia and southern Japan. In the Rocky Mountains, gold miners woke, decided it was morning and started cooking breakfast. Birds began to sing. In the northeastern United States, people found they could read a newspaper outdoors after midnight.",
+   "The telegraph, the high technology of the day, had a much worse night. A shaking magnetic field drives electric currents through long stretches of wire and even the ground beneath them. Across Europe and North America, those stray currents surged into the telegraph system. Operators got electric shocks, telegraph poles threw sparks, a few stations caught fire, and some machines printed gibberish.",
+   "But on the line between Boston and Portland, Maine, two operators found an upside. On the night of September 2, Boston asked Portland to \"cut off your battery\" for fifteen minutes. With their own power sources disconnected, the two stations kept exchanging messages for about two hours, running entirely on the current the storm was pushing through the wire. It was the first recorded case of more than a word or two being sent that way.",
+   "The Carrington Event remains the most intense geomagnetic storm in recorded history. A 2024 study of the digitized magnetic records from Kew and Greenwich suggests the field changed roughly twice as fast as the once-a-century benchmark for that latitude. Later storms have shown what a repeat could do: in March 1989 a far weaker one knocked out power across Quebec, and on July 23, 2012, a Carrington-class eruption narrowly missed Earth. A 2013 study by Lloyd's of London and the firm AER estimated that a similar storm today could cost the United States alone between $600 billion and $2.6 trillion."
+  ],
+  "why": "In 1859 the telegraph was the only technology exposed to space weather; today, power grids are, and the Carrington Event is still the yardstick planners use for the worst case.",
+  "src": {
+   "title": "Wikipedia: Carrington Event",
+   "url": "https://en.wikipedia.org/wiki/Carrington_Event"
+  }
+ },
+ {
+  "id": "2026-12-13-perkin-mauve",
+  "date": "2026-12-13",
+  "n": 4,
+  "cat": "sci",
+  "label": "Science",
+  "kind": "From history",
+  "title": "Failing to make a malaria drug, a teenager dyed the world purple",
+  "hook": "In 1856 an 18-year-old chemistry student trying to make quinine at home got a black mess. Rinsing out the flask, he found a purple that launched the synthetic chemical industry.",
+  "body": [
+   "Before 1856, every dye in the world came from something that had once been alive: roots, berries, insects, shellfish. The most legendary purple, Tyrian purple, came from two species of Mediterranean sea snail, harvested so heavily that they were nearly wiped out. By the 1850s, the best purple on offer was murexide, made from bird droppings called guano, and it faded quickly in the smoky air of industrial cities.",
+   "Meanwhile, chemists had a different problem. Quinine, the main treatment for malaria, came only from the bark of the cinchona tree, grown mainly in Southeast Asia. August Wilhelm von Hofmann, who led London's Royal College of Chemistry, remarked that a synthetic version would be a fine thing to have. His teenage assistant, William Henry Perkin, took the hint. Over the Easter break of 1856, at 18, he set up experiments in a home lab and tried to build quinine out of chemicals from coal tar, a thick industrial byproduct.",
+   "It did not work. When Perkin treated aniline, a coal-tar chemical, with an oxidizing agent called potassium dichromate, he got a black solid that looked like a complete failure. But when he went to clean the flask with alcohol, the liquid turned a striking purple. Curious, he dyed a piece of cloth with it. The color, he reported, \"resisted the action of the atmosphere, light, and soap.\" Much later, chemists realized that impurities in his aniline had been essential to the reaction, so luck played a part too.",
+   "Hofmann advised against chasing it. Perkin did it anyway, with money from his father, a construction contractor. He patented the dye in Britain, and in 1857 opened a factory at Greenford Green, beside the Grand Union Canal near London, to make it in bulk. First sold as aniline purple, it was renamed mauve, after the French word for the mallow flower, in 1859. Between 1859 and 1861 it became a full-blown fashion craze, so much so that the humor magazine Punch joked about an outbreak of \"mauve measles.\"",
+   "Mauve itself was soon overtaken. Other coal-tar colors followed quickly, including magenta and aniline blue, and by 1870 Perkin's firm and the German company BASF were manufacturing alizarin, a red that had always been extracted from the madder plant. The skills, factories and chemistry built for dyes went on to seed the pharmaceutical industry, and by the 1950s the synthetic dye industry had helped transform medicine, including cancer treatment. There was a dark side, too: workers in aniline dye plants were later found to face a higher risk of bladder cancer.",
+   "Perkin sold the business at 36 to return to pure research, and in 1906, on the fiftieth anniversary of his discovery, he was knighted and received the first Perkin Medal. The final twist came long after his death in 1907. Nobody actually knew what mauve was made of until 1994, when chemists showed it was a mixture of closely related molecules. Its crystal structure was not reported until 2015, nearly 160 years after a teenager rinsed out a failed experiment."
+  ],
+  "why": "A failure noticed carefully mattered more than the success Perkin was aiming for, and the coal-tar chemistry it opened up grew into the modern drug industry.",
+  "src": {
+   "title": "Wikipedia: Mauveine",
+   "url": "https://en.wikipedia.org/wiki/Mauveine"
+  }
+ },
+ {
+  "id": "2026-12-13-perfect-resilience",
+  "date": "2026-12-13",
+  "n": 5,
+  "cat": "math",
+  "label": "Math & computing",
+  "kind": "Recent · 2026",
+  "title": "Exactly four shapes stand between a network and perfect rerouting",
+  "hook": "When an internet link breaks, routers have a split second to reroute data using only what they can see next door. A Berlin team has found that just four hidden patterns decide whether that can always work.",
+  "body": [
+   "Imagine walking a hedge maze where someone has secretly blocked a few corridors. You cannot see the whole maze. At each intersection you know only which way you came in, where you are trying to go and which of the neighboring paths are blocked. Is there a fixed rule, something like \"always turn right,\" that is guaranteed to get you out whenever an open route still exists? That is, almost exactly, the puzzle internet routers face every day.",
+   "Data crosses the internet in small chunks called packets, hopping from router to router. When a link fails, a badly routed packet can circle forever. Routers could calculate a fresh map of the whole network, but that takes seconds, and they need to act within a fraction of a millisecond. So they must decide using only local information. Researchers call a network perfectly resilient if some set of local rules will deliver every packet, no matter which links fail, as long as any path between the two ends survives.",
+   "In 2012, Michael Schapira and five colleagues, including Brighten Godfrey of the University of Illinois Urbana-Champaign, turned this into precise mathematics. In their model, a router picks a packet's next link based only on its destination, the link it arrived on and which nearby links are down; it cannot remember where the packet has been. They showed that perfect resilience is not always possible, using one complicated example network. That left a nagging question: were such troublesome networks rare oddities or common?",
+   "To answer it, think of a network as dots joined by lines, which mathematicians call a graph. You can shrink a graph by deleting dots, deleting lines or merging two connected dots into one. Whatever you end up with is called a minor of the original. These moves never make routing loops more likely, so if a network is perfectly resilient, all its minors are too. Flip that around: if a network hides a bad minor inside it, it cannot be perfectly resilient. A famous result, the Robertson-Seymour theorem, guarantees there is only a finite list of these forbidden minors, but says nothing about how long the list is or what is on it. In 2020, Stefan Schmid, now at the Technical University of Berlin, and colleagues found two of them, then got stuck.",
+   "In 2025 Matthias Bentert, a theoretical computer scientist, joined Schmid's group after a postdoctoral fellowship in Norway. He quickly found a third forbidden minor and tried to prove that three was the whole list. The proof failed, and the place it failed revealed a fourth. With four, the proof went through: the list is complete. Bentert admitted the small number surprised him; he said he \"would have stopped if I reached 50 or so.\" The team also gave a fast method for building the routing rules for any network that avoids all four patterns, rules that work much like the maze-walker's habit of turning right at every intersection. The work was presented at the Symposium on Theory of Computing in June 2026.",
+   "There are caveats. Dense, heavily interconnected networks are especially likely to contain one of the four patterns, and Godfrey said he would not be surprised if many real networks have no perfect solution. Real networks also care about speed and congestion, which these rules ignore. Next, the researchers want to study packets that carry a short memory of the last few routers they visited, which might stretch perfect resilience to many more networks."
+  ],
+  "why": "Network designers now have an exact test for whether guaranteed local rerouting is even possible. It is also a lovely example of an abstract theorem about graphs turning into a practical checklist.",
+  "src": {
+   "title": "Quanta Magazine",
+   "url": "https://www.quantamagazine.org/network-researchers-nail-down-theory-of-perfect-resilience-20261120/"
+  }
+ },
+ {
   "id": "2026-12-12-pig-war",
   "date": "2026-12-12",
   "n": 1,
