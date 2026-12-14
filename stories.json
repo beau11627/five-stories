@@ -1,5 +1,120 @@
 [
  {
+  "id": "2026-12-14-nain-singh-pundit",
+  "date": "2026-12-14",
+  "n": 1,
+  "cat": "explore",
+  "label": "Exploration",
+  "kind": "From history",
+  "title": "The man who mapped Tibet one hidden prayer bead at a time",
+  "hook": "Disguised as a Buddhist pilgrim, Nain Singh walked to forbidden Lhasa counting every step on a doctored rosary, with his survey notes rolled up inside a prayer wheel.",
+  "body": [
+   "Picture trying to map a country you are not allowed to enter, without a car, a GPS or even a measuring tape, and with your life depending on nobody noticing you are measuring anything. That was the problem facing the British Survey of India in the 1860s. Tibet, on the high plateau north of the Himalayas, was closed to outsiders, and Britain, Russia and China were locked in a long rivalry for influence along that frontier, a contest later nicknamed the Great Game. British officers wanted maps, but sending British surveyors was judged far too dangerous.",
+   "Their solution was to turn local men into human instruments. The Survey recruited people from Himalayan border communities who could pass as Buddhist lamas or traveling merchants, and trained them to measure the land without seeming to. These agents were called pundits. The most famous of them was Nain Singh Rawat, known in the Survey's paperwork simply as \"Number One.\"",
+   "Nain Singh was born around 1830 in Milam, a village in the Johar Valley of Kumaon. As a young man he had traveled with his father to trading markets in Tibet and picked up the language and customs, exactly the background the Survey needed. Recruited in 1861 along with his cousin Mani Singh, he spent about two years training at Dehradun. The training sounds almost like a spy-school syllabus. He learned to walk with a perfectly regular stride, calibrated at 33 inches, so that a count of steps became a measurement of distance. A Buddhist rosary normally has 108 beads; his was altered to 100, and he slipped one bead along every hundred paces. Spinning a prayer wheel looked like ordinary devotion, but his wheel hid rolled-up notes of each day's numbers. Even the mercury he carried was hidden in a bowl.",
+   "Do the arithmetic and the method is elegant: at 33 inches a pace, a mile is a little under 2,000 steps, so a mile is roughly 19 beads. Add a concealed pocket compass for direction and a small sextant (an instrument for measuring the angle of the Sun or stars above the horizon, which gives latitude), and a man telling his beads becomes a moving survey station.",
+   "On his first great journey, Nain Singh reached Lhasa on 10 January 1866, and estimated its altitude at 3,420 meters. The modern figure is about 3,540 meters, remarkably close for a man working in secret. Over two and a half years in disguise he fixed the positions of 31 towns and traced the upper course of the Tsangpo River. In 1867 he went out again with Mani and his brother Kalian Singh, posing as traders, to reach a place called Thok Jalung and survey a route of some 850 miles. From 1873 to 1875 he made one more journey to Lhasa by a more northern route.",
+   "Recognition came from far away. In 1877 the Royal Geographical Society in London awarded him its Patron's Medal; Henry Yule accepted it on his behalf. Rudyard Kipling's novel Kim later borrowed the pundits' trick, with its young hero learning his own pace length so he can measure ground without a surveyor's chain. Nain Singh died in 1882. India issued a postage stamp in his honor in 2004, and a mountain range near Lake Pangong carries his name."
+  ],
+  "why": "Long before satellites, accurate maps of closed places came from disciplined human observation under a good cover story. The same blend of routine, patience and careful counting still sits at the heart of fieldwork and intelligence collection.",
+  "src": {
+   "title": "Wikipedia: Nain Singh",
+   "url": "https://en.wikipedia.org/wiki/Nain_Singh"
+  }
+ },
+ {
+  "id": "2026-12-14-d-rex-fungus",
+  "date": "2026-12-14",
+  "n": 2,
+  "cat": "sci",
+  "label": "Science",
+  "kind": "Recent · 2026",
+  "title": "Farmers took a bite of a giant fungus no scientist had ever named",
+  "hook": "Villagers in southwest China sent researchers photos of a huge growth sprouting from tree roots. It turned out to be a new family of fungi, and the largest known member of the biggest fungus group on Earth.",
+  "body": [
+   "Think of a mushroom as the apple of a hidden tree. The real fungus is a network of threads running through soil or wood; what pops up above ground is its fruiting body, the part built to release spores, the fungal version of seeds. Most fruiting bodies are modest. The one that turned up in the forests of Yunnan Province in southwestern China stands around half a meter tall and can weigh about 2.2 kilograms, close to five pounds.",
+   "The discovery started with a tip. In 2024, researchers from the Kunming Institute of Botany were surveying the region's fungi when local farmers sent them photos of something strange growing from decaying tree roots. Some of the farmers had already taken a bite. According to mycologist Indunil Chinthani Senanayake, the person who alerted them mainly wanted to know whether it was safe to eat.",
+   "It was not something anyone could look up. The team collected specimens, grew its spores in the lab, and compared both its shape and its DNA with known fungi. It belongs to the sac fungi, or Ascomycota, the group of fungi that make their spores inside microscopic sacs. That group is enormous, with more than 64,000 known species. Yet the genetic comparisons showed the Yunnan giant did not fit into any existing family. Its closest relatives turned out to be small, spindly fungi such as candlesnuff and dead-man's-fingers, whose fruiting bodies are far smaller. The researchers named it Dianjunus rex and placed it in a brand-new family, the Dianjunaceae. The genus name honors the ancient Dian kingdom, a civilization that flourished in Yunnan around the second and first centuries BCE, and \"rex\" is Latin for king. Its nickname, inevitably, is D-rex.",
+   "The team reports that it is the largest known species among all the sac fungi. Torda Varga of the Royal Botanic Gardens, Kew, who was not involved, remarked how surprising it is that a fungus with such an enormous fruiting body went undocumented by science until now.",
+   "The DNA held a second surprise. By estimating how long ago its lineage split from its relatives, the researchers concluded that the family first appeared roughly 65 million years ago, about a million years after the asteroid impact that ended the age of dinosaurs. That timing may not be a coincidence. The extinction left the world with an enormous supply of dead plant material. Senanayake points out that fungi that \"decompose dead organic matter could keep functioning better than light-dependent photosynthesizers.\" While T. rex vanished, in other words, the rotters were open for business.",
+   "Why grow so big? The team suggests a tall fruiting body might help spores catch the wind in a dense forest, though building one costs the fungus a lot of energy. The findings were published in Frontiers in Fungal Biology in 2026, and Varga suggests searching DNA collected from soil and water samples to look for undiscovered relatives."
+  ],
+  "why": "Fungi quietly recycle the planet's dead wood and leaves, and most species have probably never been named. A giant hiding in plain sight, flagged by curious farmers, is a reminder of how much of life on Earth is still unmapped.",
+  "src": {
+   "title": "Science News",
+   "url": "https://www.sciencenews.org/article/d-rex-fungus-mushroom-dinosaurs-china"
+  }
+ },
+ {
+  "id": "2026-12-14-john-law-bubble",
+  "date": "2026-12-14",
+  "n": 3,
+  "cat": "econ",
+  "label": "Economics",
+  "kind": "From history",
+  "title": "The Scottish gambler who ran France's money and invented millionaires",
+  "hook": "A man who had fled London after killing someone in a duel talked France into letting him print its money. Within a year ordinary Parisians were rich on paper, and then it all evaporated.",
+  "body": [
+   "Think about a coat-check ticket. The scrap of paper is worthless in itself; it is valuable only because everyone trusts there is a coat behind it. Paper money works the same way, and in the early 1700s that idea was new and alarming. Most people believed real money meant gold and silver coins. The man who tried to change France's mind was John Law, a Scot whose life reads like a novel.",
+   "Law was born in Edinburgh in 1671, the son of a goldsmith and banker who trained him in the business. Then he killed a man in a duel and fled London. He supported himself for years at the gambling tables of Europe, where his skill with numbers gave him an edge, and where he met the future ruler of France. In a 1705 book, Money and Trade Considered, he argued that a country's supply of money should grow to meet the real needs of its merchants, and that adding money could add to national wealth. That challenged the reigning belief, called mercantilism, that a nation's wealth was essentially its hoard of precious metal.",
+   "His chance came when Louis XIV died in 1715, leaving a five-year-old heir and a nearly bankrupt state. The regent, Philippe, duke of Orleans, let Law open a bank in 1716, the Banque Generale, which issued paper notes backed by gold and silver. In 1717 the notes were accepted for paying taxes, and Law founded a trading company with a 25-year monopoly on France's Louisiana colony, a territory advertised as stretching 3,000 miles from the mouth of the Mississippi into Canada. People could buy its shares with cash or with the government's own IOUs, so investors were effectively swapping France's debt for a slice of a fabled new world.",
+   "Law kept adding pieces. His company absorbed the trading companies for the East Indies and China, won the right to mint coins and took over collecting most of France's taxes. His bank became the royal bank. Shares that sold for about 500 livres in January 1719 hit 10,000 livres by December. Crowds in the Paris financial district grew so wild that soldiers were sometimes sent in at night to keep order, and small investors made fortunes on paper. The French word \"millionaire\" came into use because of the frenzy. In January 1720, Law was named controller general, in charge of the country's finances.",
+   "The trouble was that the machine ran on printing. As share prices rose, more notes were issued to keep up, and investors slowly realized there was not enough gold in France, or silver in Mississippi, to stand behind all that paper. Prices began to fall in 1720. Inflation hit 23 percent in a single month. Law restricted payments in gold, then the notes were cut to half their face value. Shares sank to 1,000 livres by December 1720, and Law was allowed to leave France that month, nearly penniless. He died in 1729.",
+   "The scars lasted generations. According to one history, France did not bring back paper money for eighty years, and it avoided even the word \"banque\" for most institutions until the late twentieth century. Meanwhile France kept borrowing at higher interest than its rivals, and by the 1780s more than half of state revenue went to paying its debts."
+  ],
+  "why": "Law's core idea, that money can be expanded to match a growing economy, is roughly how central banks work today. His collapse is the classic lesson that the real asset behind paper money is trust, and that printing to prop up prices burns it fast.",
+  "src": {
+   "title": "Mississippi History Now: John Law and the Mississippi Bubble",
+   "url": "https://mshistory.mdah.ms.gov/issue/john-law-and-the-mississippi-bubble-1718-1720"
+  }
+ },
+ {
+  "id": "2026-12-14-harvard-magna-carta",
+  "date": "2026-12-14",
+  "n": 4,
+  "cat": "hist",
+  "label": "History",
+  "kind": "Recent · 2025",
+  "title": "Harvard paid $27.50 for a Magna Carta copy. It was the real thing.",
+  "hook": "A stained document bought in 1946 sat in Harvard's law library labeled a later copy. A historian browsing digitized images online recognized it as one of only seven surviving originals from 1300.",
+  "body": [
+   "In the Middle Ages, a king could not just post an announcement online. To make a law known across England, his clerks wrote out official copies by hand, on parchment, and sent them out to be read aloud in local assemblies. Each of those official, finished copies is called an engrossment, and for documents like Magna Carta, these are what historians call originals.",
+   "Magna Carta began in 1215 as a deal that rebel barons forced on King John, limiting a king's power. Only four copies of that first version survive. It was reissued several times, with the definitive version coming in 1225. King Edward I confirmed it in 1297 and again in 1300, and the 1300 confirmation was the last time an English king set out its full text. Before 2025, six originals of that 1300 issue were known, all in the United Kingdom.",
+   "Then David Carpenter, a historian at King's College London, was studying unofficial copies of the charter when he came across a digitized image of a document in the Harvard Law School Library catalogued as HLS MS 172. It looked to him like a 1300 original, not a copy. He asked Nicholas Vincent of the University of East Anglia for a second opinion. Vincent's reply: \"The instant I saw it, I knew!\"",
+   "Knowing and proving are different things. The document was faded and damaged, so at the historians' request Harvard staff scanned it using ultraviolet and spectral imaging, light outside the normal visible range that can bring worn ink back into view. Its size, about 489 by 473 millimeters, matched the other 1300 originals, and so did the handwriting, down to the large decorated initial E of \"Edwardus,\" Edward's name in Latin. The historians then compared its text word by word against all the other surviving 1300 originals. They found that in 1300 the royal clerks had been given a newly authorized text and told to follow it strictly; the Harvard document followed it exactly. Carpenter said it passed the tests with flying colors.",
+   "The paper trail is what made Vincent call it a provenance you could not invent. The document was sent to auction at Sotheby's in December 1945 by Air Vice-Marshal Forster \"Sammy\" Maynard, a World War I flying ace who had inherited the papers of Thomas and John Clarkson, leading campaigners against the slave trade. Thomas Clarkson had retired to the Lake District, where he became friends with the poet William Wordsworth and with William Lowther, in effect joint lord of the manor of Appleby. The researchers believe the charter is probably the original once held by the borough of Appleby in Westmorland, last mentioned in 1762.",
+   "The auction catalogue described it as a copy made in 1327, \"somewhat rubbed and damp-stained.\" A London dealer bought it for 42 pounds, and in early 1946 Harvard's law library paid $27.50 for it, about $450 in today's money. For comparison, an original from the 1297 issue sold in 2007 for $21.3 million."
+  ],
+  "why": "Digitizing old collections is turning up treasures hiding under wrong labels, and the case shows how careful comparison, a famous document checked word by word, can settle a question a quick glance gets wrong.",
+  "src": {
+   "title": "Harvard Law School",
+   "url": "https://hls.harvard.edu/today/harvard-law-schools-copy-of-magna-carta-revealed-as-original"
+  }
+ },
+ {
+  "id": "2026-12-14-great-moon-hoax",
+  "date": "2026-12-14",
+  "n": 5,
+  "cat": "media",
+  "label": "Media & journalism",
+  "kind": "From history",
+  "title": "The summer New York learned there were bat-people on the Moon",
+  "hook": "In 1835 a young New York newspaper reported that a famous astronomer had seen unicorns, two-legged beavers and winged humans on the Moon. Much of its audience believed it.",
+  "body": [
+   "Suppose you wanted to invent a news story and make people swallow it. You might borrow the name of a real expert, cite a respected journal, and fill the piece with technical-sounding detail. In August 1835, a writer at the New York Sun did exactly that, and produced one of the most successful hoaxes in the history of journalism.",
+   "The Sun was a cheap daily, less than two years old. After advertising the coming scoop on August 21, it began a six-part series on August 25 under the headline \"Great Astronomical Discoveries lately made by Sir John Herschel.\" Herschel was real and genuinely famous, and he really had just traveled to South Africa to observe the southern skies. The articles claimed to be reprinted from a supplement of the Edinburgh Journal of Science and credited a Dr. Andrew Grant, supposedly Herschel's companion and assistant. Grant did not exist, and the journal had stopped publishing under that title in 1833.",
+   "The story leaned on an impressive-sounding telescope. Its lens was said to be 24 feet across, weighing seven tons, and able to magnify 42,000 times, enough, the articles implied, to make out animals on the lunar surface. Each day brought new wonders. Readers learned of lunar bison, single-horned goats, unicorns, and tailless beavers that walked on two legs and carried their young in their arms. The fourth installment unveiled the star attraction: winged, human-like creatures the article gave a scientific-sounding Latin name, Vespertilio-homo, meaning \"man-bat,\" who even built temples. Finally, the series explained that the Sun's rays, focused through the giant lens, had set the observatory on fire, conveniently ending further observations.",
+   "The timing was clever. Herschel was thousands of miles away and could not respond until long after the series ended. Meanwhile the story spread far beyond New York, reprinted as pamphlets in English, French, German, Italian and other languages, often in condensed form, and the paper sold lithograph pictures of the lunar scenes separately. Later accounts claimed huge jumps in the Sun's circulation, though historians suspect those figures have been exaggerated.",
+   "The author was a Sun reporter named Richard Adams Locke, who admitted it in a letter in 1840. He seems to have wanted both a sensation and a joke. His main target was the Scottish clergyman and popular science writer Thomas Dick, who had argued that the planets and moons were teeming with inhabitants. Dick's ideas were popular, which is partly why the hoax seemed believable. Edgar Allan Poe, who had published his own Moon-voyage tale shortly before, complained that Locke had plagiarized him.",
+   "Herschel himself was amused at first, noting that his real observations could never be as exciting. He grew less amused as he kept fielding questions from people who believed it."
+  ],
+  "why": "The Moon Hoax used the same ingredients as misinformation today: a real authority's name, a fake but official-sounding source, precise numbers, and a story too delightful to check.",
+  "src": {
+   "title": "Wikipedia: Great Moon Hoax",
+   "url": "https://en.wikipedia.org/wiki/Great_Moon_Hoax"
+  }
+ },
+ {
   "id": "2026-12-13-operation-bernhard",
   "date": "2026-12-13",
   "n": 1,
