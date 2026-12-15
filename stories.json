@@ -1,5 +1,125 @@
 [
  {
+  "id": "2026-12-15-lake-peigneur",
+  "date": "2026-12-15",
+  "n": 1,
+  "cat": "eng",
+  "label": "Engineering",
+  "kind": "From history",
+  "title": "The oil rig that pulled the plug on a Louisiana lake",
+  "hook": "A 14-inch drill bit punched into a salt mine beneath a shallow fishing lake. Within hours the lake was gone, a canal was running backward, and Louisiana had a brand-new 164-foot waterfall.",
+  "body": [
+   "Think of a full bathtub sitting directly above an empty basement. As long as the floor between them holds, you can splash around without giving the basement a thought. Now drill a hole through the floor. On the morning of November 20, 1980, that is roughly what happened at Lake Peigneur in southern Louisiana, except that the bathtub was a lake and the basement was a working salt mine with about fifty people inside.",
+   "The lake itself was nothing dramatic. It was about ten feet deep, filled with fresh water, and popular for fishing. A botanical garden stood on its shore. Far below, the Diamond Crystal Salt Company was cutting salt from a deposit that had been mined since 1919, leaving thick pillars of salt standing to hold up the roof. On the surface, a crew working for Texaco was drilling for oil from a floating platform. At around 1,230 feet, the drill got stuck. The crew worked to free it, heard loud popping noises, and felt the rig begin to lean. They got off just in time. Then the platform went under, in a lake that was supposed to be ten feet deep.",
+   "What made the hole so destructive was the material it ran through. Salt dissolves. Fresh lake water poured into the mine and ate away at the edges of the opening and at the pillars holding everything up, so a hole the width of a large pizza kept growing. A whirlpool formed above it and began pulling in whatever was nearby: the drilling platform, eleven barges, a tugboat, trees, and about 65 acres of land. A fisherman caught out on the water managed to run his boat to shore and escape.",
+   "Underground, an electrician named Junius Gaddison heard a banging noise and then saw a muddy stream, more than two feet deep, where no water should ever have been. He raised the alarm. Some of the miners were working as deep as 1,500 feet, and the way out was an elevator. One man, Randy La Salle, drove a truck through remote parts of the mine to look for anyone who had not heard the warning. All 55 mine employees got out. So did all seven members of the rig crew. The only deaths reported that day were three dogs.",
+   "The lake, meanwhile, was busy breaking the rules of geography. Normally it drained through the Delcambre Canal toward the Gulf of Mexico. With the lake emptied, the canal reversed, and salt water from the Gulf side came pouring inland into the crater. For a short time it made a waterfall 164 feet high, the tallest in the state. As water rushed into the mine, the air trapped there was forced up the shafts, shooting geysers as high as 400 feet. Over the next few days the hole filled, the pressure evened out, and nine of the eleven swallowed barges popped back up to the surface.",
+   "You would expect the investigation to end with a clear culprit. It didn't. Had Texaco drilled in the wrong spot, or were the maps of the mine wrong? Federal mine-safety investigators said they could not tell, because the evidence was now at the bottom of a flooded mine. The companies settled out of court in 1983. Texaco and its drilling contractor paid the salt company $32 million, and the garden received $12.8 million. The mine closed for good in 1986.",
+   "Lake Peigneur is still there, but it is a different lake. The fresh water is gone and the water is now brackish, a mix of salt and fresh. And the pond that used to be ten feet deep now reaches down about 200 feet, which makes it the deepest lake in Louisiana."
+  ],
+  "why": "Two companies were working the same patch of earth, one above the other, and the whole disaster came down to whether their maps agreed. Anyone who digs, drills or stores things underground still depends on records like those being right.",
+  "src": {
+   "title": "Wikipedia: Lake Peigneur",
+   "url": "https://en.wikipedia.org/wiki/Lake_Peigneur"
+  }
+ },
+ {
+  "id": "2026-12-15-shipwreck-padlock",
+  "date": "2026-12-15",
+  "n": 2,
+  "cat": "arch",
+  "label": "Archaeology",
+  "kind": "Recent · 2026",
+  "title": "The four-letter password that outlived its shipwreck by 440 years",
+  "hook": "A brass padlock from a 1583 wreck still turned smoothly, but nobody alive knew its code. It took a scanner normally used on bones to read the answer from the inside.",
+  "body": [
+   "Peter Hughes had the lock in his hands, and it worked. That was the maddening part. The metal detectorist had pulled it out of the sand at Margam Beach in south Wales, a small brass padlock with four rings of letters, and after more than 400 years underground the rings still turned easily. All he needed was the right four letters. He tried, by his own account, hundreds of times. The lock stayed shut.",
+   "It had come from the Ann Francis, an English merchant ship with a slippery reputation. Her owners, a father and son both named Francis Shaxton, came from King's Lynn and were said to be smugglers. The official story was that the ship had been on an innocent trip to Hartlepool, in the north of England. In fact she had gone to Spain with a load of wheat, which the Spanish paid for in gold and silver. On the evening of December 28, 1583, on the way home, a storm drove her off course and wrecked her on the Welsh coast.",
+   "What followed was chaos. Local people stripped the wreck, landowners ordered an inventory of what was left, and a legal fight broke out over who owned what. A parish register recorded 14 sailors lost that month, possibly the ship's crew, and blamed their deaths on a supposed witch. The inventory mentions three chests with broken locks. Then the sand closed over the rest. It stayed there until dredging and storms began to strip the beach, and between 1996 and 2017 Hughes recovered most of the hoard, including hundreds of gold and silver coins.",
+   "The padlock went to Wales's national museum, Amgueddfa Cymru, and the curators faced the same problem Hughes had. A combination lock like this is a simple idea: each ring has a notch cut on its inner side, and only when all the notches line up can the lock slide open. There were more than a thousand possible combinations. Trying them one after another was possible, but staff could hear grit grinding around inside, and every turn risked damaging the thing they were trying to save.",
+   "So they looked through the brass instead. At Cardiff University, David Williams runs scans for a lab that studies bones and joints. His machine does micro-CT, a miniature relative of the hospital CT scan: it takes thousands of X-ray images of an object and a computer stacks them into a 3D model you can explore on a screen. A brass padlock was a first for his team, and he recalled some doubt about whether it would work at all. But in the finished model he could find the notch inside each ring and follow it across to the letter on the outside.",
+   "The letters were A, N, C, E. That evening the museum team tried it. Curator Alastair Willis lined up the rings, felt the lock loosen slightly, and it came open for the first time in more than four centuries. Opening it also helped to preserve it, since the trapped grit could have gone on doing harm.",
+   "And that left the best question of all. Nobody knows what ANCE means. The lock was found beside Spanish silver coins and two coin weights, so it probably guarded a small chest, perhaps one that also held papers or cloth that rotted away long ago. Willis has wondered whether the code “meant something to its owner.” If so, the owner took the explanation with him."
+  ],
+  "why": "The same scan that maps a bone can now open a lock without touching it, so museums can question fragile objects they would never dare to force. It is also a reminder that people were choosing four-character passcodes long before phones.",
+  "src": {
+   "title": "Cardiff University",
+   "url": "https://www.cardiff.ac.uk/news/view/3118948-ct-scans-help-unlock-400-year-old-mystery"
+  }
+ },
+ {
+  "id": "2026-12-15-nicaraguan-sign-language",
+  "date": "2026-12-15",
+  "n": 3,
+  "cat": "lang",
+  "label": "Language",
+  "kind": "From history",
+  "title": "The schoolyard where deaf children built a language from nothing",
+  "hook": "Teachers in Managua were trying to teach deaf children to lip-read Spanish, and failing. Meanwhile, on the buses and playgrounds, the children were inventing a language the teachers couldn't follow.",
+  "body": [
+   "Imagine growing up as the only person in your town who speaks to the world with your hands. You and your family have worked out a few gestures: one for eat, one for sleep, maybe one for a cousin. Beyond that, nothing. You have never met another deaf person, and you don't know that there is such a thing as a language you could use. That was ordinary life for most deaf children in Nicaragua before the 1970s.",
+   "Then they were put in a room together. A special education center in Managua opened to 50 deaf children in 1977. After the Sandinista revolution of 1979 the schools grew quickly, and by 1983 more than 400 deaf pupils were enrolled at two of them. It was the first time in the country's history that so many deaf children had been gathered in one place.",
+   "The lessons themselves went badly. The plan was to teach the children to speak and lip-read Spanish, and signs were used only to spell out letters. Most of the pupils never got hold of it. But nobody was running lessons on the bus or in the schoolyard. There, the children pooled the private gestures they had brought from home, settled on shared versions, and began to chat. The staff saw the hand-waving as mime, one more sign that the Spanish lessons were failing. Then they noticed that they could no longer follow what the children were saying.",
+   "In 1986 Nicaragua's Ministry of Education asked an American linguist, Judy Kegl, to come and take a look. She was an expert in American Sign Language, and what she found was something else. The teenagers had a workable set of signs. The younger children, who had arrived later and learned from them, were doing something richer. They had rules, such as changing the form of a verb to show who was doing what to whom. Kegl decided not to teach them the sign languages she knew. She wanted to document what was growing there without changing it.",
+   "Another researcher, Ann Senghas, later found a neat way to watch that growth. She and her colleagues showed signers of different ages a Tweety and Sylvester cartoon and asked them to retell it. Suppose something rolls down a hill. With a plain gesture, you would do the whole thing in one sweep, a hand spinning as it drops. But signers of the new language could break the event into parts, one sign for rolling and another for down, and then combine them. That is what words do: small pieces you can rearrange to say something new.",
+   "Because the first pupils kept signing much as they had when they were young, while each new wave of children went further, the language's history was still walking around Managua. Senghas compared it to the rings in a tree. Usually the older generation teaches the younger one how to talk. Here the youngest were the ones making the grammar.",
+   "How much this proves is still argued over. Kegl and others see it as strong evidence that children's brains come prepared to build language. The sign-language scholar William Stokoe doubted that, and questioned whether the new language was really free of outside influence from Spanish or American signs. The result, though, is plain to see. By the late 1990s about 3,000 people were using Nicaraguan Sign Language, complete with its own written lessons, and some of those first pupils had grown up to teach it."
+  ],
+  "why": "Most languages are so old that nobody can see how they began. This one was born recently enough to be videotaped, and it suggests that what children need most is not perfect instruction but one another.",
+  "src": {
+   "title": "Wikipedia: Nicaraguan Sign Language",
+   "url": "https://en.wikipedia.org/wiki/Nicaraguan_Sign_Language"
+  }
+ },
+ {
+  "id": "2026-12-15-redstart-filter",
+  "date": "2026-12-15",
+  "n": 4,
+  "cat": "wild",
+  "label": "Wildlife",
+  "kind": "Recent · 2026",
+  "title": "The birds seemed to be adapting. The late ones were dying.",
+  "hook": "American redstarts now leave Jamaica five days earlier than they did in the 1990s, which looked like good news about a warming world. Then researchers asked which birds were missing from the average.",
+  "body": [
+   "Say a running club's average finishing time improves every year. You might assume that the runners are getting faster. But there is another way to get the same number: the slowest runners could be quitting. Nobody who is left has to speed up at all. The average improves because of who is no longer in it.",
+   "Something like that has been happening to a small songbird called the American redstart. Redstarts breed in North America and spend the winter in the tropics, and for more than three decades scientists have been following them at Font Hill, a nature preserve in Jamaica. They track individual birds, record which ones survive, and note the day each one sets off north in spring. Between 1996 and 2019, the average departure moved about five days earlier.",
+   "That looked encouraging. As the climate warms, spring tends to come sooner, and a bird that keeps to the old calendar may turn up late for the season. An earlier departure suggested that redstarts were adjusting. As lead author Bryant Dossman put it, it seemed “as if birds are keeping pace with a changing climate.” But one detail didn't fit. The birds were leaving Jamaica earlier, and yet they were not reaching their breeding grounds any earlier.",
+   "The answer began with the weather in Jamaica, where the dry season has become warmer and drier. Drought means less food, and that is dangerous for a bird trying to build up strength for a long flight. Earlier work by the same team had shown what happens next. Redstarts that left about ten days late tried to make up for it by racing, covering nearly 100 miles a day instead of the usual 70. It worked, at a price: the late birds' chance of surviving the year was about 6 percent lower.",
+   "The team's next step was to find out where each bird had come from, and for that they could ask its feathers. A feather carries a chemical signature of the place where it was grown, a little like a postmark, so a bird caught in Jamaica can reveal roughly where it breeds. Put together with the survival records and more than a million checklists sent in by birdwatchers to the eBird database, the pattern came clear. Redstarts that breed farther north have the longest trip and leave Jamaica last. They were also the ones the drought was hitting hardest.",
+   "So with each dry winter, the late-leaving northerners became scarcer, and the early-leaving southerners made up more of the flock. The researchers, who published the work in Nature Climate Change on December 1, call this demographic filtering: the population changes because some kinds of birds drop out, not because any bird changes its habits. They estimate that it explains about 59 percent of the shift. They can't rule out that evolution played some part in the rest.",
+   "Peter Marra, the study's senior author, suspects that redstarts are not a special case. Scientists usually explain a change in timing in one of two ways: individuals adjust, or the species evolves. This third explanation may have been missed elsewhere, he said, “simply because we haven't been looking for it.” Dossman's reading is blunter: the calendar shifted because dry winters are taking away the longest-distance travelers."
+  ],
+  "why": "It is a living lesson in how an average can improve while the thing it measures gets worse. Before celebrating a trend in test scores, hospital results or bird calendars, it is worth asking who stopped being counted.",
+  "src": {
+   "title": "Georgetown University via EurekAlert",
+   "url": "https://www.eurekalert.org/news-releases/1153885"
+  }
+ },
+ {
+  "id": "2026-12-15-ice-king-tudor",
+  "date": "2026-12-15",
+  "n": 5,
+  "cat": "hist",
+  "label": "History",
+  "kind": "From history",
+  "title": "The Bostonian who went to debtors' prison selling frozen pond water",
+  "hook": "In 1806 Frederic Tudor shipped 130 tons of Massachusetts ice to the Caribbean. The papers laughed and the venture flopped. Twenty-seven years later he sent ice to Calcutta, and it arrived.",
+  "body": [
+   "In 1806 the Boston Gazette felt it had to assure its readers that it was not making something up. “No joke,” it reported: a ship had cleared customs for the Caribbean island of Martinique with a cargo of ice. The paper hoped the venture would not turn out to be a slippery one.",
+   "The man behind it was Frederic Tudor, a well-off Bostonian in his early twenties. His idea was simple. Every winter, New England's ponds made a product for free, and nobody in the tropics had any. Boston's shippers wanted nothing to do with a cargo that could turn to water in the hold, so Tudor bought his own ship and loaded it with 130 tons of ice cut from a family pond in Saugus.",
+   "Much of it melted, but melting was only half the trouble. People in Martinique had never needed ice, and had nowhere to keep it. Tudor was selling an answer to a question no one had asked. He gave demonstrations of ice cream, and told customers to take their ice home wrapped in a blanket. He still lost money. Over the next few years he piled up debts and spent time in debtors' prison. On his diary he had already written a motto for himself, to the effect that a man who gives up after one setback will never be a hero in war, love or business.",
+   "So he worked on both problems. To create demand, he gave ice to barkeepers for nothing, waited until their customers were used to cold drinks, and then began to charge. To stop the melting, he kept improving his packing and found that sawdust, a throwaway material, protected ice better than straw did. In the 1820s he teamed up with Nathaniel Wyeth, who invented a two-bladed cutter pulled by a horse. It scored the surface of a frozen pond almost the way you would score a pan of fudge, so ice came out in quantity and in neat blocks. Blocks that fit together leave fewer gaps, and fewer gaps mean less melting. By 1825 the business was finally making money.",
+   "Then came the test that sounded like a dare. In May 1833 Tudor and two partners sent the ship Tuscany from Boston to Calcutta, a voyage of about four months. Workers lined the hold with boards, straw and hay, packed the ice tight, and filled the cracks with sawdust and wood shavings. She sailed with 180 tons. When she arrived in September, the captain's log recorded that 100 tons were left. Frozen water from Massachusetts had sailed through the tropics, and more than half of it was still frozen.",
+   "Calcutta was enchanted. Until then its only ice had come from a small works nearby that turned out a poor, expensive product. Within three days residents had raised the money to build an icehouse. Some had to learn the basics: one recalled servants carrying the ice home uncovered and watching it shrink on the way. Within a decade hospitals there were using it for their patients.",
+   "Tudor needed the win. At the time of the voyage he was about fifty and owed some $200,000, much of it from a disastrous bet on coffee. The ice carried him through. In the 1840s his cargoes reached Singapore, Hong Kong and Rio de Janeiro, and when he died in 1864 he was rich, and known as the Ice King. His trade would not last much longer. Machines that could make ice anywhere were already being developed, and they went on to finish off the business of shipping winter around the world."
+  ],
+  "why": "Tudor's product was free; what he really built was insulation, storage and a habit. Today's refrigerated supply chain, which moves everything from strawberries to vaccines, runs on the same three things.",
+  "src": {
+   "title": "American Heritage",
+   "url": "https://www.americanheritage.com/cold-mine?page=2"
+  }
+ },
+ {
   "id": "2026-12-14-nain-singh-pundit",
   "date": "2026-12-14",
   "n": 1,
