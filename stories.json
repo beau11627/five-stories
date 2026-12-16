@@ -1,5 +1,125 @@
 [
  {
+  "id": "2026-12-16-clever-hans",
+  "date": "2026-12-16",
+  "n": 1,
+  "cat": "psych",
+  "label": "Psychology",
+  "kind": "From history",
+  "title": "The horse who could do math, as long as you could too",
+  "hook": "A Berlin horse added, told time and worked out calendar puzzles, and a panel of experts found no trick. Then a psychologist asked him questions that nobody in the courtyard could answer.",
+  "body": [
+   "Around noon each day in the early 1900s, a crowd would gather in a paved courtyard among tall apartment houses in northern Berlin. Admission was free. The star was a Russian trotting horse named Hans, and his teacher was Wilhelm von Osten, a retired-age mathematics instructor in a black slouch hat. Someone would ask a question, and Hans would answer by tapping his right front hoof.",
+   "He could add, subtract, multiply and divide. He handled fractions by tapping the numerator and then the denominator. He told time, spelled out words using a table of letters and identified musical tones. One of von Osten's sample questions went like this: if the eighth of the month is a Tuesday, what is the date of the following Friday? Hans tapped eleven times. Von Osten had trained him patiently, with bread, carrots and sugar and never a whip, and he was completely convinced that he had taught a horse to think.",
+   "In 1904 the philosopher and psychologist Carl Stumpf assembled a panel of 13 to look into it. It included a veterinarian, a circus manager, a cavalry officer, several schoolteachers and the director of the Berlin zoo. If there had been a trick, a circus manager was a good person to spot it. In September they announced that they had found none. They were right, too. There was no trick. Nobody was cheating, and that was what made the puzzle so good.",
+   "The case passed to a psychologist named Oskar Pfungst, who put up a canvas tent in the courtyard and started changing one thing at a time. First he varied what the questioner knew. When the person asking an addition problem knew the answer, Hans got 29 out of 31 right. When the person did not, he got 3 out of 31. Then Pfungst varied what Hans could see, using large blinders. With the questioner in view, Hans was right 89 percent of the time. With the questioner hidden, he managed 2 out of 35. Hans was not reading the problem. He was reading the person.",
+   "Pfungst then worked out what the horse was seeing. People asking a question leaned forward very slightly, to watch the hoof, and Hans took that as his signal to start tapping. As the count approached the right number, the questioner grew tense. On the correct tap the tension let go and the head came up by a tiny amount, and Hans stopped. The movements were mostly around a millimeter or less. Pfungst estimated von Osten's own at no more than a fifth of a millimeter. The questioners had no idea they were doing it.",
+   "Knowing the secret did not help. Pfungst found that he gave the cues himself even when he was trying to hold them back. So he moved into the laboratory and took the horse's job. He had people think of a number while he tapped with his right hand and watched their heads for the signal to stop. He tried it on 25 people who did not know what he was after, and nearly all of them gave themselves away.",
+   "Von Osten never accepted the explanation. He went on showing Hans to large and enthusiastic crowds until he died in 1909. Hans passed through several owners and was drafted as a military horse in World War I, where his trail ends around 1916. He had never learned arithmetic. What he had learned was to notice something about people that a panel of 13 experts had watched happen and missed."
+  ],
+  "why": "The “Clever Hans effect” is one reason good experiments are double-blind, so that neither the subject nor the tester knows the right answer. AI researchers use the same name for a model that scores well by picking up on an accidental clue instead of solving the problem.",
+  "src": {
+   "title": "Wikipedia: Clever Hans",
+   "url": "https://en.wikipedia.org/wiki/Clever_Hans"
+  }
+ },
+ {
+  "id": "2026-12-16-storm-58-moons",
+  "date": "2026-12-16",
+  "n": 2,
+  "cat": "astro",
+  "label": "Astronomy",
+  "kind": "Recent · 2026",
+  "title": "Four dips in the dark may be three newborn moons",
+  "hook": "Astronomers know of nearly 6,500 planets around other stars and not one confirmed moon. A 36-hour stare into the Orion Nebula may have turned up three at once.",
+  "body": [
+   "Picture a porch light at night, seen from far down the street. You can't make out the moths circling it, but every so often the light dims slightly and then recovers. If it dims by the same amount on a regular beat, you can work out that something is going around it, and even how big that something is, without ever seeing it. Astronomers call such a dip a transit, and it is one of the main ways they find planets around other stars.",
+   "Moons ought to show up the same way, but they have been maddeningly hard to catch. Of the nearly 6,500 planets confirmed beyond our solar system, none has a confirmed moon. A moon is small, its planet is faint, and the star nearby usually drowns out both.",
+   "Mary Anne Limbach, now at the University of Michigan, proposed a way around this in a 2021 paper written during her PhD: skip the star. Some planet-sized objects drift far from any star, and the youngest are still glowing with the heat of their own formation. Watch one of those and the planet itself becomes the porch light. Andrew Vanderburg of Harvard, who led the new work with her, called the approach “almost a shortcut.”",
+   "The team used the James Webb Space Telescope to watch the Trapezium Cluster, a crowd of very young stars in the Orion Nebula about 1,500 light-years away. Over 36 hours Webb took about 2,000 images, and the astronomers tracked how the brightness of each object rose and fell. One of them, called STORM 58, stood out. It is roughly eight times the mass of Jupiter, about a million years old, and has a temperature of around 3,600 degrees Fahrenheit. Its light had dipped. At first the team saw two dips. After they improved their software, there were four.",
+   "Vanderburg's first reaction, he said, was to be “highly skeptical.” Two graduate students, Matson Garza and Kaylee Barrera, spent five months looking for a more boring explanation and did not find one. The team also checked about 200 other objects and saw nothing similar. Their preferred reading is three moons. Two of the four dips look like the same moon passing twice, which would mean it circles its planet in less than a day. The other two dips would be one pass each by two more moons. All three would be several times wider than Earth, probably because they are puffed up by thick envelopes of hydrogen gas, with something like one Earth's worth of rock and ice inside.",
+   "Now the caution, which the researchers stress themselves. These are candidates. Clumps of dust around a young object could also block its light, and the current data can't rule that out. Two of the proposed moons have been seen only once, and even the repeat is thin evidence. Eric Agol of the University of Washington, who was not part of the study, pointed out that any two dips can look like a repeating pattern. You need a third, arriving on schedule, to be convinced.",
+   "So the next step is simple to describe: go back and look again. The team is asking for more time on Webb. If the dips return on the beat the moons predict, these would be the first moons ever confirmed outside our solar system, caught when they were only about a million years old."
+  ],
+  "why": "Our own solar system has plenty of moons, but all of them are old. Catching some just after birth would give astronomers a first direct look at how moons form, and perhaps at what a world of Earth's mass is like at the very beginning.",
+  "src": {
+   "title": "Smithsonian Magazine",
+   "url": "https://www.smithsonianmag.com/blogs/smithsonian-astrophysical-observatory/2026/12/15/three-baby-moons-in-a-star-nursery-close-to-earth/"
+  }
+ },
+ {
+  "id": "2026-12-16-halifax-boston-tree",
+  "date": "2026-12-16",
+  "n": 3,
+  "cat": "hist",
+  "label": "History",
+  "kind": "From history",
+  "title": "Why Nova Scotia sends Boston a giant Christmas tree every year",
+  "hook": "The big evergreen on Boston Common is a thank-you note. It goes back to a burning ship, a telegraph operator who stayed at his key, and a relief train stuck in a blizzard.",
+  "body": [
+   "Each November, someone in Nova Scotia picks out a very large evergreen, cuts it down with some ceremony and sends it to Boston. The 2016 tree, a white spruce from Cape Breton, was 47 feet tall and about 66 years old, and it was lit on Boston Common with 6,800 bulbs. Cities don't usually get a present that size from another country every year. The reason goes back to a Thursday morning in December 1917.",
+   "Halifax was a busy wartime port. Shortly before nine o'clock on December 6, two ships met in the Narrows, the tight passage in the middle of the harbor. One was a Norwegian vessel, the Imo. The other was a French ship, the Mont-Blanc, and she was packed with TNT, picric acid, gun cotton and benzol, a flammable liquid. They collided and the Mont-Blanc caught fire. She burned for about twenty minutes, drifting toward Pier 6 on the Halifax side.",
+   "A few hundred feet from that pier stood a small wooden railway station where a dispatcher named Vincent Coleman was at work. A sailor warned that the ship was going to explode. Coleman knew that a passenger train from Saint John, with about 300 people aboard, was due in at 8:55. He went to his telegraph key and tapped out a message to hold the train: “Ammunition ship afire in harbor making for Pier 6 and will explode.” He ended by saying goodbye.",
+   "Just before 9:05 the Mont-Blanc blew up. The blast and the wave it raised leveled about a square mile of the city, the neighborhood known as Richmond. Coleman was killed at his post. Hundreds of people were blinded or partly blinded by flying glass. About 1,600 died at once, and the toll is now put at 1,946, with roughly 9,000 hurt and 25,000 left without proper shelter. Then a blizzard came in.",
+   "Did Coleman's message save the train? It's a lovely story, and the records don't quite settle it. The train was running late that morning, and accounts disagree about whether it was his warning that held it back. What is clear is that his message told the rail system up the line that something terrible had happened in Halifax. Six relief trains arrived from around the Maritimes that same day.",
+   "Another set out from Boston. Governor Samuel McCall of Massachusetts sent a train loaded with doctors, nurses and Red Cross workers. The blizzard stalled it near Truro, but it pushed on and reached Halifax at about three in the morning on December 8. Massachusetts did not stop there. It set up a relief committee, paid for temporary housing and helped with the rebuilding. The Boston Symphony Orchestra played a benefit concert on December 16, 1917, which was 109 years ago today.",
+   "The following December, Nova Scotia sent Boston a Christmas tree to say thank you. The yearly tradition began in 1971, and a tree has gone south every year since. At the 2016 cutting, Nova Scotia's natural resources minister, Lloyd Hines, said: “We will never forget the kindness bestowed by Bostonians.”"
+  ],
+  "why": "Most disasters are remembered with plaques. This one is remembered with a gift that has to be chosen, cut and delivered again every year, so each generation has to learn why.",
+  "src": {
+   "title": "Yankee Magazine: How Boston got its Christmas tree",
+   "url": "https://newengland.com/travel/massachusetts/how-boston-got-its-christmas-tree/"
+  }
+ },
+ {
+  "id": "2026-12-16-maya-mathematician",
+  "date": "2026-12-16",
+  "n": 4,
+  "cat": "math",
+  "label": "Math & computing",
+  "kind": "Recent · 2026",
+  "title": "A Maya mathematician's name was scrawled at the end of his equation",
+  "hook": "For more than 1,200 years, the people behind Maya astronomy were anonymous. Then researchers read the last two symbols in a faded line of wall math, and found a credit.",
+  "body": [
+   "Imagine two friends jogging around a track. One finishes a lap every 365 seconds and the other every 584. They start together at the line. When will they next cross it together? You could wait and watch, or you could do the arithmetic: after 2,920 seconds the first has done exactly eight laps and the second exactly five. That is a least common multiple, the same idea you use to add fractions.",
+   "Now swap seconds for days. The first jogger is the year. The second is Venus, which takes about 584 days to run through its whole cycle of appearances in our sky, from morning star to evening star and back. Every 2,920 days, or eight years, the two line up again. In a small room in the ancient city of Xultun, in Guatemala, a Maya astronomer did something clever with that number.",
+   "The room came to light in 2010, when Maxwell Chamberlain, an undergraduate at Boston University, found it by way of a tunnel dug by looters. Inside were murals of royal scribes and, around them, more than 50 tiny notes about numbers and the sky. The room seems to have been a workshop, and the walls were its whiteboard. The Maya later packed the space with mud and rock and built over it.",
+   "What was left was hard to read. One of the notes was a faint scrawl on the east wall, only eleven hieroglyphs long and badly worn. Franco Rossi of MIT and his colleagues David Stuart and Heather Hurst worked on it with scale drawings, digital scans and images taken in wavelengths of light the eye can't see. What emerged was pure calculation. It had no nouns and no verbs, Hurst said. It marks five dates, with the first and last 2,920 days apart, and divides the stretch between them into pieces that match different cycles: the 260-day ritual calendar, the solar year, Venus and Mars. The team says no other known Maya text ties them together this way. Working back from the dates, they place it in the year 781.",
+   "The surprise was at the end. The last two glyphs are not math. The first means roughly “so says.” The second is a name: Sak Tahn Waax, or White-chested Fox. It is the first time anyone has been able to attach a name to a piece of Maya mathematics or astronomy. Stuart points out how simple it is next to the grand names of Maya kings.",
+   "There is a limit to what two glyphs can tell us. Sak Tahn Waax may have written the line himself. A student or colleague may have written it down and credited him. He could even have been a boss taking credit for work done by the people under him. The wall doesn't say.",
+   "What it does show is a habit that feels very familiar. This was not a monument for the public. It was a working note in a back room, probably meant for other people who did the same job. Somebody there thought the result was good enough that the others should know whose it was."
+  ],
+  "why": "We know Greek mathematicians by name because their books were copied. Maya science was just as much the work of individual people, and this worn line of wall math is the first to tell us who one of them was.",
+  "src": {
+   "title": "National Geographic",
+   "url": "https://www.nationalgeographic.com/history/article/first-maya-astronomer-mathematician-name"
+  }
+ },
+ {
+  "id": "2026-12-16-albius-vanilla",
+  "date": "2026-12-16",
+  "n": 5,
+  "cat": "food",
+  "label": "Food",
+  "kind": "From history",
+  "title": "The enslaved 12-year-old who taught the world to make vanilla",
+  "hook": "Botanists had carried vanilla vines around the globe and got almost nothing but leaves. In 1841 a boy on an Indian Ocean island solved it with a sliver of wood and his thumb.",
+  "body": [
+   "Think of a door with a key on one side and the lock on the other. That is more or less the trouble with a vanilla flower. The pollen and the part that needs to receive it, called the stigma, sit almost touching, but a little flap of tissue hangs between them. Unless something lifts the flap, the flower will not set fruit, and without fruit there is no vanilla, because the flavor comes from the long seed pod. To make things worse, each flower opens for only one day.",
+   "In Mexico, where the plant comes from, bees did the job. When Europeans carried the vines elsewhere, the bees stayed home. Plants grew in Paris, in London and on the French island of Réunion, in the Indian Ocean, where saplings arrived in 1822. They climbed and looked healthy, and they gave no pods. In 1837 a Belgian botanist, Charles Morren, published a way to pollinate the flowers by hand, but it was too slow to build a business on.",
+   "On Réunion, a plantation owner named Ferréol Bellier-Beaumont had a single vine that had sat for about two decades without fruiting. He was a keen plant man, and he had taught some of what he knew to a boy he held in slavery. The boy was called Edmond. He had no last name, because enslaved people were not given one. His mother had died when he was born. He had been taught the names of plants but never how to read.",
+   "One day in 1841, Bellier-Beaumont noticed pods on the vine. Edmond, who was about 12, said that he had made them. Asked to show how, he opened a flower, used a small sliver of wood to lift the flap, and pressed the pollen against the stigma with his thumb. Bellier-Beaumont had once shown him how to pollinate watermelon flowers by hand. Edmond had studied the vanilla flower and worked out the rest for himself.",
+   "He was soon being sent to other plantations to teach it. In 1848 the island shipped about 50 kilograms of vanilla to France. By 1867 it was 20 tons, and by 1898 it was 200, and Réunion had passed Mexico as the biggest producer in the world.",
+   "Very little of that reached Edmond. Slavery was abolished on the island in December 1848, and he took the surname Albius, from the Latin for “white.” He moved to town and worked in a kitchen. In 1851 he was arrested for theft and sentenced to five years of hard labor, on what one recent account calls thin evidence. Bellier-Beaumont pleaded for him, citing what the island owed him, and he was let out after about three. Requests for a pension went nowhere. A well-known botanist, Jean Michel Claude Richard, even claimed that he had taught the method on the island years before and that Edmond had stolen it. Bellier-Beaumont wrote to the island's historian to say that no one remembered any such lesson. If growers already knew how, he asked, why had they sent for Edmond?",
+   "Albius died in a public hospital in 1880, at 51, and a newspaper called it a “destitute and miserable” end. Historians now give him the credit. The method has barely changed. Nearly all the world's commercial vanilla is still pollinated by hand, one flower at a time, and a skilled worker can get through about 1,500 in a day."
+  ],
+  "why": "Vanilla is the second most expensive spice after saffron, partly because nobody has managed to mechanize what Albius worked out. Next time a recipe calls for real vanilla, somebody lifted that flap by hand.",
+  "src": {
+   "title": "National Geographic",
+   "url": "https://www.nationalgeographic.com/science/article/the-little-boy-who-shouldve-vanished-but-didnt"
+  }
+ },
+ {
   "id": "2026-12-15-lake-peigneur",
   "date": "2026-12-15",
   "n": 1,
