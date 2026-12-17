@@ -1,5 +1,125 @@
 [
  {
+  "id": "2026-12-17-pigeon-37",
+  "date": "2026-12-17",
+  "n": 1,
+  "cat": "spies",
+  "label": "Spies",
+  "kind": "From history",
+  "title": "The pigeon that carried a spy ring's maps to Churchill",
+  "hook": "In July 1941 a British pigeon floated down by parachute near a Belgian village. A week later it was home, with twelve pages' worth of secrets rolled up in a tube on its leg.",
+  "body": [
+   "Imagine finding a small container in a field, with a parachute attached and a live pigeon inside. With the bird come some very thin paper, a pencil, a little tube and a letter. The letter explains that the pigeon is British. If you know anything about the Germans occupying your country, please write it down, put it in the tube and let the bird go.",
+   "This was Operation Columba, run by a small British intelligence team called MI14(d). Between 1941 and 1944, planes dropped around 16,000 pigeons over occupied Europe, in an arc that ran from Copenhagen to Bordeaux. A homing pigeon flies in one direction only, back to its own loft, so a British bird released in Belgium needed no instructions. The trouble was everything in between. Hawks and falcons took them. Marksmen waited on the coast. The Germans offered rewards for captured birds and punished people who helped them, in some cases with death. Only about one pigeon in ten made it back alive.",
+   "One of the birds came down near Lichtervelde, in West Flanders, and ended up with the Debaillie brothers. Arseen Debaillie was a pigeon fancier, so he knew exactly what he was looking at. The brothers brought in a friend from Bruges, Hector Joye, and a Catholic priest named Jozef Raskin, who turned out to be close to the ideal person for the job.",
+   "Raskin had sketched enemy lines as a front-line observer in World War I. He had then spent years as a missionary in China, where he learned calligraphy and could write in tiny, precise characters. He had also served as a chaplain to King Leopold III. He filled the thin paper with minute handwriting and careful maps: German positions along the coast, a château near Bruges used as a communications hub, the results of a recent bombing raid on Brussels. Rolled up, it was about the size of a postage stamp. In London it yielded twelve pages of raw intelligence.",
+   "The pigeon got home on July 12, 1941. Its cargo was filed as message 37 and was considered good enough to show to Winston Churchill in person. It was signed with a code name, “Leopold Vindictive.” The first half was for the king and the second for a British warship, the Vindictive, linked to Admiral Roger Keyes. To prove he was genuine, Raskin described himself as the bearded military chaplain who had shaken the admiral's hand at about 7:30 on the morning of May 27, 1940. Ask Keyes, he was saying. He will remember me.",
+   "The group asked London to confirm over the radio that the message had arrived. They asked for more pigeons and suggested where to drop them. London wanted the same thing just as badly, and tried coded BBC messages, more birds and eventually agents. But a pigeon dropped from a plane at night lands where the wind takes it, and drop after drop missed. The best source Columba ever found had plenty to say and no way to say it.",
+   "So Raskin went looking for other routes, through resistance networks with couriers and radios. Some of those had been infiltrated by German counterintelligence. He was betrayed and arrested, and so were Joye and Arseen Debaillie. All three were sentenced to death. At his trial Raskin offered one sentence in his defense: before his conscience and before God, he had done his duty. He was executed in Dortmund on October 18, 1943. The families learned what had happened only after the war."
+  ],
+  "why": "Intelligence work still runs into the problem that sank Leopold Vindictive: finding a good source is hard, but staying safely in touch with one is often harder. Columba was also an early version of crowdsourced intelligence, asking thousands of strangers what they could see from where they stood.",
+  "src": {
+   "title": "Countryfile",
+   "url": "https://www.countryfile.com/animals/secret-pigeon-service-how-pigeons-helped-win-wwii"
+  }
+ },
+ {
+  "id": "2026-12-17-mole-rat-drums",
+  "date": "2026-12-17",
+  "n": 2,
+  "cat": "wild",
+  "label": "Wildlife",
+  "kind": "Recent · 2026",
+  "title": "Blind mole rats aim their head-banging at whoever is coming",
+  "hook": "They live alone, in the dark, and a meeting usually ends in a fight to the death. So they talk through the walls, and each one seems to have its own beat.",
+  "body": [
+   "If you have ever lived in an apartment, you know you can learn a lot through a wall. You can tell that someone is there, roughly where they are, and after a while perhaps even who it is from the way they walk. You can do all of this without meeting them. For a blind mole rat, that is close to a complete social life.",
+   "Blind mole rats live underground, one to a burrow. Their eyes are covered by a layer of skin and they cannot see. They are also ferociously antisocial. When one breaks into another's tunnels, the encounter usually ends in a fight to the death. They look for company mainly in the breeding season. An animal like that has a strong interest in knowing who is on the other side of the dirt before anyone breaks through, and it does it by drumming its head against the tunnel wall and sending vibrations through the soil.",
+   "To listen in, a team led by Tali Kimchi of the Weizmann Institute of Science and Yossi Yovel of Tel Aviv University built a mole rat neighborhood outdoors. They buried a mesh cage so that an animal could dig its burrow at its usual depth, and surrounded it with more than 30 sensitive vibration recorders. Then they introduced a second mole rat, close enough for the two to sense each other but with no way to touch. The group included geophysicists, whose field is all about working out what is happening underground from how the ground shakes. The results were published this month in the journal Current Biology.",
+   "The first surprise was that the drumming has a direction. If you knock on a table, you might expect the tremor to spread out about evenly. The mole rats' vibrations were strongest on the side the intruder was approaching from. When the intruder came from the opposite side, the strong side switched too. The researchers think the animals do this by adjusting the position of the head and the angle at which it hits the wall, but exactly how it works has not been established.",
+   "The second surprise was that the message depends on who is calling. Faced with an intruder of the same sex, a resident drummed about 3.5 bursts a minute. With an intruder of the opposite sex, the rate nearly doubled, to about 6.5. That suggests the drumming does more than say “keep out.” The authors think the same basic signal may serve to defend a territory and also, with a change of pace, to welcome a possible mate.",
+   "The third came from a computer. The team fed an AI system the timing, rhythm and shape of thousands of individual drums, and it learned to tell the animals apart. Each one had its own signature. The signature even held up when an animal changed roles, from the resident defending its home to the intruder approaching someone else's.",
+   "There is one question the study leaves open, and Yovel is frank about it. “We still don't know,” he said, whether the mole rats use those patterns to recognize one another. A computer can tell them apart. Whether a mole rat listening in the dark thinks “oh, it's him again” is something nobody has yet worked out how to ask."
+  ],
+  "why": "We tend to think of solitary animals as having little to say. This work suggests that avoiding each other takes communication too, and that the ground beneath us carries conversations we have only just learned to record.",
+  "src": {
+   "title": "Weizmann Institute of Science, via BrightSurf",
+   "url": "https://www.brightsurf.com/news/80E0PNX8/knock-knock-whos-there.html"
+  }
+ },
+ {
+  "id": "2026-12-17-goldberger-pellagra",
+  "date": "2026-12-17",
+  "n": 3,
+  "cat": "med",
+  "label": "Medicine",
+  "kind": "From history",
+  "title": "The doctor who threw “filth parties” to prove a disease was hunger",
+  "hook": "Pellagra was killing thousands of Americans, and the experts blamed germs. Joseph Goldberger was so sure they were wrong that he swallowed pills made from his patients' scabs.",
+  "body": [
+   "In the spring of 1916, small groups of people, most of them doctors, gathered in clinics for what came to be called filth parties. There was no music. The host, a tall, red-haired government physician named Joseph Goldberger, had gathered skin scabs, urine and stool from very sick people and mixed them with flour or cracker crumbs to make pills. Then he and his guests swallowed them.",
+   "The patients had pellagra. Doctors summed it up as the four Ds: diarrhea, dermatitis, dementia and death. A rash would appear on sun-exposed skin, sometimes in the shape of a butterfly across the face, and in bad cases the mind went too. Between about 1900 and 1940 it struck some three million Americans, mostly in the South, and killed around 100,000. Most scientists assumed a microbe was to blame. One large study, in South Carolina, had found that the best predictor of getting pellagra was having a neighbor with it.",
+   "Goldberger was assigned to the problem in 1914 and began by visiting the places where it was worst. In orphanages and asylums he noticed something a germ could not easily explain. Hundreds of residents were sick, but the staff who spent all day with them were not. He looked at what everyone was eating. Poor Southerners lived largely on the three Ms: cornmeal, molasses and fatty pork, the “meat” of the trio. It filled the stomach. He suspected that it was missing something the body needed. Neighbors got sick together because they were poor together.",
+   "He tested the idea in both directions. First he added fresh food, such as milk, eggs and peas, to the meals at orphanages and asylums, and pellagra fell sharply. Some asylum patients recovered their minds well enough to go home. Then he tried to cause the disease. At a Mississippi prison farm in 1915, inmates were promised pardons if they would live for months on a typical poor Southern diet. Six of the eleven developed pellagra. It was a bargain that no ethics board would allow today, since prisoners offered their freedom are hardly free to say no.",
+   "You might think that would settle it. It made people furious. Goldberger was a Jewish immigrant from New York telling the South that its poverty was making people ill, and he was accused of spreading propaganda and faking his results. The filth parties were his answer. If pellagra was catching, then injecting, swabbing and swallowing the stuff of it ought to do the job. He held eight, with 17 guests. His wife, Mary, joined in. A few people felt sick to their stomachs, and Goldberger got diarrhea. Six months later, not one had pellagra.",
+   "The critics were not persuaded, so he kept looking for a remedy poor families could afford, and found one in cheap brewer's yeast. When the Mississippi River flooded in 1927 and hundreds of thousands lost their homes, yeast was handed out in the refugee camps and brought the disease under control. He knew by then that some vitamin was involved, but he never learned which. He died of kidney cancer in 1929, at 54. There were rumors that it was pellagra.",
+   "The missing piece was identified in Wisconsin in 1937. It was niacin, or vitamin B3. The last twist is that corn does contain niacin, but in a form our bodies can't absorb. Some Native American groups had long treated their corn with alkaline water, which frees it. The crop had spread across the South without the recipe."
+  ],
+  "why": "The study Goldberger overturned is a textbook case of mistaking correlation for causation: sick neighbors predicted pellagra because poverty clusters, not because germs spread. It is also the reason a bread or flour label today so often lists added niacin.",
+  "src": {
+   "title": "Science History Institute: Distillations",
+   "url": "https://www.sciencehistory.org/stories/magazine/joseph-goldbergers-filth-parties/"
+  }
+ },
+ {
+  "id": "2026-12-17-mercker-overpaint",
+  "date": "2026-12-17",
+  "n": 4,
+  "cat": "art",
+  "label": "Art",
+  "kind": "Recent · 2026",
+  "title": "X-rays found a Nazi flag under a wedding-present painting",
+  "hook": "For decades a harmless view of Munich belonged to a German family. Then their son noticed a monument that shouldn't have been there, and a trace of red at the edge of a blue flag.",
+  "body": [
+   "In 1966 a German couple received a painting as a wedding present. It showed a Munich landmark, the Feldherrnhalle, a hall built in the 1840s to honor the Bavarian army, with a blue-and-white Bavarian flag. It was by Erich Mercker, a successful local painter who turned out roughly 3,000 pictures over his career. Nothing about it seemed strange.",
+   "Their son, Thomas Schuhbauer, grew up to be a filmmaker, and one day he looked at it more carefully. Two things bothered him. The first was a structure in the scene. In 1933 the Nazis had added a memorial there to their followers who died in Hitler's failed coup of November 1923. It was torn down right after the war ended in 1945, and yet its upper part was in the painting. The second was the flag. Around the edges of the blue and white, there were faint traces of red.",
+   "He took his suspicion to the Helmholtz-Zentrum Berlin, where the physicist Ioanna Mantouvalou studies objects using a technique called X-ray fluorescence. It works a bit like striking a row of bells hidden under a cloth. You can't see them, but each rings with its own note, so you can tell what is there. Here the bells are atoms. Hit them with X-rays and each chemical element answers with its own characteristic glow. Because pigments are made of different elements, the answers can be turned into a map of paint that no eye can see, without taking so much as a flake off the canvas.",
+   "The map showed a red Nazi flag beneath the Bavarian one. It showed wreaths on the monument and uniformed guards beside it. It showed two passersby with their arms raised in what looks like the Nazi salute. All of it had been painted out. The cover-up also had a chemical fingerprint: a pigment called titanium white, which appears in the repainted patches and nowhere else in the picture.",
+   "The back of the painting gave up more. A partly erased inscription preserved the original title, which translates as “The Site of November 9,” the date of the failed coup. A number code, once deciphered, pointed to 1934 as the year it was made. So this was not a postwar view of Munich at all. It was a painting celebrating a Nazi shrine, edited at some point between 1945 and 1966 into something you could give to newlyweds.",
+   "Who did the editing? Among Mercker's surviving paint tubes was one labeled titanium white, and it matches. He is also known to have painted cleaned-up versions of the same scene after the war, with the same viewpoint, no soldiers and a Bavarian flag. The team says all the findings point toward Mercker himself, but they are careful to add that they cannot prove it. Whoever it was seems to have been in a hurry. They left the red showing, the monument half standing and the title still readable.",
+   "Mercker's career barely paused. He had shown work at every one of the Nazi regime's Great German Art Exhibitions from 1937 to 1944, and he went on painting and selling after the war until his death in 1973. The researchers note that many artists in his position faced little criticism until well into the 1960s. The painting now belongs to Munich's documentation center on the history of National Socialism. There it can stand as evidence of two eras: the one it was painted in, and the one that preferred not to mention it."
+  ],
+  "why": "Societies often deal with an ugly past by quietly painting over it, and here someone did so literally. Tools that read hidden layers without damage let historians study the erasure as well as the original.",
+  "src": {
+   "title": "Helmholtz-Zentrum Berlin, via EurekAlert",
+   "url": "https://www.eurekalert.org/news-releases/1131208"
+  }
+ },
+ {
+  "id": "2026-12-17-haydn-skull",
+  "date": "2026-12-17",
+  "n": 5,
+  "cat": "music",
+  "label": "Music",
+  "kind": "From history",
+  "title": "Why the composer Haydn is buried with two skulls",
+  "hook": "When a prince had Joseph Haydn's coffin opened in 1820, he found a body, a wig and no head. Putting that right took another 134 years.",
+  "body": [
+   "Joseph Haydn died in Vienna on May 31, 1809, at the age of 77. He was one of the most famous composers in Europe, but the timing was terrible. Napoleon's army had just taken the city, and a cannonball had landed in his own courtyard. So the burial was small and simple, in a cemetery near his home. A few days later, two of his admirers had him dug up.",
+   "They were Joseph Carl Rosenbaum, who had known Haydn when both were connected to the princely Esterházy family, and Johann Nepomuk Peter, who ran a prison. Both were devoted to phrenology. This was the idea, taken seriously at the time, that the brain is like a set of muscles and that a well-used talent bulges. If that were so, you could read a person's gifts from the bumps on the skull, the way you might guess a blacksmith's trade from his arms. And if you believed it, the head of a musical genius was an irresistible piece of evidence.",
+   "They bribed the gravedigger, who delivered the head on June 4. The weather had been hot. Rosenbaum was sick in the carriage on the way to the hospital where it was to be examined. After an hour's inspection, Peter declared that the “bump of music” was, as hoped, “fully developed.” They had known whose head it was before they started looking, of course. The skull was cleaned, bleached and put on display at Peter's house, in a black box with glass windows, a white cushion and a golden lyre on top. Visitors were welcome to see it.",
+   "Nobody in authority noticed for eleven years. Then, in 1820, Prince Nikolaus Esterházy II, whose family had employed Haydn, arranged to move his remains to the family seat at Eisenstadt. The coffin was opened, and inside was a body wearing a wig, with nothing to wear it on. The prince soon worked out whom to suspect.",
+   "What followed was close to farce. By then the skull belonged to Rosenbaum, and he hid it in a straw mattress. When searchers came, his wife, Therese, lay down on top of it and said she was menstruating, and they kept their distance. The pair blamed a doctor who was conveniently dead. They offered a skull that wasn't Haydn's, and when it was turned down, they offered another. The prince accepted that one, and it was solemnly laid to rest with the composer's body. So now Haydn had a head again. It just wasn't his.",
+   "The real one went on traveling. Rosenbaum left it to Peter when he died in 1829. Peter passed it to his doctor, and eventually it reached a Viennese physician, Carl von Rokitansky. In 1895 it came to the Society of the Friends of Music in Vienna, where it was kept in a glass case, on a piano. In 1932 another Esterházy prince built a marble tomb in Eisenstadt so that the two parts of Haydn could be reunited, but it would be more than twenty years before it happened.",
+   "Finally, on June 5, 1954, the skull was blessed by the Archbishop of Vienna, driven to Eisenstadt in a hearse and placed with the skeleton in a new copper coffin. Haydn's burial had taken 145 years. There was one loose end. Nobody removed the substitute, so the tomb holds two skulls to this day, one belonging to the composer and one to somebody whose name is lost."
+  ],
+  "why": "Phrenology looked like science, with measurements, specimens and experts, but its believers went looking for a bump they already expected to find. That habit, now called confirmation bias, is a trap for researchers in every field.",
+  "src": {
+   "title": "Wikipedia: Haydn's skull",
+   "url": "https://en.wikipedia.org/wiki/Haydn%27s_skull"
+  }
+ },
+ {
   "id": "2026-12-16-clever-hans",
   "date": "2026-12-16",
   "n": 1,
