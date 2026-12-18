@@ -1,5 +1,122 @@
 [
  {
+  "id": "2026-12-18-mawson-alone",
+  "date": "2026-12-18",
+  "n": 1,
+  "cat": "explore",
+  "label": "Exploration",
+  "kind": "From history",
+  "title": "Alone on the Antarctic ice, with a homemade rope ladder",
+  "hook": "Both companions dead, 100 miles from base, the soles of his feet peeling away, Douglas Mawson kept walking. He reached the hut hours after his ship sailed.",
+  "body": [
+   "In November 1912, three men and seventeen Greenland huskies left a wind-battered hut at Cape Denison, on the edge of Antarctica. The leader was Douglas Mawson, an Australian geologist running the Australasian Antarctic Expedition. With him were Belgrave Ninnis, a lieutenant in the British army, and Xavier Mertz, a Swiss ski expert. Their job, as the Far Eastern Party, was to push about 500 miles east, map the coast, gather rocks and claim territory. Blizzards held them in the hut until November 10.",
+   "Five weeks out, on December 14, roughly 311 miles from base, Ninnis was walking beside his sledge when the snow simply opened. He, the sledge and its dog team dropped into a crevasse, a deep crack in the ice hidden under a thin lid of snow. Mawson and Mertz crawled to the edge and saw two dogs on a ledge far below, one still alive. Their ropes could not reach. Ninnis was gone, and so was most of what kept them alive: most of the food, all of the dogs' food, the good tent, the pickaxe and the shovel.",
+   "They turned west for home. With almost nothing to eat, they began killing the remaining dogs one by one, and ate the last on December 29. Mertz grew ill, slipping into delirium, his body frostbitten. He died early on January 8, 1913. Mawson believed it was fever. In 1969 two researchers offered another explanation that is now widely accepted: husky liver is extraordinarily rich in vitamin A, and in large doses that vitamin is poisonous. Some still argue that cold, starvation and strain were enough on their own.",
+   "Mawson buried his friend under a cairn of snow with a cross and set off alone on January 11. He reckoned base was about 100 miles away. He was starving and sick, and the soles of his feet had come away. To save strength he cut down his load and rearranged the sledge to drag as little weight as possible.",
+   "On January 17 he broke through another crevasse lid. This time the rope tied around his waist held him to the sledge above, and he hauled himself out hand over hand. Afterward he built a rope ladder, slung it over his shoulder and tied it to the sledge, so that the next fall would come with a way up. He needed it twice.",
+   "On January 29 he found a snow cairn with food and a note from a teammate, Archibald McLean. The search party had left it just six hours earlier. Around February 1 he reached an ice-cave depot near base but was pinned there by a week-long blizzard, and made crampons out of nails and wood to get down the icy slope. On February 8 he walked into the hut. His ship, the Aurora, had sailed that same day, only hours before. It had left six men behind to keep searching, and when it was called back, wind kept its boat from reaching shore.",
+   "So Mawson spent another full Antarctic winter at Cape Denison, recovering, until the Aurora returned in mid-December 1913. He later admitted he doubted he could have survived the sea voyage so soon after his ordeal. Edmund Hillary called his trek “probably the greatest story of lone survival in Polar exploration.”"
+  ],
+  "why": "Mertz's likely killer, too much of a vitamin the body needs in small amounts, is a vivid reminder that dose makes the poison. And Mawson's walk remains the benchmark for human endurance in the polar regions.",
+  "src": {
+   "title": "Wikipedia: Far Eastern Party",
+   "url": "https://en.wikipedia.org/wiki/Far_Eastern_Party"
+  }
+ },
+ {
+  "id": "2026-12-18-erectus-rainforest-teeth",
+  "date": "2026-12-18",
+  "n": 2,
+  "cat": "paleo",
+  "label": "Paleontology",
+  "kind": "Recent · 2026",
+  "title": "Nine teeth in a Chinese cave, and one fits no known human",
+  "hook": "Teeth from southern China show an ancient human species survived in rainforest 200,000 years longer than anyone thought. A ninth tooth belongs to someone else entirely.",
+  "body": [
+   "The limestone hills of Guangxi, in southern China, are riddled with caves. The paleontologist Yingqi Zhang, of the Institute of Vertebrate Paleontology and Paleoanthropology in Beijing, has explored about a thousand of them. Two, called Baxian and Naxian, gave up nine human teeth. In November 2026, Zhang and an international team reported in Nature what those teeth say, and it scrambles a tidy chapter of human prehistory.",
+   "Start with the species most of them belong to. Homo erectus appeared about two million years ago and spread across Asia. It was enormously successful, lasting roughly six times as long as our own species has existed so far. Its last known stand was in Indonesia, around 115,000 years ago. On the Asian mainland, though, researchers had thought it largely vanished around 400,000 years ago.",
+   "The Guangxi teeth say otherwise. The team dated them using the sediment layers they lay in and a technique that reads the slow radioactive decay of trace uranium in the teeth and in the mineral crusts that formed over them. The answer: between 324,000 and 184,000 years old. That makes them the youngest securely dated Homo erectus fossils from mainland Asia, and pushes the species' survival there forward by up to 200,000 years.",
+   "How do you know whose tooth you are holding? DNA rarely survives that long in such fossils, but tooth enamel works like a sealed jar, protecting fragments of protein for far longer. The researchers pulled out those ancient proteins and found a telltale mutation that matched Homo erectus teeth studied earlier this year. The shapes agreed too, including the contour where the enamel meets the tooth underneath. Eight of the nine teeth were Homo erectus.",
+   "The setting was a surprise as well. Alongside the teeth were fossils of rainforest animals such as orangutans and an extinct forest elephant. Chemical traces locked in the enamel of the human teeth pointed to a rainforest diet. Scientists had long treated dense tropical forest as a barrier that only modern humans could handle. Apparently Homo erectus managed it first.",
+   "Then there is the ninth tooth, an upper molar from Baxian. Its features do not fit Homo erectus, and the team has not been able to assign it to any species. Some have suggested it could belong to a Denisovan, a mysterious human cousin known mostly from DNA. The University of Copenhagen's Frido Welker, a lead researcher on the protein work, put it plainly: “the tooth did not belong to Homo erectus.”",
+   "If he is right, at least two kinds of human were living in the same forested hills at roughly the same time. That undercuts the old picture of human evolution in Asia as a relay race, where one species hands the baton to the next and leaves the track."
+  ],
+  "why": "Human evolution looks less like a ladder and more like a crowded neighborhood, with several kinds of people overlapping. Protein analysis is opening a window on fossils far too old for DNA.",
+  "src": {
+   "title": "University of Copenhagen via EurekAlert!",
+   "url": "https://www.eurekalert.org/news-releases/1152475"
+  }
+ },
+ {
+  "id": "2026-12-18-twitch-joyce-multifractal",
+  "date": "2026-12-18",
+  "n": 3,
+  "cat": "math",
+  "label": "Math & computing",
+  "kind": "Recent · 2026",
+  "title": "Physicists found James Joyce's hidden rhythm in a Twitch chat",
+  "hook": "A Kraków team once showed that Finnegans Wake has a nearly perfect mathematical rhythm. Now they have found the same pattern in the chatter of strangers watching a livestream.",
+  "body": [
+   "Take a novel and throw away every word, keeping only how long each sentence is: 12, 4, 31, 7, 19, and so on for thousands of sentences. What is left looks like a heart monitor's trace, a jagged line of ups and downs. For years, physicists at the Institute of Nuclear Physics in Kraków, Poland, led by Stanisław Drożdż, have studied literature exactly this way.",
+   "In 2016 they ran 113 books in seven languages through the process, each at least 5,000 sentences long. Every one showed some self-similarity: the pattern of long and short sentences looked alike whether you examined a few pages or a few hundred, the way a coastline looks ragged from a plane and from the beach. That kind of repeating structure is called a fractal.",
+   "A few books had something richer, a multifractal. The researchers describe it as a fractal of fractals. In an ordinary fractal, zooming in by the same amount everywhere reveals the same pattern. In a multifractal, different stretches must be magnified by different amounts before the pattern shows, as if the text had several rhythms tangled together. About a dozen works were clearly multifractal, and nearly all were stream-of-consciousness novels, books that try to follow the drift of a mind, such as Joyce's Ulysses and Virginia Woolf's The Waves. Joyce's Finnegans Wake topped the list. Its numbers were, the team said, “virtually indistinguishable from ideal, purely mathematical multifractals.” Oddly, Proust's In Search of Lost Time barely registered.",
+   "In a paper published in October 2026 in the journal Chaos, the group pointed the same tools at Twitch, the platform where viewers type messages in a running chat beside a live video stream. Each chat message became a single number, its word count, with popular emotes counted as words. Starting from the 20 most-followed streamers, the team narrowed to about a dozen with interesting patterns, then examined three chats closely, analyzing three logs of several hours each.",
+   "Some of those chats were clearly multifractal, most strongly the one following a streamer called stableronaldo. In other words, a crowd of people with no shared plot and no single topic produced, in aggregate, the statistical texture of a Joyce novel. Part of the structure is simple: as doctoral researcher Marcin Ból noted, longer messages tend to be followed by longer ones. The multifractal layer goes deeper than that kind of straight-line link.",
+   "The authors are careful about what this does not mean. Strong multifractality showed up in only a small share of chats; Drożdż called it “not a widespread feature of online communication.” The resemblance is in the shape of the signal, not in meaning, and they state outright that chats are not developing consciousness. Why some crowds fall into this rhythm, whether through imitation, shared reactions to moments on screen or conversation among users, is a puzzle they are handing to sociologists and cognitive scientists."
+  ],
+  "why": "It is a lovely demonstration that one humble measurement, words per message, plus the right statistical lens can reveal order inside what looks like noise. It also raises real questions about how online crowds fall into a shared rhythm.",
+  "src": {
+   "title": "Institute of Nuclear Physics PAN via EurekAlert!",
+   "url": "https://www.eurekalert.org/news-releases/1156411"
+  }
+ },
+ {
+  "id": "2026-12-18-bikila-barefoot",
+  "date": "2026-12-18",
+  "n": 4,
+  "cat": "sport",
+  "label": "Sport",
+  "kind": "From history",
+  "title": "The barefoot soldier who won the Olympic marathon in the dark",
+  "hook": "His new shoes gave him blisters, so Abebe Bikila ran the 1960 Rome marathon barefoot. He finished under the Arch of Constantine with a world record.",
+  "body": [
+   "Abebe Bikila was born on August 7, 1932, in Jato, in the Shewa region of Ethiopia. Around 1952 he moved to Addis Ababa and joined the Imperial Guard, the emperor's elite troops. By the mid-1950s he was running 20 kilometers between the town of Sululta and the capital as part of his daily routine. That caught the eye of Onni Niskanen, a Swedish coach employed by the Ethiopian government, who began training him for the marathon.",
+   "In 1956 Abebe finished second to Wami Biratu at the armed forces championship. Accounts differ on how he reached the 1960 Olympics in Rome. The Olympics' own history says he was added at the last minute after Biratu was hurt playing football, while his biographer Tim Judah describes his entry as a long-planned operation. Either way, he arrived in Rome as an unknown.",
+   "Then came the shoes. He bought a new pair that did not fit and gave him blisters, so on race day he did what he had done in training and ran barefoot. The race itself was unusual. It started in the late afternoon at the foot of the staircase up Rome's Capitoline Hill and finished after dark at the Arch of Constantine, near the Colosseum, without ever entering the Olympic stadium. Along the way the course twice passed the Obelisk of Axum, an ancient Ethiopian monument then standing in Rome.",
+   "His coach had told him to watch for the Moroccan runner Rhadi Ben Abdesselam, who would supposedly wear number 26. Rhadi actually wore 185, so Abebe kept scanning the field for a 26 while his real rival ran right beside him. The two ran together from about the 25-kilometer mark until the last 500 meters, when Abebe sprinted away. He won in 2 hours, 15 minutes and 16.2 seconds, 25 seconds ahead, beating the world record by eight-tenths of a second. He was Ethiopia's first Olympic gold medalist and the first athlete from sub-Saharan Africa to win Olympic gold. Asked about running barefoot, he said his country “has always won with determination and heroism.”",
+   "Four years later, about forty days before the Tokyo Games, he was diagnosed with appendicitis and had surgery on September 16. He left the hospital within a week. In Tokyo he wore shoes, took the lead near 20 kilometers and won by more than four minutes in another world record, 2:12:11.2. No one had ever won the Olympic marathon twice in a row.",
+   "His luck turned. Injured, he dropped out of the 1968 race in Mexico City after about 16 kilometers. In March 1969 his Volkswagen Beetle overturned, and he never walked again. Yet in 1970 he competed in archery and table tennis at the Stoke Mandeville Games in England, an early forerunner of the Paralympics, and in 1971 he won a cross-country sled dog race in Norway. He died in Addis Ababa on October 25, 1973, at 41. The writer Kenny Moore said he began “the great African distance running avalanche.”"
+  ],
+  "why": "East African runners now dominate the marathon, and that story starts with a barefoot Imperial Guardsman. His later years in disability sport add a second, quieter chapter of resilience.",
+  "src": {
+   "title": "Wikipedia: Abebe Bikila",
+   "url": "https://en.wikipedia.org/wiki/Abebe_Bikila"
+  }
+ },
+ {
+  "id": "2026-12-18-babbage-difference-engine",
+  "date": "2026-12-18",
+  "n": 5,
+  "cat": "tech",
+  "label": "Technology",
+  "kind": "From history",
+  "title": "A computer designed in 1849 was finally built, and it worked",
+  "hook": "Charles Babbage never built his Difference Engine No. 2. In 1991 a London museum built it from his drawings to settle whether he could have.",
+  "body": [
+   "Before calculators, anyone who needed a precise number, an astronomer, a navigator, an engineer, looked it up in a printed book of tables. People worked out those numbers by hand, other people set them in type, and errors crept in at every step. In the early 1800s the English mathematician Charles Babbage grew so frustrated with mistakes in printed tables that he decided to build a machine that would calculate the numbers and print them itself.",
+   "His trick was to turn hard arithmetic into nothing but addition. Look at the square numbers: 1, 4, 9, 16, 25. The gaps between them are 3, 5, 7, 9, and the gaps between those gaps are always 2. So to get the next square you never multiply: add 2 to the last gap to get 11, then add 11 to 25 to get 36. This is called the method of differences, and with enough layers of gaps it can churn out tables for far more complicated formulas. Gears can add. That was the whole idea.",
+   "Babbage won British government funding and hired the engineer Joseph Clement to make the 25,000 parts of his first design, Difference Engine No. 1. When about half were finished, the two men had an irreconcilable dispute and work stopped. The project had cost the public about £17,500, and it was eventually abandoned unfinished. Between 1847 and 1849 Babbage drew up an improved design, Difference Engine No. 2: about 8,000 parts, hand-cranked, working to 31 decimal places. It was never built in his lifetime.",
+   "In 1985 the Science Museum in London set out to build it, faithfully, to his plans. The project, led by curator Doron Swade, was meant to honor Babbage's 200th birthday in 1991 and answer two questions: could he have built it, and would it have worked? Babbage had left twenty large drawings, but they were not detailed enough to manufacture from, and they contained layout errors, omissions and redundancies. Every fix had to be something a 19th-century workshop could have done. A test piece expected to take a year took four. IBM's offer of sponsorship collapsed during a computer industry slump, and an appeal to the museum's trustees kept the project alive.",
+   "The calculating section was finished in 1991, in time for the bicentenary. It weighs five tons and stands seven feet high and eleven feet long, a wall of cast iron, steel and bronze. Turn the crank and it works exactly as Babbage said it would. The Computer History Museum's verdict: “had Babbage built his engine, it would have worked.”",
+   "The money ran out before the printer was built. Nathan Myhrvold, a former chief technology officer at Microsoft, paid to finish it on one condition: the museum would build a second complete engine for him. The printer was completed in 2002, and Myhrvold's “second original” went on display at the Computer History Museum in Mountain View, California, from 2008 to 2016. A machine designed before the American Civil War finally did its job a century and a half late."
+  ],
+  "why": "The build showed that Babbage's failure was about money and management, not engineering, which reframes him as a pioneer whose ideas were ready long before his era was. His dream of error-free, automatic calculation is the founding idea of computing.",
+  "src": {
+   "title": "Computer History Museum: A Modern Sequel",
+   "url": "https://www.computerhistory.org/babbage/modernsequel/"
+  }
+ },
+ {
   "id": "2026-12-17-pigeon-37",
   "date": "2026-12-17",
   "n": 1,
