@@ -1,5 +1,121 @@
 [
  {
+  "id": "2026-12-19-le-gentil-venus",
+  "date": "2026-12-19",
+  "n": 1,
+  "cat": "astro",
+  "label": "Astronomy",
+  "kind": "From history",
+  "title": "The astronomer who waited eight years, and lost it to one cloudy morning",
+  "hook": "Guillaume Le Gentil sailed to India to watch Venus cross the Sun, missed it, and stayed eight more years for a second chance. A single overcast morning took that too, and when he finally got home, France had declared him dead.",
+  "body": [
+   "Hold a finger in front of your face and close one eye, then the other. The finger seems to jump against the background, and the closer it is, the bigger the jump. In the 1700s astronomers realized they could use the same trick on the solar system. If observers scattered across the globe timed exactly when Venus crossed the face of the Sun, the small differences in what they saw would let them calculate the distance from the Earth to the Sun, the basic yardstick for everything else in the sky. The catch: these crossings, called transits, came in a pair, in 1761 and 1769, and would not return for more than a century.",
+   "Guillaume Le Gentil was a well-trained French astronomer who had worked out the transit predictions himself, and he volunteered to observe from Pondicherry, a French outpost on the coast of India. He sailed from Brest in March 1760 and reached the island then called Isle de France, today's Mauritius, that July. There he learned that France and Britain were at war and that the British had Pondicherry under siege. A French relief fleet had been largely wrecked by a hurricane. He joined a second one, which sat delayed for eight months and then fought contrary winds for about five weeks. By the time it neared India, the British had taken the town.",
+   "So on June 6, 1761, Le Gentil watched Venus glide across the Sun under a perfectly clear sky, from the deck of a rolling ship. It was useless. The whole method depended on precise timing, and his pendulum clocks could not keep time on a pitching deck.",
+   "Instead of going home, he decided to wait eight years for the second transit. He spent the time surveying, mapping the east coast of Madagascar, and survived a severe illness after eating local beef. He set his sights on Manila and sailed there on a Spanish ship without waiting for Paris to approve. The governor turned out to be hostile, and a letter from the Academy of Sciences arrived saying it preferred Pondicherry, which France had regained by treaty in 1763. In February 1768 he slipped out of Manila, and on March 27, 1768, more than a year early, he reached Pondicherry. He built a small observatory in the ruins of an old gunpowder store, and the British, his recent enemies, sent him a telescope from Madras.",
+   "From Pondicherry only the end of the 1769 transit would be visible, on the morning of June 4. The mornings all through May had been fine, and the evening before was clear and calm. At about 2 a.m. he heard what he called the moaning of the sandbar and looked up to find the sky covered. Wind drove sand and dust through the air. At 7 a.m. he could see nothing. Around 9 the Sun came out and stayed out for the rest of the day, just too late. He later learned that Manila, the place he had abandoned, had enjoyed nearly perfect conditions. He wrote that he sank into deep dejection for more than two weeks.",
+   "Getting home was its own ordeal. Fever and dysentery nearly killed him and made him miss his ship. A violent storm drove his next vessel back to Isle de France on New Year's Day 1771. He finally landed in France on October 8, 1771, after an absence of eleven years, six months and thirteen days. Paris had presumed him dead. His seat in the Academy had gone to someone else, and his heirs were dividing up his estate. It took lawsuits and the king's intervention to restore his place.",
+   "The ending is kinder than the middle. Le Gentil lived another 21 years, married happily, had a daughter he adored, and wrote a book about his voyages. He died in Paris in 1792, aged 67."
+  ],
+  "why": "The 1761 and 1769 transits drew one of the first great international scientific efforts, with observers sent around the globe. Le Gentil's story is a reminder that behind every number in a textbook is fieldwork at the mercy of weather, war and luck.",
+  "src": {
+   "title": "American Scientist: Transits, Travels and Tribulations, III",
+   "url": "https://www.americanscientist.org/node/2074"
+  }
+ },
+ {
+  "id": "2026-12-19-gravity-message-wall",
+  "date": "2026-12-19",
+  "n": 2,
+  "cat": "sci",
+  "label": "Science",
+  "kind": "Recent · 2026",
+  "title": "Physicists sent a word through a brick wall using an elevator",
+  "hook": "In Australia, a team spelled out the word “Gravity” one bit per minute by moving a two-ton elevator counterweight up and down. A sensor in the restroom next door read it through a wall, using the one force no material can block.",
+  "body": [
+   "Imagine you are locked in a room lined with metal. Your phone has no signal, radio is dead, Wi-Fi is gone. All of those ride on electromagnetism, the family of radio waves and light, and walls, metal and water can block them. But there is one influence that passes through everything: the pull of gravity. Every object with mass tugs very slightly on every other object, as Newton described, and no known material can shield or weaken that pull.",
+   "Physicists at the University of Queensland in Brisbane asked a simple question, in their own words: “Can information be transmitted through an unblockable channel?” Their transmitter was not exotic. It was a 1950s elevator in their building. Every elevator has a counterweight, a heavy block that rides up and down the shaft to balance the car, and this one weighs about 1,800 kilograms, roughly two tons. Park the counterweight in the lower position and call it a 0. Park it in the upper position and call it a 1. That is binary, the same 0s and 1s every computer uses.",
+   "The receiver was a gravimeter, which is essentially an extraordinarily sensitive scale that measures how strongly gravity is pulling on a small weight inside it. The team set it up in the restroom next door, with a solid brick wall between the instrument and the elevator shaft. At its closest, the counterweight was only about two-thirds of a meter from the sensor. Each time it moved, the gravity the instrument felt changed by roughly five billionths of Earth's normal pull, tiny but measurable.",
+   "The first word they sent was “Gravity.” In standard computer code, each letter takes seven bits, so the seven-letter word needed 49 bits, plus test patterns before and after to mark the start and end. Each bit lasted one minute, so the single word took about an hour. The team estimated that an individual reading would be wrong about once in a hundred tries before averaging. They published the results in Science Advances in November 2026.",
+   "The project began as something far more practical: an attempt to build a weighbridge that could weigh trucks without touching them. The researchers now suggest the gravity channel might one day carry messages out of places radio cannot reach, such as sealed bunkers, deep mines or underwater sites, or let someone trapped in a stalled elevator signal for help. They also list covert communication from secure facilities. Because the sending side is just a moving weight with no electronics, it could even work where radiation would fry ordinary circuits.",
+   "The team is blunt that this is a demonstration, not a product. Physicist Charles Woffinden called it “far from practical.” Speed depends on how big the mass is, how fast it can move and how sensitive the detector is, and their gravimeter smooths its readings over about 40 seconds. Other heavy objects moving nearby could jam the signal. Modeling by Matthew Davis suggests that a larger, compact weight and quantum gravity sensors could stretch the range to about 500 meters at around 15 bits per minute, which is still slower than the uplink to the Voyager 1 spacecraft in interstellar space."
+  ],
+  "why": "Almost every way we send information can be blocked, jammed or shielded, which is the foundation of secure rooms and signal-proof facilities. A channel that slips through any wall, even at a crawl, opens a new question for both communication and security.",
+  "src": {
+   "title": "Gizmodo: Physicists sent an unblockable message encoded in gravity",
+   "url": "https://gizmodo.com/physicists-just-sent-an-unblockable-message-encoded-in-gravity-using-a-1950s-elevator-2000842537"
+  }
+ },
+ {
+  "id": "2026-12-19-mechanical-turk",
+  "date": "2026-12-19",
+  "n": 3,
+  "cat": "hist",
+  "label": "History",
+  "kind": "From history",
+  "title": "The chess-playing machine that beat Ben Franklin had a man inside",
+  "hook": "For 84 years a turbaned mechanical figure beat challengers across Europe and America, including Benjamin Franklin and, by some accounts, Napoleon. Its real secret was a human chess master hidden in the cabinet below.",
+  "body": [
+   "In 1769 an inventor and royal adviser named Wolfgang von Kempelen watched an illusionist perform for Empress Maria Theresa at Schönbrunn Palace in Vienna, and vowed to top it. The next year he unveiled his answer: a carved figure dressed in a turban and robes, seated behind a wooden cabinet with a chessboard on top. Because of the costume, people called it the Turk.",
+   "The show was the clever part. Kempelen would open the cabinet's doors one at a time and hold a candle inside so the audience could see a dense tangle of gears and clockwork. Then he closed everything up and wound a crank. The figure turned its head, reached out and moved a pawn. Against most opponents, it won.",
+   "Kempelen retired the machine in 1774, but in 1783 Emperor Joseph II ordered him to take it on a tour of Europe. In Paris it beat Benjamin Franklin, then serving as the American envoy to France, and it went on to England, Germany and the Netherlands. After Kempelen died in 1804, a showman named Johann Maelzel bought the Turk and added a voice box so it could announce “check.” In 1809, in Vienna, it played Napoleon. The popular story says the emperor tried illegal moves and the Turk shook its head and set the pieces back. The accounts contradict each other, and parts may be legend.",
+   "Here is how it really worked. The visible gears were non-working decoys, and they left room for a strong chess player who sat inside on a sliding seat, shifting out of sight as each door was opened, and lit his own candle once the cabinet was closed. Every chess piece had a magnet in its base. Under the board hung small metal discs that jumped toward a piece's magnet when it landed on a square, so the hidden player could follow the game from below. Levers and linkages let him steer the figure's arm and fingers. Maelzel's operator, the chess master William Schlumberger, posed as his secretary when he was not folded into the box.",
+   "Maelzel brought the Turk to the United States in 1826, playing in New York, Boston, Philadelphia and across the South. The secret nearly slipped out in Baltimore in 1827, when Schlumberger, overcome by heat, climbed out of the cabinet in front of two teenagers. A local paper reported it, and almost no one cared. In Richmond, a young Edgar Allan Poe saw the machine and later published an essay arguing that a hidden human mind must be running it. He was right about that, though many of his specific guesses were wrong.",
+   "Maelzel died at sea in 1838, in debt. A group led by the Philadelphia physician John Kearsley Mitchell bought the Turk, restored it and later gave it to the city's Chinese Museum. On July 5, 1854, a fire swept through the building and destroyed it. Mitchell's son Silas arrived too late to save it. In 1857 he published the first full explanation of the trick in The Chess Monthly, drawing on what his father had learned from owning it."
+  ],
+  "why": "The Turk was the world's first famous thinking machine, and it was a person hidden behind a mechanical show. The same question still applies to today's AI: when a machine seems to think, how much of the work is it doing, and how much is human?",
+  "src": {
+   "title": "Wikipedia: Mechanical Turk",
+   "url": "https://en.wikipedia.org/wiki/Mechanical_Turk"
+  }
+ },
+ {
+  "id": "2026-12-19-andean-potato-genes",
+  "date": "2026-12-19",
+  "n": 4,
+  "cat": "food",
+  "label": "Food",
+  "kind": "Recent · 2026",
+  "title": "Potatoes left their mark on Andean DNA: extra copies of a starch gene",
+  "hook": "Indigenous Peruvians carry about ten copies of a gene for digesting starch, more than any of the 83 populations studied. Researchers think thousands of years of potato farming slowly favored the people who had the most.",
+  "body": [
+   "Chew a plain cracker and hold it in your mouth for a while. Your saliva is already at work on it, because it contains an enzyme called amylase that starts breaking starch down before you swallow. The instructions for that enzyme sit in a gene called AMY1. Unlike most genes, which come in a standard number, AMY1 varies from person to person: some people carry a few copies, others many more. Scientists call this copy number. People with more copies tend to make more amylase and are thought to digest starch more effectively.",
+   "Potatoes, a starch powerhouse, were domesticated in the Andes of South America between about 6,000 and 10,000 years ago. A team co-led by anthropologist Abigail Bigham of UCLA and biologist Omer Gokcumen of the University at Buffalo wanted to know whether thousands of years of eating them had left a trace in people's genes. They collected DNA from Quechua speakers in Peru and compared it with genetic databases holding thousands of samples from dozens of present-day populations. The study appeared in Nature Communications in May 2026.",
+   "The answer stood out clearly. Indigenous Peruvians average about ten copies of AMY1, roughly two to four more than any of the 83 populations examined. The most telling comparison was with the Maya of Mexico, who share ancestry with Andean peoples but have no tradition of potato farming. The Maya average about six.",
+   "There was an obvious alternative explanation to rule out. After Europeans arrived in the Americas, disease and violence killed huge numbers of Indigenous people. A population crash like that, called a bottleneck, can shift how common a gene is purely by chance, depending on who happens to survive. Using ultra-long DNA sequencing and newer comparison data, the team found that high copy numbers were already rising in the Andes several thousand years before Europeans came. Their analysis suggests selection began around 10,000 years ago, when potatoes were first grown in the highlands.",
+   "The edge was small. People with roughly ten or more copies had about a 1.24 percent advantage in survival or reproduction per generation. That sounds like nothing, but repeated over hundreds of generations, a small edge can reshape a population.",
+   "Gokcumen summed it up with an image: “Evolution is chiseling a sculpture, not constructing a building.” The Andeans did not suddenly gain extra copies after they started farming potatoes. The duplication of AMY1 in humans is at least 800,000 years old. Instead, over time, people with fewer copies left slightly fewer descendants, and the high-copy version gradually became the norm. He said there are very few cases where the evidence for a genetic adaptation driven by diet is this strong, though the researchers still describe the link to potatoes as likely rather than proven. Bigham argues the result undercuts the popular paleo-diet idea that modern human bodies are poorly suited to farmed foods."
+  ],
+  "why": "What a people chose to grow and eat reshaped their own biology in just a few thousand years. It is a vivid case of culture and genes shaping each other, and a caution against simple claims about what humans are built to eat.",
+  "src": {
+   "title": "UCLA Newsroom: Indigenous Andeans have a digestive superpower",
+   "url": "https://newsroom.ucla.edu/releases/indigenous-andeans-have-a-digestive-superpower-potatoes-research"
+  }
+ },
+ {
+  "id": "2026-12-19-great-smog-1952",
+  "date": "2026-12-19",
+  "n": 5,
+  "cat": "env",
+  "label": "Environment",
+  "kind": "From history",
+  "title": "Five days in 1952 when Londoners couldn't see their own feet",
+  "hook": "In December 1952, a cold snap, a stalled weather system and millions of coal fires sealed London under a lid of acid-laced fog. About 4,000 people died within days, and later estimates put the toll near 12,000.",
+  "body": [
+   "Think of a pot with a lid on it. Normally, air near the ground is warmer than the air above, so it rises and carries smoke away, like steam escaping an open pot. Sometimes the pattern flips: a layer of warmer air settles on top of cooler air near the ground. Meteorologists call this a temperature inversion, and it acts like a lid. Whatever goes up a chimney stays trapped underneath.",
+   "November and early December 1952 were bitterly cold in London, with heavy snow, and Londoners burned enormous amounts of coal to heat their homes. Much of it was poor, dirty coal, because Britain's struggling economy sent the higher-quality coal abroad for export. Then a high-pressure system, an anticyclone, parked over the region. Inside it, air sinks and warms as it falls, which created exactly that warm lid. Light winds from the east added pollution drifting in from industrial areas on the Continent.",
+   "Early on Friday, December 5, the sky was clear, the wind was light and the air near the ground was damp. As the ground cooled overnight, fog formed in a layer 100 to 200 meters deep and mixed with the smoke beneath the lid. By day it was not unusual for London. At nightfall it thickened until people could see only a few meters. Pedestrians got lost in streets they had walked all their lives, and in the Isle of Dogs people could not see their own feet. Drivers abandoned cars in the road, most buses were cancelled, and smoke crept into homes through cracks and under doors, leaving soot on people's clothes.",
+   "The fog was also chemically vicious. Each day, according to the Met Office, it took in about 1,000 tonnes of smoke particles, 140 tonnes of hydrochloric acid and 14 tonnes of fluorine compounds, while 370 tonnes of sulfur dioxide turned into 800 tonnes of sulfuric acid. Press reports said cattle at Smithfield, the city's meat market, were suffocated. For people with weak lungs, every breath was a struggle.",
+   "The smog lifted on Tuesday, December 9. About 4,000 deaths were linked to it, the highest death rate London had seen since the 1918 to 1919 flu epidemic. Later work counting the longer-term effects raised the estimate to around 12,000. London had known killer fogs before; one in 1873 pushed the city's death rate about 40 percent above normal. But nothing had been this bad.",
+   "At first, the government was not convinced that pollution had caused the deaths. Change came step by step. In 1954 the City of London banned smoke in its square mile. In 1956 Parliament passed the Clean Air Act, which created smoke-free zones and regulated coal burning in homes and factories, and a second act followed in 1968. Smoggy fogs did not end overnight; one in 1962 killed about 750 Londoners. But as gas replaced coal, central heating spread and power stations moved out of the city, a disaster on the 1952 scale never returned."
+  ],
+  "why": "The Great Smog became one of the founding disasters of modern clean-air law. The same ingredients, heavy fuel burning plus stagnant weather, still produce deadly smog in cities around the world today.",
+  "src": {
+   "title": "Met Office: The Great Smog of 1952",
+   "url": "https://weather.metoffice.gov.uk/learn-about/weather/case-studies/great-smog"
+  }
+ },
+ {
   "id": "2026-12-18-mawson-alone",
   "date": "2026-12-18",
   "n": 1,
