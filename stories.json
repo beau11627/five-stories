@@ -1,5 +1,121 @@
 [
  {
+  "id": "2026-12-20-moe-berg-heisenberg",
+  "date": "2026-12-20",
+  "n": 1,
+  "cat": "spies",
+  "label": "Spies",
+  "kind": "From history",
+  "title": "The backup catcher sent to a lecture with a pistol and cyanide",
+  "hook": "On December 18, 1944, a former big-league catcher sat in a Zurich lecture hall listening to Germany's top physicist, with orders to shoot him if the Nazi bomb sounded close.",
+  "body": [
+   "Moe Berg spent sixteen seasons in the major leagues, from 1923 to 1939, and almost nobody came to the ballpark to watch him. He was mostly a backup catcher, bouncing among five teams including the White Sox and the Red Sox, and he finished with a .243 batting average and six home runs. What made him famous in the clubhouse was everything else. He had studied modern languages at Princeton, earned a law degree at Columbia and taken graduate classes at the Sorbonne in Paris. A teammate summed him up: he could speak seven languages, \"but he can't hit in any of them.\"",
+   "In 1934 Berg joined a team of American stars on an exhibition tour of Japan. One day, while his teammates played, he talked his way into a Tokyo hospital by claiming to be a friend of the U.S. ambassador's daughter. He carried flowers for her that he never delivered. Instead he went up to the roof and shot about 23 seconds of film of the city skyline and a port. It was an odd thing for a ballplayer to do, and a hint of the career to come.",
+   "After Pearl Harbor, Berg went to work first for Nelson Rockefeller's Office of the Coordinator of Inter-American Affairs and then for the Office of Strategic Services, or OSS, America's wartime spy agency and the forerunner of the CIA. His assignment was one of the war's most anxious questions: how close was Nazi Germany to an atomic bomb? He traveled through Europe sizing up scientists, and even recruited some, such as the Italian aerodynamics expert Antonio Ferri, who went on to work for NACA, the predecessor of NASA.",
+   "The man Allied scientists feared most was Werner Heisenberg, the brilliant German physicist who led much of Germany's nuclear research. In December 1944 Heisenberg was scheduled to give a lecture in Zurich, in neutral Switzerland. The OSS sent Berg to sit in the audience. He carried a .45 pistol and a cyanide capsule. According to physicist Samuel Goudsmit, who worked on the Allied effort to track German nuclear science, Berg was expected to put Heisenberg \"hors de combat,\" out of action, if what he heard suggested the Germans were near a bomb.",
+   "Berg had three chances: the lecture itself on December 18, a dinner afterward hosted by the Swiss physicist Paul Scherrer, and a walk with Heisenberg back to his hotel. He took none of them. His biographer Nicholas Dawidoff writes that Berg wasn't exactly sure what he had heard, but it didn't seem very threatening. The traditional account is that Heisenberg came across as no friend of the Nazis, or as far behind in the race. Writer Sam Kean has pointed out that Berg would almost certainly not have escaped if he had fired.",
+   "The war ended without a German bomb, and Berg's spy career faded. He was not among the roughly 1,300 of 13,000 OSS officers kept on when the CIA was formed, partly because officials had questioned nearly $20,000 in his expenses. When President Truman awarded him the Medal of Freedom in 1946, Berg turned it down, writing that the medal embarrassed him. He spent his last decades drifting, living off the generosity of friends, and died in 1972 at 70. His reported last words, to a nurse, were about baseball: \"How did the Mets do today?\""
+  ],
+  "why": "Berg's Zurich mission shows how much of intelligence work comes down to one person's judgment about incomplete information, and how a decision not to act can be as consequential as pulling the trigger.",
+  "src": {
+   "title": "Smithsonian Magazine",
+   "url": "https://www.smithsonianmag.com/history/the-baseball-player-turned-spy-who-went-undercover-to-assassinate-the-nazis-top-nuclear-scientist-180982813/"
+  }
+ },
+ {
+  "id": "2026-12-20-tundra-shorebirds-return",
+  "date": "2026-12-20",
+  "n": 2,
+  "cat": "wild",
+  "label": "Wildlife",
+  "kind": "Recent · 2026",
+  "title": "Why Arctic shorebirds rarely come home, and why latitude was a decoy",
+  "hook": "Scientists long thought shorebirds that nest farther north are less loyal to their nesting grounds. Sorting 120 populations by habitat revealed the real culprit was the tundra itself.",
+  "body": [
+   "Picture a small sandpiper that has just flown from South America to the top of Alaska to breed. Many songbirds and shorebirds come back to almost the same patch of ground every spring, sometimes for years. Biologists call this habit breeding site fidelity, and it matters: it shapes who mates with whom, how genes mix between populations, and even how diseases move around. For decades, researchers have noticed a pattern. The farther north a shorebird breeds, the less likely it is to return to the same place the next year.",
+   "A team at the Max Planck Institute for Biological Intelligence in Germany decided to test that pattern on a large scale. They did not go into the field. Instead, co-author Eunbi Kwon gathered decades of published studies and data shared by other researchers: 189 estimates of how often birds came back, covering 120 populations of 55 shorebird species across the Northern Hemisphere. The study, led by postdoc Peter Santema with ornithology head Bart Kempenaers, appeared in the journal Ecography in September 2026.",
+   "At first, the old pattern showed up clearly: northern birds returned less. But then the team split the data by habitat type: tundra, forest, grassland and dry, arid land. The picture changed. On the tundra, only about one bird in three came back the next year. In the other habitats, about two in three did. And within the tundra, return rates slid from about half near its southern edge, around the latitude of Oslo, to roughly one in ten in the high Arctic. Outside the tundra, latitude made little difference at all.",
+   "Here is the twist that will make any statistics teacher sit up. Latitude looked like the cause, but it was mostly a stand-in. Tundra is where the northernmost birds breed, so lumping all habitats together made it seem that going north itself made birds less loyal. Statisticians call this a confounding variable: a hidden factor tied to both things you are measuring. \"Once we compared habitats separately, it was clear the effect belongs to the tundra alone,\" Santema said. The team checked it another way too. In three species that breed both on tundra and elsewhere, the tundra populations still came back less often.",
+   "Why would the tundra make birds wander? Conditions there swing wildly from year to year. A site that was perfect last summer might be buried in late snow, or crawling with predators. The breeding window is so short that a bird cannot afford to wait for things to improve, so it moves on. The researchers think birds are really moving, rather than dying or simply being missed by observers.",
+   "Earlier work by the same group shows how extreme this can be. In a 2017 study, they radio-tagged 120 male pectoral sandpipers at Utqiagvik, Alaska, and found that many roamed widely, checking out as many as 24 potential breeding sites in a single season. A 2025 study found that only 2.4 percent of 524 banded males, and 0.5 percent of 366 marked females, ever came back to that Alaskan site.",
+   "Kempenaers says the findings raise new questions about other unpredictable habitats, such as wetlands that appear and vanish, and about how bird movements spread genes and disease."
+  ],
+  "why": "It's a textbook case of a lurking variable in real research, and it changes how conservationists should think about protecting Arctic birds that may not return to the same place twice.",
+  "src": {
+   "title": "Max Planck Society",
+   "url": "https://www.mpg.de/26974161/shorebirds-in-the-high-arctic-rarely-return-to-the-same-breeding-ground"
+  }
+ },
+ {
+  "id": "2026-12-20-utzon-opera-house",
+  "date": "2026-12-20",
+  "n": 3,
+  "cat": "archi",
+  "label": "Architecture",
+  "kind": "From history",
+  "title": "The architect who never saw his own Sydney Opera House",
+  "hook": "Jørn Utzon designed one of the most famous buildings on Earth, walked off the job in 1966, and never returned to Australia to see it finished.",
+  "body": [
+   "In 1956 the government of New South Wales held an international competition to design an opera house on Bennelong Point in Sydney Harbour. The winner was a little-known Danish architect named Jørn Utzon, whose entry showed a cluster of white, sail-like shells rising over the water. A popular legend says one of the judges, the Finnish-American architect Eero Saarinen, fished Utzon's drawings out of the pile of rejected entries. Whether or not that is true, the design was stunning. It was also, at that point, not something anyone knew how to build.",
+   "Construction of the base began in 1959 while Utzon and his team, working in Hellebæk, Denmark, wrestled with the roof. When the engineering firm Arup asked him to define the curves of the shells, Utzon reportedly bent a plastic ruler against a table and traced the shapes. The trouble was that every shell had a different, free-flowing curve. That meant each one would need its own custom molds, which could not be reused, and the shapes were structurally unsound. Between 1958 and 1962 the team tried one kind of curve after another. By late 1961 there was still no workable answer, and the government asked whether it should bring in a different engineering firm. Utzon refused.",
+   "The breakthrough, in Utzon's own telling, came one evening when he was alone in his office stacking the shells of a big model. He noticed they looked alike, and realized they could all be cut from one constant shape: a sphere. Think of slicing triangular pieces from the skin of a single giant ball. Because every piece shared the same curvature, the roof ribs could be mass-produced from repeating parts, and the tiles could follow one uniform pattern. A popular story credits him with the idea while peeling an orange, but the Opera House itself calls that a myth. The roof eventually carried 1,056,006 tiles specially developed in Sweden.",
+   "Solving the geometry did not solve the money. The cost estimate when building began was 3.5 million pounds. By mid-1962 it was 13.7 million. In 1965 a new state government took office, and the new Minister for Public Works, Davis Hughes, questioned every schedule and expense. When Utzon asked for 60,000 pounds to build prototypes of his plywood interior designs, Hughes stalled, and payments to Utzon stopped.",
+   "On February 28, 1966, the two men met. Utzon threatened to quit. Hughes replied that he was always threatening to quit. Utzon walked out, and hours later wrote a letter accusing Hughes of forcing him off the project; Hughes announced that Utzon had resigned. Days later about 1,000 people, led by architect Harry Seidler and novelist Patrick White, marched on Parliament demanding he be reinstated. It made no difference. In April, a team led by Peter Hall took over the design, and Utzon and his family left Australia. He told his staff he expected to be back within two years.",
+   "He never came back. The Opera House opened in 1973, and Utzon was not invited; his name was not even mentioned at the ceremony. He never saw the finished building. Recognition came late: in 2002 he wrote a set of design principles to guide the building's future, in 2003 he won the Pritzker Prize, architecture's highest honor, and in 2004 a reception room was renamed the Utzon Room."
+  ],
+  "why": "The Opera House is a lesson in how bold ideas collide with budgets and politics, and in how a simple mathematical insight, using one sphere for every curve, can turn an impossible design into something buildable.",
+  "src": {
+   "title": "Sydney Opera House: Utzon departs the House",
+   "url": "https://www.sydneyoperahouse.com/our-story/utzon-departs-the-house"
+  }
+ },
+ {
+  "id": "2026-12-20-silent-night-oberndorf",
+  "date": "2026-12-20",
+  "n": 4,
+  "cat": "music",
+  "label": "Music",
+  "kind": "From history",
+  "title": "The carol written in a day, then credited to no one for decades",
+  "hook": "\"Silent Night\" was set to music hours before its first performance in a small Austrian church, and its two authors were forgotten while the song traveled the world.",
+  "body": [
+   "On Christmas Eve 1818, in the village of Oberndorf near Salzburg, Austria, a young assistant priest named Joseph Mohr walked over to see his friend Franz Xaver Gruber. Gruber was a schoolteacher in the nearby village of Arnsdorf and the organist at Oberndorf's church of St. Nicholas. Mohr brought a poem, and an unusual request: could Gruber write a melody for two voices with guitar accompaniment, in time to sing it that same night?",
+   "The poem was not new. Mohr had written it two years earlier, in 1816, while serving in the mountain village of Mariapfarr, before he moved to Oberndorf. Why he wanted guitar instead of organ is not certain. One account says flooding from the nearby river may have damaged the church organ. The famous version, in which the organ broke down at the last minute, is often shown in films, but it traces back to a fictional American story from the 1930s, and historians say there is no real evidence for it. Nor is there evidence for another tale, that Gruber was inspired by the death of his child.",
+   "Whatever the reason, Gruber produced the tune, and that evening the two men sang \"Stille Nacht! Heilige Nacht!\" at St. Nicholas church. That might have been the end of it. But an organ builder named Karl Mauracher, who looked after the Oberndorf organ, heard the song and, as Gruber later recalled, was so taken with it that he carried it home to the Zillertal, a valley in the Tyrol region.",
+   "From there it passed into the hands of traveling folk singers. The Strasser family, Tyrolean glove makers who sang at markets, championed it, and by 1832 the song was well enough known to be requested in the Leipzig press. Another singing family, the Rainers, performed it around Christmas 1819, sang it for Emperor Franz I of Austria and Tsar Alexander I of Russia, and in 1839 brought it to the United States, singing it in New York at Alexander Hamilton's tomb on Christmas Day.",
+   "Somewhere along the way, the song came loose from its creators. As it spread, people treated it as a folk tune of unknown origin, and Mohr and Gruber went unrecognized until 1854. Mohr had died in December 1848, without that credit. The doubt about his role lingered even longer. Only in 1995 did a manuscript in Mohr's own handwriting surface. Researchers dated it to around 1820, and it confirmed that he had written the words in 1816. It is the earliest surviving copy and the only one in his hand.",
+   "The church where the carol was first sung did not survive; repeated flooding eventually destroyed it, and today the small Silent Night Chapel stands on the site. The song itself has done better. It has been translated into about 300 languages, and in 2011 UNESCO recognized it as part of Austria's intangible cultural heritage."
+  ],
+  "why": "A song improvised for one village service became one of the most sung pieces of music on Earth, a reminder of how culture spreads by word of mouth, and how easily the names behind it get lost.",
+  "src": {
+   "title": "Wikipedia: Silent Night",
+   "url": "https://en.wikipedia.org/wiki/Silent_Night"
+  }
+ },
+ {
+  "id": "2026-12-20-florida-sundew",
+  "date": "2026-12-20",
+  "n": 5,
+  "cat": "plant",
+  "label": "Plants",
+  "kind": "Recent · 2026",
+  "title": "A teenager helped name a carnivorous plant hiding in Florida since 1974",
+  "hook": "A red, insect-eating sundew had been filed under the wrong name for half a century. A doubtful botanist and a 17-year-old finally proved it was a species found nowhere else.",
+  "body": [
+   "Imagine a strip of flypaper that can move. A sundew is a carnivorous plant whose leaves are covered in tiny tentacles, each tipped with a glistening, sticky drop that looks like morning dew. An insect lands, gets stuck, and the leaf slowly curls around it. Then digestive enzymes from the tentacles gradually turn the insect into liquid the plant can absorb. Sundews live in places where the soil is so poor in nutrients that catching bugs is the best way to get a meal.",
+   "In 2014, a Florida botanist named Lilly Anderson-Messec was exploring the Florida Panhandle when she came across a red sundew with long, thread-like leaves. Officially, it was not a new plant. Botanists had classified it as a local variety of the thread-leaved sundew, a species whose range runs along the Atlantic Coast. The botanist Robert Godfrey had first collected it back in 1974. But Anderson-Messec had doubts. The nearest known population of the thread-leaved sundew was in South Carolina, hundreds of miles away. In 2024 she posted a video arguing that the Florida plant was a species of its own.",
+   "Two people took up the case: Noah Juve, then 17, and Andreas Fleischmann, a carnivorous plant expert at the Munich Herbarium in Germany. In a paper published online in August 2026 in Carnivorous Plant Newsletter, they formally raised the plant to full species rank as Drosera floridana. They based the decision on its shape, the habitat it needs and the timing of its life cycle, and they described features of its flowers and leaf bases that had never been documented before. They also renamed a natural hybrid between this sundew and a neighboring species.",
+   "What makes the new species so striking is how little room it has. According to the paper, it is the most geographically restricted sundew in North America. It grows only on the sandy shores of a few sinkhole lakes in Washington and Bay counties, where groundwater seeps through white quartz sand and leaves a thin, acidic, nutrient-poor band at the water's edge. The whole range fits in a patch about 12 by 16 miles, smaller than the city of Chicago. Only about 20 lakes have the right kind of seeps, and only about a dozen still hold the plant.",
+   "That small world is shrinking. Housing developments have destroyed many lakeshores; the lake where Godfrey first collected the plant in 1974 is now a housing complex, and the largest known population is under threat. Illegal off-road driving has torn up seeps on public land. Drought and shifting rainfall, the suppression of natural fires that lets shrubs crowd the shoreline, and poaching for the plant trade add to the danger. Florida listed it as state-endangered even before it had its new name.",
+   "For Juve, the name is the point. \"If something doesn't have a name, how can you conserve it?\" he said. Most of the remaining lakes sit on private land, with at least three populations on public land."
+  ],
+  "why": "Species that are lumped under the wrong name can vanish without anyone noticing; careful classification, even by a teenager, is often the first step in protecting them.",
+  "src": {
+   "title": "Smithsonian Magazine",
+   "url": "https://www.smithsonianmag.com/science-nature/the-worlds-newest-carnivorous-plant-is-a-red-sundew-that-death-hugs-its-insect-prey-its-survival-depends-on-a-rare-and-disappearing-florida-habitat-180989758/"
+  }
+ },
+ {
   "id": "2026-12-19-le-gentil-venus",
   "date": "2026-12-19",
   "n": 1,
