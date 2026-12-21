@@ -1,5 +1,125 @@
 [
  {
+  "id": "2026-12-21-newgrange-solstice",
+  "date": "2026-12-21",
+  "n": 1,
+  "cat": "arch",
+  "label": "Archaeology",
+  "kind": "From history",
+  "title": "The man who sat in a dark tomb, waiting for the sun",
+  "hook": "Locals said the rising sun once lit the deepest chamber of a 5,000-year-old Irish tomb, but nobody could be found who had seen it. On December 21, 1967, one archaeologist went inside before dawn to check.",
+  "body": [
+   "Picture a hill you can walk into. Newgrange, in Ireland's Boyne Valley, is a mound about 250 feet across and 39 feet high, built around 3200 BC. That makes it older than Stonehenge and older than the Great Pyramid at Giza. A stone passage roughly 62 feet long runs into it, narrow and dark, and ends in a chamber with a tall vaulted roof. Its entrance was lost until 1699, when workmen carrying off stones for a landowner uncovered it.",
+   "In 1962 Michael J. O'Kelly, a professor at University College Cork, began digging there, a job that would take him 13 years. Visitors from the area kept telling him and his wife the same thing: there was an old tradition that the rising sun shone all the way in and lit a stone carved with a triple spiral at the very back. The O'Kellys asked around for anyone who had actually watched it happen. No one had. They assumed people were mixing up Newgrange with Stonehenge, which is famous for its midsummer sunrise.",
+   "Then came an odd find. In 1963, while working on the collapsed front of the passage, O'Kelly uncovered a small stone box-like opening above the doorway. It was no more than about ten inches high, and it seemed to serve no purpose. A person could not use it, and the door was right below it. He called it the roof-box. Over the next few years his team straightened the slumped passage and put the stones back in position, which also reopened a slit running from the box into the tomb.",
+   "With the work finished, O'Kelly thought again about the direction the passage faced. It pointed southeast. That is wrong for a midsummer sunrise, but it is right for a midwinter one. Perhaps the local story was true after all, and everyone had simply been thinking of the wrong season.",
+   "So in December 1967 he traveled up from Cork, and before dawn on the 21st he walked down the passage and stood in the chamber, alone in the dark. Minute by minute, it grew lighter. About four and a half minutes after sunrise, a thin beam came through the roof-box, slid along the floor of the passage and reached the chamber, bright enough to light up the vaulted stones around him. O'Kelly later admitted to a moment of fear that the Dagda, the old god said to live in the mound, was about to bring the roof down on him. The roof held. The sun moved on, and the dark came back.",
+   "The trick depends on the floor. The passage climbs as it goes in, so the chamber floor sits level with the box over the door, not with the door itself. Light through the doorway falls short, while light through the box goes all the way. O'Kelly was careful with his discovery, and it was not made public until 1971. He returned to watch the light at least once a year for the rest of his life. Later studies backed him up: a survey he commissioned concluded that the alignment was deliberate, and in 1989 the astronomer Tom Ray argued in Nature that the opening had been shaped to follow the solstice sun.",
+   "The light still comes for a few mornings around each solstice, for up to 17 minutes if the clouds allow. Places in the chamber are given out by lottery. For this year's solstice, 34,263 people entered online and 38 won."
+  ],
+  "why": "A community with no metal tools or writing tracked the sun closely enough to build its yearly turning point into stone, and a trace of that knowledge may have survived in local tradition. It is a good reason to check a local legend before dismissing it.",
+  "src": {
+   "title": "Newgrange.com: Michael J. O'Kelly",
+   "url": "https://newgrange.com/michael-j-okelly.htm"
+  }
+ },
+ {
+  "id": "2026-12-21-sketchbook-chabot",
+  "date": "2026-12-21",
+  "n": 2,
+  "cat": "ai",
+  "label": "AI",
+  "kind": "Recent · 2026",
+  "title": "An AI put a name on an anonymous 1808 sketchbook in 22 minutes",
+  "hook": "A historian spent years wondering who drew a nameless travel sketchbook held at Yale. An AI threw out both of his suspects, then pointed him to a journal on a reel of microfilm in Cleveland.",
+  "body": [
+   "Imagine finding a stranger's vacation album with no name in it. You can see where they went and, on a few pages, the date. Your job is to work out who was holding the pencil. That was the puzzle in front of the historian Mark Humphries. The album was a sketchbook in Yale's Beinecke Library, 84 pages long, with 34 of them drawn on in pencil, ink or watercolor. It followed a journey in 1808 from Montreal to Fort William, a fur-trading post far to the west on Lake Superior, and back again.",
+   "Yale had bought the book from a dealer in 2020, and Humphries came across it in the catalog two years later while researching something else. Most of the drawings had labels, but only three had dates: a waterfall on June 8, a river on June 11 and Lake Champlain on August 16. The route was a busy one in the fur trade, so plenty of people could have made the trip. He had a couple of loose hunches about the artist and had never been able to settle the matter.",
+   "This fall he was given early access to a new OpenAI model, GPT-6.2 Astra, and used the sketchbook as a test. He supplied the page images and his two possible names, and let it work. It ran for 22 minutes and one second. First it eliminated both of his suspects, because records placed them somewhere else on the dates of the drawings. Then it offered a man he had not considered: Louis-Guy-Charles-Guillaume de Rohan-Chabot, a French aristocrat whose family had been driven out by the Revolution and who had become an officer in the British Army.",
+   "The reasoning was old-fashioned detective work, spread across sources that no one had laid side by side. A retired Montreal fur trader named Joseph Frobisher had noted in his diary that Chabot set out for the west on June 6, 1808. A letter printed in a collection nearly a century old put him at Fort St. Joseph, on the route, in the middle of that month. And a footnote in a 2014 doctoral thesis about French refugees mentioned that Chabot had kept a travel journal.",
+   "Humphries then did what the machine could not, and ordered copies from the archives. One part of the journal was in a family collection in France. The other, about 162 pages on the trip west, was on microfilm at Cleveland State University. The handwriting shared distinctive letter shapes with the labels in the sketchbook, and the itinerary fit the dated drawings. In the entry for June 18, at Fort St. Joseph, the writer described the view and added four words: “I took a sketch.” The view matched a drawing in the Yale book.",
+   "The strangest part came next. Shown the journal, the AI grew cautious. The pages were unsigned, it pointed out, so perhaps they were not Chabot's at all. Humphries weighed those doubts, found them far-fetched and declared the case closed. He also gave the puzzle to a rival model, Anthropic's Claude Fable 5.2, which reached the same name in about 35 minutes but never found the journal.",
+   "Not everyone sees this as a machine doing history. One historian who commented on Humphries's account, Timothy Burke, argued that putting a name to an object is different from explaining what it means, and that the second job still belongs to people."
+  ],
+  "why": "Archives are full of facts that sit a few footnotes apart and have never been connected. AI is getting good at finding those links, but here the proof still came from a person ordering the documents and comparing the handwriting.",
+  "src": {
+   "title": "Generative History: GPT-6.2 Astra solves a historical mystery",
+   "url": "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical"
+  }
+ },
+ {
+  "id": "2026-12-21-poyais-macgregor",
+  "date": "2026-12-21",
+  "n": 3,
+  "cat": "econ",
+  "label": "Economics",
+  "kind": "From history",
+  "title": "The con man who sold shares in a country that didn't exist",
+  "hook": "In 1822 a Scottish soldier sold land, banknotes and government bonds for a Central American nation he had made up. Then two shiploads of settlers went to live there.",
+  "body": [
+   "The brochure was wonderful. It ran to 355 pages and described Poyais, a small nation on the Caribbean coast of Central America with fertile soil, a healthy climate and rivers carrying grains of pure gold. Its capital, St. Joseph, was said to have as many as 20,000 people and an opera house. The author was listed as Captain Thomas Strangeways, an aide to the country's ruler. Almost none of it was true. There was no St. Joseph and no Poyais, and the captain was probably the ruler himself or one of his helpers.",
+   "The ruler was Gregor MacGregor, a Scot who really had fought in South America under Simón Bolívar. In 1820 he had talked a local king on the Mosquito Coast into signing over about eight million acres in exchange for rum and jewelry. The land was real, but it was mostly jungle. MacGregor gave it a name, gave himself the title of “Cazique,” or prince, and went to London to sell it.",
+   "He sold it in layers, each one making the others look more solid. Farmland went for a little over two shillings an acre, then the price rose, as it would if demand were strong. He handed out Poyais banknotes produced by the Bank of Scotland's official printer, and emigrants swapped their real money for them. He offered jobs as well, including posts in the army, the government and the bank. In the fall of 1822 he went after bigger money. A respectable London firm helped him issue a £200,000 government bond. A bond is simply a loan cut into slices: you hand over cash now, and the country promises to pay you back with interest. This time there was no country behind the promise.",
+   "A swindler who stopped there might have been remembered as a financial curiosity. But MacGregor let people go. In September 1822 the Honduras Packet left London with about 70 emigrants, and the following January the Kennersley Castle sailed from Leith, in Scotland, with almost 200 more. When the second group landed in March, they found the first group camped in the jungle beside a river. The rainy season brought malaria and yellow fever.",
+   "In May 1823 a passing schooner found them. On board was the chief magistrate of Belize, who told the settlers plainly that Poyais did not exist. The local king arrived too, canceled the land grant and said he had never made MacGregor a prince of anything. The survivors were carried to Belize, where many of them died. Of roughly 250 people who had sailed on the two ships, at least 180 lost their lives, and fewer than 50 came back to Britain. Five more ships were already on their way, and the Royal Navy had to turn them back.",
+   "What happened next is hard to believe. Six of the survivors signed a sworn statement defending MacGregor and blaming his agents for the disaster. He moved to Paris and started recruiting again. French officials grew suspicious, and he was arrested and tried in 1826, but an associate was convicted and MacGregor was acquitted. Back in Britain he kept trying to sell Poyais paper into the 1830s, with shrinking success.",
+   "He was never found guilty of any crime. In 1838 he left for Venezuela, which remembered him as a hero of its war of independence and gave him back his rank with a pension. When he died in Caracas in 1845, he was buried in the cathedral with full military honors. The obituaries there did not mention Poyais."
+  ],
+  "why": "MacGregor's method still works today: a glossy document, a currency of its own, a rising price and a few respectable names, each one vouching for the rest. The best defense is also unchanged, which is to check the one fact that everything else depends on.",
+  "src": {
+   "title": "Wikipedia: Gregor MacGregor",
+   "url": "https://en.wikipedia.org/wiki/Gregor_MacGregor"
+  }
+ },
+ {
+  "id": "2026-12-21-eagle-baboon-skulls",
+  "date": "2026-12-21",
+  "n": 4,
+  "cat": "wild",
+  "label": "Wildlife",
+  "kind": "Recent · 2026",
+  "title": "Something was killing big baboons in the Sahara. The clue was overhead.",
+  "hook": "At the foot of desert cliffs in Chad, researchers found the skulls of large male baboons with neat round holes through the eye sockets. The leading suspect weighs about 11 pounds.",
+  "body": [
+   "The Ennedi Plateau, in northeastern Chad, is a maze of sandstone cliffs in the middle of the Sahara. An isolated population of olive baboons survives there around gueltas, which are pockets of water held in the rock. Almost nothing was known about these animals when a team led by Catherine Hobaiter of the University of St Andrews went to look for them. Before long the researchers were also finding dead ones.",
+   "The bones lay at the base of the cliffs, and some of them were strange. Three skulls from adult males had clean punctures through the eye sockets. Two of the animals also had gashes raked across their shoulder blades. A bite or a bullet can also make holes in bone, but these were small and round, and they looked a lot like the marks that eagles leave on much smaller monkeys.",
+   "The trouble was size. An adult male baboon is a big, heavily armed animal. From the width of the thigh bones, the team estimated that the baboons averaged about 22 kilograms, or 49 pounds. Another male, found in June 2026, came out at about 26 kilograms, or 58 pounds, roughly what an eight-year-old child weighs. The heaviest primate previously confirmed as the victim of a bird of prey weighed less than 13 kilograms. Scientists had long treated about 20 kilograms as a safe limit, beyond which a primate no longer had to worry about the sky.",
+   "The living baboons had apparently not heard about that limit. They stayed relaxed around other large birds of prey. But when a pair of Verreaux's eagles came sweeping over a ridge, the baboons gave alarm calls and dropped over the edge of the cliff to safety. They seemed to be afraid of one kind of bird in particular.",
+   "A Verreaux's eagle weighs only about 5 kilograms, or 11 pounds, so it could not simply carry off a baboon several times heavier. The researchers think it would not need to. The holes suggest that a talon goes through the eye and into the brain. The eagle may also use the cliffs, dragging its victim off the edge as golden eagles do with goats and sheep in the Alps, and then carry the body away in pieces. The birds may even hunt as a team, with one distracting the prey from above while the other comes in from below.",
+   "No one has seen it happen. The case rests on marks in bone and on weights worked out from skeletons, and the authors say so. Still, Scott McGraw of Ohio State University, who studies eagle kills and was not part of the project, told Science News that he found the evidence “pretty compelling.” The punctures reminded him of injuries on monkeys taken by crowned eagles in Côte d'Ivoire.",
+   "The finding matters for our own family too. The Taung child, a young human relative who lived in southern Africa about 2.8 million years ago, has marks on its skull that McGraw and others attribute to a large bird of prey. That has usually been seen as a danger only to the very young. But adults of its genus, Australopithecus, the group that includes the famous Lucy, were about the size of these baboons."
+  ],
+  "why": "If eagles could kill animals this large, our early ancestors may have had to watch the sky even as adults. Hobaiter suggests that this kind of threat could have rewarded living in groups and calling out warnings, a possible early step toward language.",
+  "src": {
+   "title": "Science News: Eagles can prey on adult baboons",
+   "url": "https://www.sciencenews.org/article/eagles-prey-adult-baboon-human-ancestor"
+  }
+ },
+ {
+  "id": "2026-12-21-strowger-undertaker",
+  "date": "2026-12-21",
+  "n": 5,
+  "cat": "tech",
+  "label": "Technology",
+  "kind": "From history",
+  "title": "The undertaker who got rid of the telephone operator",
+  "hook": "Almon Strowger, the story goes, believed an operator was steering grieving callers to a rival funeral home. His answer was a machine that let people connect their own calls, first modeled with a collar box and some pins.",
+  "body": [
+   "In the 1880s, you did not call a phone number. You picked up the telephone and spoke to an operator, who asked who you wanted and plugged your wire into theirs. Every call in town passed through that person's hands, and you had to trust that he or she would connect you to the right place.",
+   "Almon Strowger did not. He was a Civil War cavalry veteran and former schoolteacher who had become an undertaker in Kansas City. According to the story usually told about him, he opened the newspaper one day and learned that a friend's funeral was being handled by someone else. The competitor's wife, he decided, was an operator at the telephone exchange and was sending his callers to her husband. The details are disputed, and some accounts say he was just fed up with rude and careless service. Either way, he did not try to have anyone fired. He set out to make the operator unnecessary.",
+   "Think of a parking garage with ten floors and ten spaces on each. To reach any one of the hundred cars, you need only two instructions: which floor, and which space. Strowger's idea worked the same way. He took a round cardboard box made for shirt collars and stuck pins into it in ten rows of ten, with each pin standing for one customer's telephone line. A pencil through the middle served as a shaft. Raise the shaft to the right row, turn it to the right pin, and you had connected two people without anyone in between.",
+   "In the real version, electromagnets did the moving. The caller tapped keys next to the telephone, once for a one, five times for a five, and each tap sent a pulse of electricity that nudged the arm along by one step. He received a patent in 1891. He was no electrical engineer, so he brought in a nephew and some business partners to turn the idea into working equipment.",
+   "Their chance came in La Porte, Indiana. Courts had ruled that the town's independent telephone company infringed Bell's patents, and its system had been dismantled. That left an opening for somebody with a different kind of machine. On November 3, 1892, Strowger's company opened the world's first commercial automatic exchange there, with about 75 subscribers. One early advertisement promised a “girl-less, cuss-less, out-of-order-less, wait-less telephone.”",
+   "It was not elegant at first. The La Porte setup needed five wires to every telephone, and callers had to tap out each digit by hand. The company's engineers kept improving it, and in 1896 a finger wheel was patented that sent the pulses for you: put a finger in the right hole, turn and let go. That was the telephone dial.",
+   "Strowger himself did not stay for the payoff. He sold his patents to his partners in 1896 for $1,800, and two years later sold his share of the business for $10,000. He retired to Florida and died in 1902. In 1916 the Bell system paid $2.5 million for the rights to the technology, and Strowger-style switches went on clicking through much of the 20th century. His widow maintained that he should have received a million dollars. In 1945, telephone company officials put a bronze plaque on his grave."
+  ],
+  "why": "Strowger's complaint was about a middleman who could quietly decide where your request ended up. We removed the operator, but search engines and app stores now sit in the same seat, and the same question applies to them.",
+  "src": {
+   "title": "MIT Technology Review: No Operator, Please",
+   "url": "https://www.technologyreview.com/2000/01/01/41433/no-operator-please/"
+  }
+ },
+ {
   "id": "2026-12-20-moe-berg-heisenberg",
   "date": "2026-12-20",
   "n": 1,
