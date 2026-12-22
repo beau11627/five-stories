@@ -1,5 +1,123 @@
 [
  {
+  "id": "2026-12-22-meitner-fission",
+  "date": "2026-12-22",
+  "n": 1,
+  "cat": "sci",
+  "label": "Science",
+  "kind": "From history",
+  "title": "The Christmas walk in the snow that split the atom",
+  "hook": "In December 1938, a refugee physicist and her nephew sat on a tree stump in the Swedish snow and worked out that a uranium atom had just been torn in two. Her name was left off the Nobel Prize.",
+  "body": [
+   "Picture a drop of water on a waxed table. Poke it and it wobbles. Stretch it far enough and it pinches in the middle, then breaks into two smaller drops that fly apart. Hold that picture, because one snowy Christmas it helped a physicist with no lab, no money and no country explain one of the biggest discoveries of the century.",
+   "Lise Meitner was born in Vienna in 1878 and earned a doctorate in physics there in 1906, at a time when about the only work open to a woman with that degree was teaching school. So she went to Berlin in 1907 and began a long partnership with the chemist Otto Hahn. She rose to lead a physics section at the Kaiser Wilhelm Institute, and in World War I she served as an X-ray nurse. Then, in July 1938, her Jewish ancestry caught up with her. She fled Nazi Germany carrying two small suitcases and took a post at the Nobel Institute in Stockholm, where she had almost nothing to work with.",
+   "Back in Berlin, Hahn and his colleague Fritz Strassmann kept up their experiments, firing neutrons (the uncharged particles inside an atom's core, or nucleus) at uranium. In December they found something that made no sense: what looked like barium, a much lighter element, among the products. Uranium was supposed to change only slightly when hit. Puzzled, Hahn wrote to Meitner.",
+   "Over Christmas, her nephew Otto Frisch, also a physicist, came to visit her in Sweden, and she showed him the letter. They went out into the snow, Frisch on skis and Meitner keeping pace on foot. Eventually they stopped and sat on a tree stump to calculate. Meitner suggested treating the nucleus like that wobbling drop of liquid. Frisch sketched it: a uranium nucleus jolted by a neutron, stretching, pinching at the waist and splitting into two pieces.",
+   "Then came the check. They worked out that the two fragments together should weigh a little less than the original nucleus, about a fifth of a proton's mass less. Using Einstein's rule that mass can turn into energy, E = mc², that missing sliver matched the roughly 200 million electron volts of energy the flying fragments would carry. For a single atom, that is an enormous punch. The numbers fit.",
+   "Frisch went back to Copenhagen and the two kept working by long-distance phone. He borrowed a word from biology, where a cell divides by \"fission,\" to name the process. Their paper went to the journal Nature in January, and the Danish physicist Niels Bohr carried the news across the Atlantic to America.",
+   "Hahn and Strassmann published their results without crediting Meitner. In 1944 Hahn alone received the Nobel Prize in Chemistry for the discovery of fission. Meitner, who had supplied the explanation on a tree stump in the snow, was never recognized by the Nobel committee for her part."
+  ],
+  "why": "Nuclear fission led to both nuclear power and the atomic bomb within a few years. Meitner's story is also one of the best-known cases of a woman scientist's central role being written out of a prize.",
+  "src": {
+   "title": "APS News: December 1938, Discovery of Nuclear Fission",
+   "url": "https://www.aps.org/apsnews/2007/12/december-1938-discovery-nuclear-fission"
+  }
+ },
+ {
+  "id": "2026-12-22-benford-digits",
+  "date": "2026-12-22",
+  "n": 2,
+  "cat": "math",
+  "label": "Math & computing",
+  "kind": "From history",
+  "title": "The grubby book pages that now help catch tax cheats",
+  "hook": "An astronomer noticed that the first pages of his logarithm book were filthier than the rest. That smudge pointed to a strange law of numbers that sat ignored for a century, until it became a tool for spotting faked tax returns.",
+  "body": [
+   "Before calculators, anyone who had to multiply big numbers kept a thick book of logarithm tables on the desk. A logarithm turns multiplication into addition, so you looked up each number, added the entries, and looked the answer back up. The books were organized by a number's leading digit: numbers starting with 1 at the front, numbers starting with 9 at the back.",
+   "In 1881 the Canadian-American astronomer and mathematician Simon Newcomb noticed something odd about these well-used books. The first pages were dirtier and more thumbed than the later ones. People, it seemed, were looking up numbers that began with 1 far more often than numbers that began with 9. He wrote a two-page note in the American Journal of Mathematics stating that the first significant figure \"is oftener 1 than any other digit.\" He gave no practical examples, and almost nobody noticed. Over the next hundred years his note was cited just six times.",
+   "In 1938 a man named Frank Benford, apparently unaware of Newcomb, found the same pattern and did the legwork. He gathered about 20,000 numbers from twenty different kinds of data, starting with the areas of rivers. Again and again, about 30 percent of the numbers began with 1, about 18 percent with 2, and so on down to under 5 percent for 9. If leading digits were evenly spread, each would get about 11 percent. The pattern got his name: Benford's law.",
+   "Why would nature play favorites? Imagine a town of 1,000 people growing steadily. It has to double to reach 2,000, so it spends a long time with a population starting with 1. Going from 8,000 to 9,000 is only a small step, so it passes quickly. Then it hits 10,000 and is back to a leading 1. Things that grow, shrink or vary over many sizes tend to linger in the 1s. In 1961 a mathematician named Pinkham showed a key property: this is the only leading-digit pattern that stays the same whether you measure in feet or meters, dollars or yen. In 1995 Theodore Hill went further, proving that if you mix numbers drawn from many different random sources, their leading digits drift toward Benford's pattern.",
+   "Then the law found a job. In his 1992 doctoral thesis, the researcher Mark Nigrini showed that Benford's law could help detect manipulated income tax returns filed with the IRS. Honest figures from real transactions tend to follow the pattern; numbers that people invent or nudge often do not. Today auditors use digit checks as a first-pass screen to decide which books deserve a closer look.",
+   "A deviation is not proof of fraud, only a reason to dig. And plenty of data, like numbers that are capped or assigned, never followed the law at all. But a smudge on the edge of a page, noticed by a man who was mostly looking at the stars, turned into one of the more useful surprises in statistics."
+  ],
+  "why": "Benford's law is a vivid classroom example of how a distribution can be far from uniform for a deep reason, and it remains a real screening tool in forensic accounting.",
+  "src": {
+   "title": "arXiv: Benford's law, a 'sleeping beauty' in the dirty pages of logarithmic tables",
+   "url": "https://arxiv.org/pdf/1702.00554"
+  }
+ },
+ {
+  "id": "2026-12-22-balds-eyesalve",
+  "date": "2026-12-22",
+  "n": 3,
+  "cat": "med",
+  "label": "Medicine",
+  "kind": "Recent · 2026",
+  "title": "A thousand-year-old eye remedy that germs struggle to resist",
+  "hook": "A recipe from a 10th-century English medical book calls for garlic, onion, wine and ox bile left in a brass pot for nine days. Scientists who brewed it found it kills drug-resistant bacteria, and in 2026 they learned why the germs can't easily dodge it.",
+  "body": [
+   "Think of a burglar facing a door with a single lock. Given enough tries, he will find the one key that opens it. Now picture a door with a dozen different locks, all of which have to be picked at once. That second door is a much better bet, and it turns out a medieval recipe works more like it than most modern drugs do.",
+   "The recipe comes from Bald's Leechbook, a 10th-century Anglo-Saxon medical text copied out by scribes. Like many books of its kind it mixes plausible remedies with dubious ones. One entry, now called Bald's eyesalve, was meant for a sty, an infection of an eyelash follicle. The instructions: combine garlic, onion or leek, wine and bile from a cow, put them in a brass vessel, and let the mixture stand for nine days.",
+   "In 2015 the microbiologist Freya Harrison and a team of scientists and historians decided to actually make it. To their surprise, the brew killed MRSA, a form of the common skin bacterium Staphylococcus aureus that shrugs off many standard antibiotics. It even worked against biofilms, the slimy, tightly packed colonies bacteria build that are notoriously hard to treat, in a lab model of a wound. A 2018 study by another team found that allicin, a compound from garlic, did most of the killing, that the onion or leek wasn't needed, and that the remedy also hit Pseudomonas aeruginosa, another dangerous germ, including a strain resistant to multiple drugs.",
+   "The newest work, reported in September 2026 in the journal mSphere, asked how the salve does it. The answer was: in many ways at once. It damaged the bacteria's outer membranes. It changed the activity of hundreds of Staph genes, including ones tied to building those membranes and to causing disease. At very low concentrations it cut down biofilm formation, and it jammed the chemical signals bacteria use to coordinate with one another.",
+   "That matters because of how resistance usually arises. Most modern antibiotics are a single molecule aimed at a single weak point in the bacterial cell. Bacteria multiply astonishingly fast, so sooner or later one of them carries a random mutation that changes that one weak point, survives the drug, and passes the change to its descendants. Hit the germ at one spot and you are, in effect, training it to dodge.",
+   "Then the researchers ran a test of stubbornness. Over two weeks, they let three harmful species of bacteria try to evolve resistance. Against ordinary single-molecule antibiotics, the microbes adapted until they could survive eight to sixteen times the original dose. Against the eyesalve they managed only slightly higher concentrations. With so many targets hit at once, a germ would need several lucky mutations simultaneously to escape. One outside microbiologist summed it up: \"The difference is remarkable.\"",
+   "Nobody is suggesting you brew this in your kitchen; Harrison has called that impractical. Instead, she suggests identifying the handful of key active molecules and combining them into a lab-made cocktail that copies the salve's many-pronged attack."
+  ],
+  "why": "Antibiotic-resistant infections kill more than a million people a year, and most of our drugs attack bacteria at a single point. A recipe from a thousand years ago is pointing toward a different strategy.",
+  "src": {
+   "title": "Science News: A medieval remedy could offer ideas for beating antibiotic resistance",
+   "url": "https://www.sciencenews.org/article/medieval-remedy-antibiotic-resistance"
+  }
+ },
+ {
+  "id": "2026-12-22-kfc-christmas-japan",
+  "date": "2026-12-22",
+  "n": 4,
+  "cat": "world",
+  "label": "World & culture",
+  "kind": "From history",
+  "title": "How a fried-chicken ad became Japan's Christmas dinner",
+  "hook": "In a country where Christmas isn't a holiday and under one percent of people are Christian, millions reserve a bucket of KFC weeks ahead for December 25. The man who helped start it later admitted part of the story was a fib.",
+  "body": [
+   "Every December, families across Japan place an order weeks in advance, sometimes two months ahead, then stand in lines that stretch around the block on Christmas Eve. They aren't waiting for a roast turkey. They are waiting for a bucket of Kentucky Fried Chicken, handed over by a statue of Colonel Sanders wearing a Santa suit.",
+   "It is a strange tradition on paper. Christmas is not a national holiday in Japan, and less than 1 percent of the population is Christian. But Western-style Christmas celebrations had been catching on since the late 1960s, and in 1970 KFC arrived, opening a trial store at Expo '70 in Osaka and then its first regular restaurant in Nagoya that November. Fried chicken was still something of a luxury, and the company wanted more people eating it.",
+   "How chicken got attached to Christmas depends on who is telling it. One version says a foreign customer complained she couldn't find turkey anywhere in Japan and would have to celebrate with KFC instead. Another says a Christian kindergarten nearby asked for fried chicken for its Christmas party, and for someone to deliver it dressed as Santa, and a store manager took the job. Takeshi Okawara, who later ran KFC Japan as president and chief executive from 1984 to 2002, says he was that manager, and he claims credit for dressing the Colonel statues as Santa too. KFC's own official history today names no single inventor.",
+   "What is certain is the campaign. On December 1, 1974, KFC launched \"Kurisumasu ni wa Kentakkii!\", meaning \"Kentucky for Christmas!\", offering a bucket of chicken and a bottle of wine for about the equivalent of ten dollars. It has run every year since. In 1985 came a three-layer Christmas Party Bucket designed to keep chicken, salad and ice cream each at the right temperature.",
+   "Okawara later confessed to a small piece of myth-making. When the broadcaster NHK asked him in the early days whether fried chicken was a Christmas tradition in the West, he said yes. In 2018 he told Business Insider that answer had been a lie. \"I still regret that,\" he said, adding that people like it anyway.",
+   "They certainly do. A 2014 report put KFC's December sales in Japan at 50 percent above the rest of the year, and in 2018 the chain took in about 6.9 billion yen in just the five days from December 21 to 25, roughly a tenth of its yearly revenue. The Colonel statues, which first appeared in Japan around 1971, have even acquired their own folklore: an urban legend called the \"Curse of the Colonel\" says Sanders cursed the Hanshin Tigers baseball team after fans celebrating their 1985 championship threw a statue into Osaka's Dotonbori River. It wasn't recovered until 2009."
+  ],
+  "why": "It is a striking case study in how a tradition can be invented almost overnight, by marketing plus a convenient story, and then feel ancient within a generation.",
+  "src": {
+   "title": "GaijinPot: The true story of why people in Japan eat KFC at Christmas",
+   "url": "https://blog.gaijinpot.com/the-true-story-of-why-people-in-japan-eat-kfc-at-christmas/"
+  }
+ },
+ {
+  "id": "2026-12-22-mariana-deep-eruption",
+  "date": "2026-12-22",
+  "n": 5,
+  "cat": "earth",
+  "label": "Earth science",
+  "kind": "Recent · 2026",
+  "title": "Volcanoes exploded nearly four miles down, where they shouldn't be able to",
+  "hook": "A robot sub diving into the Mariana Trench found the debris of explosive eruptions more than 6,000 meters below the surface, deeper than any found before, in a spot where scientists thought rock was too cold to melt at all.",
+  "body": [
+   "Shake a bottle of soda and keep the cap screwed on tight, and nothing happens. Twist the cap off and the gas inside bursts out as foam. Many volcanoes work the same way: gas dissolved in molten rock stays put under pressure, then expands violently as the magma rises, shattering it into fragments. The deep ocean is like a cap that never comes off. Under thousands of meters of water, the pressure should make lava ooze out quietly rather than explode.",
+   "That is why a find in the Mariana Trench in the western Pacific came as a surprise. In late 2024, researchers on an expedition supported by the US National Science Foundation sent the remotely operated vehicle system Jason/Medea into the trench near the Challenger Deep, the deepest known spot on the ocean floor, nearly 11,000 meters down. Jason can work to about 6,500 meters. At about 6,148 meters, more than 19,000 feet, it found thin, flat layers of pyroclastic rock, the shattered debris left by explosive eruptions.",
+   "According to the study, published in 2026 in Frontiers in Earth Science with Robert J. Stern of the University of Texas at Dallas among its authors, these are the deepest pyroclastic rocks documented anywhere in the ocean, beating the previous record by at least 500 meters. The fragments had flowed down the slopes but had not traveled far from wherever they erupted.",
+   "Ocean trenches are where the seafloor dives back into the Earth. Along the Mariana Trench, the Pacific plate bends downward and slides beneath the plate to its west, carving a gash deep enough to swallow Mount Everest with more than a mile of water to spare. Few places on the planet have been seen by human eyes or cameras less often, which is partly why something this unexpected could go unnoticed for so long.",
+   "The location made it doubly strange. The rocks sit in the forearc, the stretch of seafloor between the trench and the chain of volcanoes behind it. Here one tectonic plate is sliding beneath another, and that sinking slab of old seafloor chills the region. Temperatures in the mantle below are generally too low for rock to melt, so there shouldn't be much magma to erupt, let alone explosively.",
+   "The team has two leading ideas. The magma may have carried far more water than usual, enough gas to overpower the crushing weight of the ocean above. Or the upper plate may be stretching and thinning, letting hotter rock rise close enough to melt. The intense pressure at those depths probably also changes how such eruptions behave, in ways scientists don't yet fully understand.",
+   "There is still a missing piece: the vents themselves. \"We haven't identified the eruption sites yet,\" Stern said. Finding them will mean more dives into one of the least explored places on the planet."
+  ],
+  "why": "Most of Earth's volcanic activity happens underwater and unseen. Finding explosive eruptions where theory said they couldn't happen means our picture of how and where the planet's crust breaks open is still incomplete.",
+  "src": {
+   "title": "ScienceDaily: Robot submarine makes a record-breaking volcanic discovery in Earth's deepest ocean trench",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261208005148.htm"
+  }
+ },
+ {
   "id": "2026-12-21-newgrange-solstice",
   "date": "2026-12-21",
   "n": 1,
