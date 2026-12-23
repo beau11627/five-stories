@@ -1,5 +1,122 @@
 [
  {
+  "id": "2026-12-23-virginia-hall",
+  "date": "2026-12-23",
+  "n": 1,
+  "cat": "spies",
+  "label": "Spies",
+  "kind": "From history",
+  "title": "Rejected as a diplomat for her wooden leg, she became a master spy",
+  "hook": "The State Department wouldn't make Virginia Hall a diplomat because she had lost a leg. So she went to occupied France and built a spy network instead, limping on a prosthetic she called Cuthbert.",
+  "body": [
+   "In 1933, a young American consular clerk named Virginia Hall went hunting near Smyrna, the Turkish port now called İzmir. Her shotgun went off and hit her in the left foot. Gangrene set in, and surgeons amputated her leg below the knee. She learned to walk on a wooden prosthesis and, with a dry sense of humor, gave it a name: Cuthbert.",
+   "Hall had grown up in Baltimore, studied at Radcliffe, Barnard and universities in Europe, and spoke French, Italian and German. Her dream was to be a real diplomat, not a clerk. In 1937 the State Department turned her down, citing a rule against hiring people with disabilities. She appealed all the way to President Roosevelt and got no answer. In 1939 she quit.",
+   "When war came, she drove ambulances for the French army. After France fell in 1940, she made her way to Spain, where a chance meeting with a British intelligence officer led her to the Special Operations Executive, or SOE, the secret British agency created to run sabotage and resistance behind enemy lines. In August 1941 she arrived in Vichy France posing as a reporter for the New York Post. She was the first woman SOE agent to stay in France for a long stretch.",
+   "From Lyon she built a network code-named Heckler. Her recruits were not textbook spies. One was Germaine Guérin, who ran a brothel and passed along what German officers let slip there, along with safe rooms to hide people. Another was a gynecologist, Jean Rousset. Hall helped downed British airmen escape to Spain, and when French police raided a meeting of agents in Marseille that she had chosen to skip, she became one of the few SOE operatives in the region still free. In July 1942 she helped twelve captured agents break out of Mauzac prison, using smuggled tools and a key fashioned from sardine tins.",
+   "Her luck could not last. In August 1942 a priest secretly working for German military intelligence wormed his way into her circle of contacts, and arrests followed. In November 1942, as German troops swept into southern France, she fled by train to Perpignan and then crossed the Pyrenees on foot through snow, over a pass about 7,500 feet high, on her artificial leg. Before the climb she radioed London that Cuthbert might give her trouble. Headquarters replied: \"If Cuthbert troublesome, eliminate him.\"",
+   "She didn't stay out of France for long. SOE refused to send her back, so she joined the American Office of Strategic Services, the OSS. Unable to parachute because of her leg, she landed by boat in Brittany in March 1944, disguised as an older woman with gray hair. Working as a radio operator and organizer, she armed resistance groups and helped coordinate around 1,500 fighters in the Haute-Loire before liberation.",
+   "In 1945 she received the Distinguished Service Cross, the only one awarded to a civilian woman in World War II. She declined a public ceremony with President Truman, saying she was still operational. She later joined the young CIA, where, despite her record, she was often stuck at a desk and passed over for promotion. She retired in 1966 and died in 1982. Decades later, the CIA named a training facility after her."
+  ],
+  "why": "Hall's story is a sharp lesson in wasted talent: the same government that judged her unfit to be a diplomat later depended on her for some of the war's most dangerous work. Intelligence agencies now cite her as proof that the best operatives often don't fit the expected mold.",
+  "src": {
+   "title": "Wikipedia: Virginia Hall",
+   "url": "https://en.wikipedia.org/wiki/Virginia_Hall"
+  }
+ },
+ {
+  "id": "2026-12-23-earthrise",
+  "date": "2026-12-23",
+  "n": 2,
+  "cat": "astro",
+  "label": "Astronomy",
+  "kind": "From history",
+  "title": "The photo nobody planned, taken on Christmas Eve from the Moon",
+  "hook": "Apollo 8's crew went to study the Moon. Then, on their fourth trip around it, Earth rose over the horizon, and one astronaut scrambled for color film.",
+  "body": [
+   "Picture the most expensive camping trip in history, and the campers spend the whole time staring at the ground. That was the plan for Apollo 8 in December 1968. Frank Borman, Jim Lovell and Bill Anders were the first people ever to fly to the Moon and circle it, and their schedule was packed with work: photographing and studying the gray lunar surface below. Earth was not the subject.",
+   "On December 24, the spacecraft swung around from the Moon's far side on its fourth orbit. Anders was at a side window when something blue and white slid up over the lunar horizon. He reacted the way anyone would. \"Oh my God, look at that picture over there!\" he said. \"There's the Earth comin' up.\"",
+   "The moment was completely unplanned. Anders grabbed a specially built Hasselblad camera loaded with black-and-white film and took a shot. Then he asked Lovell to hand him a roll of color film. He fired off two color frames. One of them, catching about 1/250 of a second, became the photograph known as Earthrise: a half-lit blue planet hanging above a barren, cratered horizon.",
+   "From where Anders sat, the scene was actually turned on its side, with the Moon's horizon running up and down. The picture is usually rotated so the lunar surface sits along the bottom like a landscape, which is why it looks like a sunrise. In the color frame, the line between day and night cuts across Africa, while the Americas lie under swirls of cloud.",
+   "That same Christmas Eve, the crew broadcast live television from lunar orbit. NASA's only guidance, according to the agency, was to do something appropriate. The three men took turns reading the opening verses of Genesis to an audience estimated at half a billion people, the largest television audience up to that time. Lovell remarked that the vast loneliness out there made you appreciate what you had back on Earth. The next day, after the engine burn that sent them home, he radioed Mission Control: \"Please be informed there is a Santa Claus.\"",
+   "The photograph took on a life of its own. President Johnson reportedly sent a print to every world leader. Writers have credited it with energizing the young environmental movement, because it showed the whole planet as a single, fragile object with no borders visible. Earlier images of Earth from rockets had been fuzzy fragments; this was the whole world, sharp and in color.",
+   "Years later, Anders said in an oral history that he wished he had taken more pictures. The crew had traveled all that way to examine the Moon, and the image people remember is the one that looked back home."
+  ],
+  "why": "Earthrise shows how much of discovery is accidental: the most influential image of the space age wasn't on the checklist. It still shapes how people picture the planet in debates about climate and the environment.",
+  "src": {
+   "title": "History.com: The Story Behind the Earthrise Photo",
+   "url": "https://www.history.com/articles/earthrise-photo-apollo-8-anders-1968"
+  }
+ },
+ {
+  "id": "2026-12-23-polynesian-genomes",
+  "date": "2026-12-23",
+  "n": 3,
+  "cat": "world",
+  "label": "World & culture",
+  "kind": "Recent · 2026",
+  "title": "Hawaii's first settlers may have sailed from Easter Island, 4,300 miles away",
+  "hook": "Native Hawaiians and the people of Rapa Nui live farther apart than New York and London. Their genomes say they are each other's closest relatives among the remote islands of Polynesia.",
+  "body": [
+   "Imagine a jar of mixed marbles. Scoop out a handful, carry it to a new table, and the colors in your handful won't quite match the jar. Scoop a smaller handful from that one and carry it farther, and the mix drifts again. Repeat a few times and the last handful looks quite different from the original jar, but you can still trace which handful it came from. Geneticists call this a founder effect: a small group that leaves to start a new population carries only part of the old group's genetic variety.",
+   "In October 2026, a team led by Alexander Ioannidis of Stanford and Keolu Fox of UC San Diego used that idea to reconstruct one of the greatest feats of human navigation. They published their study in the journal Science, where it made the cover. The team analyzed the whole genomes of about 1,050 people from across Polynesia, including five island groups in French Polynesia, Rapa Nui (Easter Island), Samoa, Tonga and Native Hawaiians.",
+   "First they filtered out the stretches of DNA that came from more recent European and Asian ancestry. Then they compared long matching segments shared between people on different islands. The longer the shared stretch, the more recently two groups had common ancestors, because each generation chops these stretches into smaller pieces.",
+   "The surprise was who matched whom. Among the remote island populations studied, Native Hawaiians and the people of Rapa Nui turned out to be the most closely related, even though their islands sit roughly 7,000 kilometers apart, more than 4,300 miles of open Pacific. Each is more than 3,000 kilometers from the nearest other inhabited Polynesian island. The researchers concluded that Hawaii was settled by seafarers from Rapa Nui, part of an ultravoyaging population whose deeper roots trace to Mangareva, a small island group in French Polynesia.",
+   "The genetic marbles also record how the settlement happened: as a chain of small founding groups, perhaps a few hundred people at a time, over a few centuries, with Hawaii near the end of the chain. The repeated narrowing left founder effects in Eastern Polynesians more than ten times stronger than those seen in the Amish. For Tahiti, the best-sampled island, the team estimated a founding group of about 800 adults arriving around the year 1070. The data also show a steep population crash in the 1700s, after European contact.",
+   "Fox, who is Native Hawaiian, described the pattern as nested like Russian dolls, and the researchers stress it reflects repeated voyaging among islands rather than a single one-way migration. The study also has a practical side. Three gene variants linked to rare inherited disorders, affecting the eyes and kidneys, are carried by about 2 to 3 percent of the Eastern Polynesians studied, enough to meet standard thresholds for recommending screening. One kidney-related variant is absent from a global database of more than 800,000 people."
+  ],
+  "why": "The study turns DNA into a ship's log for voyages made without writing or instruments, and it argues that Pacific Islanders, long overlooked in genetic research, need their own screening guidelines.",
+  "src": {
+   "title": "Stanford Report: Genetic study traces where Native Hawaiians came from",
+   "url": "https://news.stanford.edu/stories/2026/10/genetic-study-native-hawaiians"
+  }
+ },
+ {
+  "id": "2026-12-23-just-judges",
+  "date": "2026-12-23",
+  "n": 4,
+  "cat": "art",
+  "label": "Art",
+  "kind": "From history",
+  "title": "A dying banker said he alone knew where the stolen masterpiece was",
+  "hook": "In 1934 thieves pried a panel off one of Europe's most famous paintings. The man police blamed whispered a clue on his deathbed, and the panel has never been found.",
+  "body": [
+   "The Ghent Altarpiece is a huge folding painting of hinged wooden panels, completed around 1432 by Jan van Eyck, possibly with his brother Hubert. It sits in Saint Bavo's Cathedral in Ghent, Belgium. One of its panels, the lower left one called The Just Judges, showing a group of richly dressed horsemen, has been missing for more than ninety years.",
+   "On the morning of April 11, 1934, the cathedral's sexton found the lock on the altarpiece's chapel forced. The Just Judges was gone, along with a painted figure of John the Baptist from the back of the same panel. The thief had removed the iron hinges to lift the panels from their frames, and left a note in French: \"Taken from Germany by the Treaty of Versailles.\" That was a jab at history. Some of the altarpiece's panels had been in a Berlin museum before World War I, and the treaty after the war forced Germany to return them. While in Berlin, the panels had been sawn in half lengthwise, which made them much easier to steal.",
+   "Nineteen days after the theft, the Bishop of Ghent received a ransom letter demanding one million Belgian francs, signed with the initials D.U.A., and threatening to destroy the panels. The Belgian government refused to pay. To prove good faith, the ransomer mailed a luggage receipt for Brussels-North railway station. When the bishop's side presented it, a clerk handed over a large rectangular package. Inside was John the Baptist, unharmed. Police later sent a parcel through a priest acting as go-between, but it held only 25,000 francs, not a million. The letters kept coming until October.",
+   "Then, in November 1934, a 57-year-old former sexton named Arsène Goedertier, who ran a small bank office in Wetteren, collapsed with a heart attack after giving a speech. On his deathbed, he told his lawyer that he alone knew where the stolen panel was, and pointed him toward a folder in his desk. The lawyer found carbon copies of the ransom letters and an unsent note saying the panel rested in a place where it could not be removed without attracting public attention. There was no panel.",
+   "That last line has fueled treasure hunts ever since. Was it hidden inside the cathedral itself? Investigators have scanned the building with X-rays to a depth of ten meters and found nothing. Theories point to accomplices, possibly one of the cathedral's custodians, and many people have claimed to know the hiding place. A Ghent police detective is still assigned to the case.",
+   "Today a copy hangs in the panel's place. Belgian restorer Jef Van der Veken painted it in 1945, working from a 16th-century copy and using an old wooden shelf as his support. He slipped in a quiet signature: one of the horsemen wears the face of King Leopold III, who was on the throne when the original vanished."
+  ],
+  "why": "The case shows how a single theft can outlast every witness, and why art crime units still treat cold cases as open. It also connects to today's debates over looted art and who owns cultural treasures.",
+  "src": {
+   "title": "Wikipedia: The Just Judges",
+   "url": "https://en.wikipedia.org/wiki/The_Just_Judges"
+  }
+ },
+ {
+  "id": "2026-12-23-sandhoppers",
+  "date": "2026-12-23",
+  "n": 5,
+  "cat": "env",
+  "label": "Environment",
+  "kind": "Recent · 2026",
+  "title": "Inch-long beach hoppers shovel as much sand as a river carries",
+  "hook": "Scientists left metal frames on a California beach overnight. By morning, some had vanished under sand dug up by tiny crustaceans most beachgoers never notice.",
+  "body": [
+   "Along the kelp line of a California beach live sand hoppers, shrimp-like crustaceans about the size of a fingernail. By day they hide under washed-up seaweed or burrow 4 to 12 inches into the sand. At night they come out to feed on rotting kelp. They look far too small to matter to the shape of a beach. A team at UC Santa Barbara decided to measure whether that was true.",
+   "The key to their importance is a quirk of behavior. Most burrowing animals dig a home and reuse it. Sand hoppers dig a fresh burrow every day, because they are picky about moisture. Sand that is soaked collapses around them, and dry sand above the high-tide line won't hold a tunnel. They need the damp band in between, which marine scientist David Hubbard called a \"Goldilocks sweet spot.\" So every day, they dig again.",
+   "For the experiment, Hubbard and physical geographer Tim Baxter, then a postdoctoral researcher at UCSB and now at Oxford, went to Isla Vista Beach, a narrow strip of sand backed by bluffs right next to campus, after a summer high tide. UCSB marine scientists Kyle Emery and Jenny Dugan were part of the team as well. They marked 21 small plots with metal frames in the hoppers' favorite zone and left them overnight. The next morning, some frames were completely buried. Hubbard said the team was glad they had stuck flags beside them just in case.",
+   "The team said they were genuinely surprised by how much sand had moved in a single night. They collected and weighed the sand the hoppers had thrown up, then scaled their results across about 15 miles of Southern California coastline. Their estimate: the animals can excavate up to 110 pounds of sand per meter of shoreline per day. That is comparable to the sand carried along the coast by waves and currents, and to the daily sediment loads of some major Southern California rivers. Hubbard said the hoppers have \"one of the highest rates of bioturbation\" on the planet, using the scientific term for living things churning up soil or sediment.",
+   "The digging does more than move sand. Burrows pull kelp and dead animals underground, where other organisms can feed on them, and they let oxygen into the sand for microbes. The hoppers themselves are food for shorebirds and fish. Their excavations also loosen and roughen the beach surface, making it easier for wind and water to shift sand, which may influence how dunes form.",
+   "The study, titled with some wit \"Mega Mounders,\" was published in September 2026 in the Journal of Geophysical Research: Earth Surface. Baxter noted that geologists tend to treat animals' effects on landscapes as temporary, local and small. The hoppers suggest that, at least on beaches, the little diggers deserve a place in the models alongside wind and waves."
+  ],
+  "why": "Coastal communities increasingly rely on dunes as natural defenses against flooding and sea level rise, so understanding everything that moves beach sand, including animals, could change how beaches are managed.",
+  "src": {
+   "title": "EurekAlert: Tiny beach-dwelling crustaceans are big-time sand movers",
+   "url": "https://www.eurekalert.org/news-releases/1144297"
+  }
+ },
+ {
   "id": "2026-12-22-meitner-fission",
   "date": "2026-12-22",
   "n": 1,
