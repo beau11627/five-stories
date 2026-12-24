@@ -1,5 +1,122 @@
 [
  {
+  "id": "2026-12-24-gage-manuscript",
+  "date": "2026-12-24",
+  "n": 1,
+  "cat": "hist",
+  "label": "History",
+  "kind": "Recent · 2026",
+  "title": "Henry VIII's monastery wrecker secretly kept a forbidden book",
+  "hook": "Sir John Gage helped strip England's monasteries for the king. Six lost pages, found misfiled in a Brighton archive, suggest he quietly saved one of the very books he was supposed to destroy.",
+  "body": [
+   "Somewhere along the way, a medieval book lost six pages. The book itself ended up at Yale University's Beinecke Library in Connecticut. The pages ended up in a box at an archive called The Keep in Brighton, England, roughly 3,500 miles away. They had been left off the box's contents list, so for nearly a century nobody knew they were there. This year two scholars finally put the halves back together, and the trail led to one of the last men you would expect to protect such a book.",
+   "The book is a copy of Nicholas Love's Mirror of the Blessed Life of Jesus Christ, a retelling of Christ's life written in English in the early 1400s. It was popular in its day, and about 65 copies survive. But it also taught distinctly Catholic ideas, including the real presence of Christ in the Eucharist and the need to confess your sins out loud to a priest. When Henry VIII broke with Rome, those teachings turned a devotional bestseller into a dangerous thing to own.",
+   "The man whose name ties the pieces together is Sir John Gage, who lived from 1479 to 1556. He was about as close to the machinery of the English Reformation as a person could be: Constable of the Tower of London, a member of the Privy Council, and vice-chamberlain to the king. He organized the dissolution of the monasteries across Surrey, Kent and Sussex, gathering their property for the Crown. His own country house, Firle Place, was built partly with stone taken from Lewes Priory. Yet through all of it, Gage stayed Catholic.",
+   "The match was made by Katie Walter of the University of Sussex and James Wade of Girton College, Cambridge, who published it in the journal Notes and Queries. The Yale manuscript, catalogued as Takamiya MS 20, has a gap just before its passage on confession to a priest. The handwriting on the Brighton pages matched the scribe who copied the Yale book, and their text filled the gap exactly.",
+   "Then came the telling detail. The book's final page carries a list of what appear to be earlier owners, including two religious women, and among those names is Gage's own signature. That suggests the manuscript once belonged to a monastic house before it reached him. Wade allows two possibilities: Gage took it from a monastic library himself, or it passed through other hands first. Either way, as Wade put it, \"he kept it safe when he was meant to destroy books precisely like this one.\"",
+   "The paper trail after that is a slow drift through institutions. The pages came loose sometime after Gage owned the book but before it was rebound in the 19th century. The book was sold at Christie's in 1976 to the collector Toshiyuki Takamiya and went to Yale in 2017. The pages stayed with the Gage family's papers: in 1929 the family lent 46 boxes of documents to the Sussex Archaeological Society, the boxes moved to the East Sussex Record Office in 1982, and they arrived at The Keep in 2013. Walter described the fragment as \"hiding in plain sight.\"",
+   "Nobody can say exactly what Gage was thinking. But his signature sits in a book whose message his king had made perilous, in a house built from a priory he helped empty, and he held on to it."
+  ],
+  "why": "Revolutions are carried out by people with private loyalties of their own, and sometimes the only evidence of those loyalties is a misfiled scrap that patient comparison of handwriting and text can bring back to light.",
+  "src": {
+   "title": "University of Cambridge",
+   "url": "https://www.cam.ac.uk/stories/henry-viii-dissolution-enforcer-stashed-catholic-manuscript"
+  }
+ },
+ {
+  "id": "2026-12-24-fessenden-christmas-eve",
+  "date": "2026-12-24",
+  "n": 2,
+  "cat": "tech",
+  "label": "Technology",
+  "kind": "From history",
+  "title": "Radio's first Christmas Eve broadcast, and the doubts that followed",
+  "hook": "Every December, Reginald Fessenden gets credit for the first radio broadcast: music and a Bible reading sent to ships at sea on Christmas Eve 1906. Historians still argue over whether it happened that night at all.",
+  "body": [
+   "Imagine being a wireless operator on a ship in 1906, headphones on, expecting the usual clicks of coded messages, and instead hearing a man's voice, then a record playing, then a violin. That is the scene in one of radio's best-loved origin stories, said to have taken place on Christmas Eve from a tall transmitter tower at Brant Rock, on the Massachusetts coast. The man behind it was Reginald Fessenden. Whether that particular night happened the way he described is another question.",
+   "Fessenden was born in 1866 in East Bolton, in what is now Quebec, and grew up mostly in Ontario. In 1886 he went to New York looking for work with Thomas Edison, was hired as an assistant tester at Edison Machine Works, and was promoted twice within the year. His great idea was to send sound itself over radio by shaping the strength of a continuous signal, a method now called amplitude modulation, or AM. He used a high-frequency alternator built by General Electric, essentially a spinning generator fast enough to produce a radio wave, with a microphone wired into the antenna. On December 21, 1906, he gave an invited demonstration sending voice between Brant Rock and Plymouth, about 11 miles away, and Scientific American reported it the following month.",
+   "The Christmas Eve story comes from a letter Fessenden wrote in 1932 to S.M. Kintner, a Westinghouse vice president. In it he described a program that opened with a short speech, then a phonograph recording of Handel's Largo, a violin solo, a verse he sang himself, a reading from the Bible, and Christmas wishes, with a promise of another broadcast on New Year's Eve. He said the show had been announced three days ahead to ships of the U.S. Navy and the United Fruit Company, and that it was heard as far away as Norfolk, Virginia. His widow, Helen, reprinted the letter in her 1940 biography of him, and the tale took off.",
+   "In 2006, a century later, the radio historian James O'Neal laid out the case against it. No newspaper reported the broadcast at the time, and none did for roughly 25 years. A radio operator's log kept at Sayville, New York, shows no Brant Rock entries on December 24 or 31. Fessenden's own 1925 list of achievements dated his broadcasting to 1907, and his calendar books from 1906 and 1907 are silent on it. O'Neal suggested that Fessenden, in failing health, may have embellished the real December 21 demonstration.",
+   "Other historians pushed back. Donna Halper found that the story was told earlier than the letter: a Westinghouse executive, Harry P. Davis, credited Fessenden with the Christmas Eve broadcast in a Harvard talk in 1928. She noted that Boston papers that December were absorbed in a fight between rival telephone companies, and that a heavy snowstorm days before Christmas made the trip to remote Brant Rock unappealing. A century on, she argued, silence in the record cannot prove a negative.",
+   "Fessenden's later years were bruising. The board of his company dismissed him in 1911, and the legal fight that followed was not settled until 1928. He went on to research for the Submarine Signal Company that fed into sonar, and he collected more than 500 patents. He died in Bermuda in July 1932, the same year he wrote the letter that made his Christmas Eve famous."
+  ],
+  "why": "Many celebrated 'firsts' rest on a single recollection written decades later, and testing one against logs, newspapers and diaries is the same careful source-weighing any analyst or historian has to do.",
+  "src": {
+   "title": "Radio World",
+   "url": "https://www.radioworld.com/news-and-business/fessenden-worlds-first-broadcaster"
+  }
+ },
+ {
+  "id": "2026-12-24-rosenhan-pseudopatients",
+  "date": "2026-12-24",
+  "n": 3,
+  "cat": "psych",
+  "label": "Psychology",
+  "kind": "From history",
+  "title": "The experiment that fooled psychiatrists may have fooled everyone",
+  "hook": "In 1973, a psychologist reported that healthy volunteers got themselves committed by claiming to hear a voice say a few words. Decades later, a journalist hunting for those volunteers could find only two.",
+  "body": [
+   "Suppose you walked into a psychiatric hospital and told the staff you were hearing a voice. It said words like \"empty,\" \"hollow\" and \"thud.\" You mention nothing else odd about yourself, and once admitted, you behave completely normally. How long until someone notices you are fine? That was the test at the heart of one of the most famous studies in the history of psychology.",
+   "Its author, the psychologist David Rosenhan, published it in the journal Science in 1973 under the title \"On Being Sane in Insane Places.\" He reported that eight healthy people, himself among them, had used that single invented symptom to get admitted to 12 hospitals across the United States. Usually they were diagnosed with schizophrenia. None were caught as frauds by the staff, and they were eventually released with their illness described as \"in remission,\" as if it had merely gone quiet. Rosenhan's own stay lasted nine days.",
+   "He added a second twist. One prestigious hospital, having heard the results, was told to expect pseudopatients over the next three months. Of 193 new arrivals in that time, staff flagged more than twenty as likely fakes. Rosenhan had sent none. The message seemed clear: psychiatric diagnosis could not reliably tell sick from well in either direction.",
+   "The paper landed with enormous force. It helped spur the closing of many American psychiatric institutions and a push for more rigorous diagnosis. The psychiatrist Robert Spitzer used the moment to drive a sweeping revision of psychiatry's diagnostic manual, which became the DSM-III, built around checklists of specific criteria a doctor could tick off one by one.",
+   "Then, decades later, the journalist Susannah Cahalan went looking for the volunteers. In her 2019 book, The Great Pretender, she reported that she could identify only two: Bill Underwood and Harry Lando. Lando had actually had a fairly positive hospital stay, and he had been left out of the paper, appearing only in a footnote. When Cahalan found Rosenhan's own records from Haverford State Hospital, they did not match his published account. They described him reporting suicidal feelings and saying he put copper pots over his ears, far more than a few odd words. A quoted passage about his relationship with his mother, she concluded, was invented. Even small details drifted: a count of pills that patients secretly discarded was 2,000 in the paper and 5,000 in an interview. His publisher eventually sued to get back an advance for a book he never delivered.",
+   "The picture is not entirely one-sided. Underwood is skeptical of Cahalan's conclusions and says his own experience matched what the paper described. Cahalan herself believes Rosenhan probably fabricated some of his data, yet still says he \"exposed something real\" about how labels can shape what doctors see."
+  ],
+  "why": "A single vivid study can reshape a whole field before anyone checks it; the case is a vivid lesson in why sample sizes, missing data and replication matter, the same ideas at the core of any statistics course.",
+  "src": {
+   "title": "Science History Institute: Distillations",
+   "url": "https://www.sciencehistory.org/stories/distillations-pod/the-fraud-that-transformed-psychiatry/"
+  }
+ },
+ {
+  "id": "2026-12-24-wetapunga-recovery",
+  "date": "2026-12-24",
+  "n": 4,
+  "cat": "wild",
+  "label": "Wildlife",
+  "kind": "Recent · 2026",
+  "title": "How New Zealand bred its heaviest insect back from the brink",
+  "hook": "By the 1990s, the wētāpunga, a giant relative of crickets, survived on a single island. Fifteen years of zoo nurseries and patient releases have put more than 11,000 back into the wild.",
+  "body": [
+   "Think of a cricket, then imagine its heavyweight cousin. That is the wētāpunga, the largest of New Zealand's giant wētā and the heaviest member anywhere in the world of the insect order that includes grasshoppers and crickets. For most of the last century it was quietly vanishing. A scientific paper published this year lays out, step by step, how it was brought back.",
+   "The trouble began when European settlers cleared land for farming and brought rats, stoats and other pests with them. An insect that had lived with few ground predators suddenly faced a whole new set of hunters. By the 1990s the wētāpunga had disappeared from every place it was known except one: Te Hauturu-o-Toi, also called Little Barrier Island. A recovery plan from New Zealand's Department of Conservation in that decade listed it among the country's most threatened species.",
+   "The obvious fix, moving some wild wētāpunga to other safe islands, was ruled out. Surveys from 2005 to 2009 found the Little Barrier population was too small to take animals from directly. So conservationists tried something slower. They collected a small number of wētāpunga and started a breeding colony at Butterfly Creek. Its first offspring were released on Motuora Island in 2010 and Tiritiri Matangi Island in 2011.",
+   "In 2012 Auckland Zoo opened a second colony and set about refining how to raise the insects at scale, eventually rearing young wētā together in communal nurseries. From 2014 to 2025 the zoo alone bred and released 8,874 of them. Across both facilities, the program carried out 45 separate releases of more than 11,000 wētāpunga to 10 new sites: eight predator-free islands in the Hauraki Gulf and the Bay of Islands, plus two fenced sanctuaries on the mainland.",
+   "The real test was whether the released insects would keep going without help. On Motuora and Tiritiri Matangi, careful monitoring has now confirmed at least four generations born in the wild, the benchmark used internationally to call a population established. The species' official status has shifted from Nationally Endangered in 2004 to Nationally Increasing in 2022.",
+   "The work was a joint effort. Ngāti Manuhiri, the iwi that holds traditional authority over Little Barrier Island, are the species' guardians and regard it as a taonga, a treasure. Local restoration groups raised money and helped with releases and monitoring. The study, led by Chris Green, an honorary research associate with the Department of Conservation, appeared in the New Zealand Journal of Zoology. Green calls it one of the most comprehensive case studies of breeding an invertebrate for conservation, and he summed up the result simply: \"The future of wētāpunga is looking bright.\"",
+   "He already has candidates for the next rescue, including the Canterbury knobbled weevil and several native stag beetles. If the recipe holds, some of New Zealand's least glamorous animals may get the same second chance."
+  ],
+  "why": "Conservation breeding usually focuses on birds and mammals; this carefully documented success gives a working recipe for saving threatened insects and other invertebrates.",
+  "src": {
+   "title": "New Zealand Department of Conservation",
+   "url": "https://www.doc.govt.nz/news/media-releases/2026-media-releases/science-paper-outlines-blueprint-for-successful-giant-weta-recovery/"
+  }
+ },
+ {
+  "id": "2026-12-24-fortune-cookie-japan",
+  "date": "2026-12-24",
+  "n": 5,
+  "cat": "food",
+  "label": "Food",
+  "kind": "From history",
+  "title": "The 'Chinese' fortune cookie was born in Japan",
+  "hook": "America's most famous Chinese-restaurant treat traces back to sesame-and-miso crackers baked near a Kyoto shrine, and it changed hands because of World War II.",
+  "body": [
+   "The ritual is familiar: the check arrives at the end of a Chinese takeout dinner with a couple of crisp, folded cookies, and everyone cracks one open to read a fortune aloud. It feels like a little piece of Chinese tradition. In fact, the author Jennifer 8. Lee, who traced the cookie's history in The Fortune Cookie Chronicles, calls it distinctly American, and its roots run not to China but to Japan.",
+   "In the late 1990s a Japanese researcher, Yasuko Nakamachi, found a family bakery, generations old, near a popular Shinto shrine just outside Kyoto. It was still making tsujiura senbei, or fortune crackers. They were recognizably the same shape as the American cookie, but larger and browner, flavored with sesame and miso instead of vanilla and butter, and the paper fortune was tucked into the fold on the outside, pinched in the cookie's arms rather than hidden inside. Nakamachi also turned up storybooks from 1878 with illustrations of an apprentice making the crackers on hand-held grills like the ones those Kyoto bakers still used.",
+   "The cookie crossed the Pacific with Japanese immigrants. The first place in the United States known to serve it was the Japanese Tea Garden in San Francisco's Golden Gate Park, run by Makoto Hagiwara, in the early 1900s. Its cookies came from a local bakery, Benkyodo, which claims it introduced the vanilla-and-butter flavor and built a machine to make them in quantity around 1911. Los Angeles had rival claimants: Seiichi Kito of the Fugetsu-do bakery said the idea came from omikuji, the fortune slips sold at Japanese temples and shrines, and David Jung of the Hong Kong Noodle Company said he invented the cookie in 1918. In 1983, a mock tribunal in San Francisco called the Court of Historical Review ruled for Hagiwara. Los Angeles condemned the decision.",
+   "So how did a Japanese cracker end up in Chinese restaurants? Part of the answer is that many Japanese immigrants ran Chinese restaurants, because American diners of the era wanted chop suey, chow mein and egg foo young, not raw fish. Lee suggests that Americans' expectation of a dessert helps explain why restaurants began handing out fortune cookies with the check.",
+   "The decisive turn came with World War II. After Pearl Harbor, Executive Order 9066 sent more than 100,000 Japanese Americans to internment camps, including the families who made fortune cookies, and their bakeries closed. Chinese American entrepreneurs filled the gap, and by the war's end the cookie was tied to Chinese food across the country.",
+   "Mass production finished the job. Edward Louie invented a fortune cookie machine in the late 1960s, and today about 3 billion are made each year, with one company, Wonton Food, turning out more than 4.5 million a day. In 2005, 110 people won about $19 million between them in a Powerball drawing using the lucky numbers printed on fortune slips, prompting authorities to briefly look into the company. Using the cookie as shorthand for Chinese culture, Lee argues, is misleading."
+  ],
+  "why": "Food traditions often carry hidden histories of migration and politics; this one changed its national identity because of a wartime policy, not a recipe.",
+  "src": {
+   "title": "Wikipedia: Fortune cookie",
+   "url": "https://en.wikipedia.org/wiki/Fortune_cookie"
+  }
+ },
+ {
   "id": "2026-12-23-virginia-hall",
   "date": "2026-12-23",
   "n": 1,
