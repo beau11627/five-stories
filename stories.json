@@ -1,5 +1,124 @@
 [
  {
+  "id": "2026-12-25-scone-christmas-heist",
+  "date": "2026-12-25",
+  "n": 1,
+  "cat": "hist",
+  "label": "History",
+  "kind": "From history",
+  "title": "Four students, two old Fords, and a 336-pound Christmas theft",
+  "hook": "On Christmas morning 1950, four Glasgow students slipped into Westminster Abbey and carried off the stone English and British monarchs had been crowned over for six centuries. It broke in half on the way out.",
+  "body": [
+   "Picture a slab of reddish sandstone about the weight of two grown men, so unremarkable you could walk past it in a quarry. Since 1296, when the English king Edward I took it from Scone Abbey in Scotland, it had sat inside a wooden coronation chair built for it in Westminster Abbey. Every English, and later British, monarch had been crowned sitting over it. To many Scots it was the Stone of Destiny, and it was in the wrong country.",
+   "In December 1950, a 25-year-old University of Glasgow student named Ian Hamilton decided to bring it home. He recruited three others, Kay Matheson, Gavin Vernon and Alan Stuart, all members of the Scottish Covenant Association, a group campaigning for a Scottish parliament. A few days before Christmas they drove to London in two elderly Ford Anglias, a trip that took eighteen hours.",
+   "The first try failed. Hamilton hid inside the Abbey before closing time, planning to let the others in later, but a night watchman found him. Hamilton claimed he had been locked in by accident, and the watchman, believing him, simply put him out. The next night, at around 4 a.m. on Christmas morning, the three men forced a door at Poets' Corner while Matheson waited in a car. They pulled the stone out from beneath the chair and began dragging it across the floor on Hamilton's coat. Then it broke in two.",
+   "What followed reads like a farce. Hamilton ran with the smaller piece, about 90 pounds, to Matheson's car. A policeman appeared at the end of the lane, so the two pretended to be a courting couple. The officer stopped to chat, despite the hour, and let them go. Back at the Abbey, Hamilton found that Vernon and Stuart had fled, thinking they had been abandoned, and that his car keys had fallen out of his coat. He went back into the dark church, found them, and wrestled the larger piece into a car boot by himself, so heavy the springs sagged. At dawn he spotted his two friends walking near the Old Kent Road.",
+   "The authorities closed the border between England and Scotland for the first time in about 400 years. Meanwhile the big piece lay hidden in a field in Kent, and the small one sat in a friend's garage in the Midlands. On New Year's Eve, Hamilton and friends went back for the Kent piece, only to find a group of travelers camped on top of it. They talked the travelers into helping them lift it into the car. In Glasgow, a stonemason joined the halves back together.",
+   "Keeping it proved harder than taking it. A few months later the Covenant Association decided to give it back, and on April 11, 1951, the stone was found at the ruined Arbroath Abbey, where the Declaration of Arbroath was made in 1320. Police identified all four students, but the government chose not to prosecute, judging it not in the public interest. The Attorney General, Sir Hartley Shawcross, condemned it in Parliament as \"vulgar acts of vandalism.\"",
+   "In Scotland the students became folk heroes, and the episode gave the cause of Scottish self-rule a burst of attention at a time when the Scottish National Party had won less than one percent of the vote. In 1996 the stone was formally returned to Scotland, though it went back to Westminster Abbey for a while for the coronation of Charles III in 2023. Hamilton became a prominent criminal lawyer. Of the raid, he later said that doing something for your country that \"spills not a drop of blood\" was something to be proud of."
+  ],
+  "why": "A small, bloodless stunt can shift how a nation talks about itself; the stone's journey home in 1996 came amid the same push for Scottish self-government that the students had dramatized.",
+  "src": {
+   "title": "University of Glasgow",
+   "url": "https://gla.ac.uk/explore/avenue/ourpast/thedaringcaptureofthestoneofdestiny"
+  }
+ },
+ {
+  "id": "2026-12-25-pompeii-unfinished-wall",
+  "date": "2026-12-25",
+  "n": 2,
+  "cat": "eng",
+  "label": "Engineering",
+  "kind": "Recent · 2025",
+  "title": "A half-built wall in Pompeii shows how Roman concrete heals itself",
+  "hook": "Vesuvius froze a Roman building crew mid-job in 79 CE, with their piles of dry ingredients still waiting. Those piles settled an argument with the most famous architecture book of the ancient world.",
+  "body": [
+   "Imagine walking onto a building site the morning after the crew vanished: tools lying where they were dropped, a wall standing half finished, heaps of sand and stone sorted and ready for the next batch. That is roughly what archaeologists found in a recently excavated corner of Pompeii, where the eruption of Mount Vesuvius in 79 CE buried a construction project in the middle of the work. MIT materials scientist Admir Masic calls it a \"time capsule.\"",
+   "Masic had a particular question in mind. Roman concrete is famous for lasting, and modern concrete, as Masic notes, generally has no built-in way to repair itself. In 2023 his team had proposed an explanation, based on samples from an old city wall in Priverno, south of Rome. The key ingredient in Roman concrete is lime, made by baking limestone into a caustic powder called quicklime. You can add water to quicklime first, letting it fizz and cool into a soft paste called slaked lime, and then mix in the other ingredients. Or you can stir dry quicklime straight in with volcanic ash and rubble, then add water, so the whole batch heats up as it reacts. That second method is called hot mixing.",
+   "Hot mixing leaves a signature: small white lumps of unreacted lime, about the size of gravel, scattered through the hardened concrete. Masic's team argued these lumps, called lime clasts, are not sloppy mixing but a built-in repair kit. When a crack forms, the lime in a clast dissolves and fills the crack, sealing it. The concrete, in effect, heals itself.",
+   "There was one big problem. Vitruvius, the Roman engineer whose book De architectura, written in the first century BCE, is the oldest surviving work of architectural theory, describes the paste method: water first, then everything else. Masic has said it was hard to argue with a writer he respects so much.",
+   "The Pompeii site offered a test. The team sampled the dry raw-material piles, the wall under construction, finished structural walls and old mortar repairs. In the dry piles they found intact chunks of quicklime already blended with the other ingredients, exactly the first step of hot mixing. The concrete itself was full of lime clasts. Using stable isotopes, versions of the same chemical element that differ slightly in weight and leave telltale ratios, they could tell hot-mixed lime from slaked lime as the material hardened over time. They also found that bits of pumice in the volcanic ash had kept reacting with water in the concrete's pores, growing new minerals that made it stronger.",
+   "The work, led by Masic with first authors Ellie Vaserman and James Weaver, geologist Kristin Bergmann, and six Italian colleagues, appeared in Nature Communications on December 9, 2025. Masic is generous to Vitruvius. The old text also mentions heat given off during mixing, he notes, so perhaps readers have misunderstood it for centuries.",
+   "Masic does not want builders to copy Roman recipes outright. He has founded a company, DMAT, that adapts the ideas, and he describes the aim as translating \"a few sentences\" from the Romans' book of knowledge into modern practice."
+  ],
+  "why": "Making cement is a major source of carbon emissions, so concrete that repairs its own cracks and lasts far longer could cut both maintenance and the need to pour new material.",
+  "src": {
+   "title": "MIT News",
+   "url": "https://news.mit.edu/2025/pompeii-offers-insights-ancient-roman-building-technology-1209"
+  }
+ },
+ {
+  "id": "2026-12-25-sophie-germain-leblanc",
+  "date": "2026-12-25",
+  "n": 3,
+  "cat": "math",
+  "label": "Math & computing",
+  "kind": "From history",
+  "title": "The greatest mathematician of the age was writing to 'Monsieur LeBlanc'",
+  "hook": "For years Carl Friedrich Gauss praised the brilliant letters of a young Parisian named LeBlanc. He only learned the truth when his correspondent tried to save his life.",
+  "body": [
+   "Paris, around 1789. The Revolution is beginning in the streets, and a 13-year-old girl named Sophie Germain is reading in her father's library. She picks up a history of mathematics and comes to the story of Archimedes, killed by a Roman soldier while so absorbed in a geometry problem that he ignored the man's orders. The story moved her so much that she decided to become a mathematician herself.",
+   "Her parents disagreed. Mathematics, they said, was no occupation for a girl. To stop her studying at night they took away her fire, her light and even her clothes. She studied anyway, wrapped in blankets by candlelight, teaching herself Latin and Greek so she could read Newton and Euler. Her parents gave in after finding her asleep at her desk one morning, the ink frozen solid in its well. Her father then supported her for the rest of her life.",
+   "Women could not attend France's new elite engineering school, the École Polytechnique, which opened in 1794. Germain got hold of the lecture notes anyway. When the great mathematician Joseph-Louis Lagrange invited students to send him written comments, she submitted a paper under the name of a real former student, Monsieur LeBlanc. Lagrange was impressed, and when he discovered the author was a woman, he became her sponsor and adviser.",
+   "Then she tried the same disguise on Carl Friedrich Gauss in Germany, the leading mathematician of his time. From 1804 to 1809, \"LeBlanc\" sent him about a dozen letters about number theory, and Gauss praised the work to colleagues. In 1806 French troops occupied Braunschweig, Gauss's city. Germain feared he might come to harm and asked a French general who was a family friend to look out for him. The general's inquiry gave away her real name. Gauss wrote to her with \"admiration and astonishment,\" saying that a woman who faced so many more obstacles than men to do such work must have \"the most noble courage, extraordinary talent, and superior genius.\"",
+   "Her deepest work attacked Fermat's Last Theorem. Start with a familiar fact: 3 squared plus 4 squared equals 5 squared, and there are endless such whole-number trios. Fermat claimed that for cubes, or any higher power, there are none at all. Until then, people had proved it one power at a time. Germain designed a strategy that could knock out infinitely many powers at once, using cleverly chosen helper primes. She could not finish it, but her result was the main progress on the problem until 1840.",
+   "She also took on physics. When the acoustician Ernst Chladni dazzled Paris by sprinkling sand on vibrating metal plates, which then formed intricate patterns, the French Institute offered a prize for a mathematical theory explaining them. Most mathematicians stayed away; Lagrange had said the existing tools were not up to it. Germain entered alone in 1811 and was faulted, entered again and got an honorable mention, and on her third try won a prize medal made of a kilogram of gold. She did not attend the ceremony.",
+   "She died of cancer in Paris in 1831, aged 55. Her death certificate did not call her a mathematician. It listed her as a property owner."
+  ],
+  "why": "Germain's career is a case study in how much talent was lost to exclusion; numbers tied to her strategy, now called Sophie Germain primes, turn up in modern cryptography.",
+  "src": {
+   "title": "MacTutor History of Mathematics: Sophie Germain",
+   "url": "https://mathshistory.st-andrews.ac.uk/Biographies/Germain/"
+  }
+ },
+ {
+  "id": "2026-12-25-bach-chaconnes-brussels",
+  "date": "2026-12-25",
+  "n": 4,
+  "cat": "music",
+  "label": "Music",
+  "kind": "Recent · 2025",
+  "title": "Two lost Bach pieces were found by identifying a student's handwriting",
+  "hook": "In 1992 a graduate student set aside two unsigned scores in a Brussels library because a hunch was not proof. Thirty-three years later, a job application written by Bach's pupil finally let the world hear them.",
+  "body": [
+   "Think of a mystery novel where the detective is sure who did it on page one but has to wait three decades for the evidence. In 1992 Peter Wollny, then a young graduate student, was researching his dissertation at the Royal Library of Belgium in Brussels when he came across two music manuscripts with no composer's name and no date. Something about them pulled at him. He had copies made and put them aside.",
+   "He suspected Johann Sebastian Bach, but suspicion is cheap in Bach scholarship, where caution is a professional habit. The handwriting was not Bach's, and Wollny could not tell whose it was. Worse, the volume they sat in named other composers. A later owner, a north German organist, had written that its pieces were by Johann Pachelbel and other famous old masters, and none of the attributions in the volume mentioned Bach.",
+   "The break came from an unglamorous place: church paperwork. Wollny's colleague Bernd Koska turned up a job application in a church archive in Thuringia, in central Germany. Its author, an organist named Salomon Günther John, mentioned that he had studied with Bach in the town of Arnstadt, taking lessons between 1705 and 1707. Bach had started work there as a church organist at 18. Wollny tracked down more documents in John's hand, and the writing matched the Brussels manuscripts. The likely picture: a teenage pupil copying out his teacher's new music during lessons.",
+   "Both pieces are chaconnes. A chaconne is built on a short bass line that repeats over and over while the music above it changes each time, a bit like a jazz musician improvising chorus after chorus over the same chords. These two are for organ, one in D minor and one in G minor. In November 2025 the official catalog of Bach's works added them as numbers 1178 and 1179, and Wollny, now director of the Bach Archive in Leipzig, presented them to the public.",
+   "On November 17, 2025, the Dutch organist Ton Koopman played them at St. Thomas Church in Leipzig, where Bach is buried, billed as their first public performance in 320 years. Koopman said that once he had played them through, he agreed Wollny was \"completely right,\" and he called the music daring. The pianist Angela Hewitt said the counterpoint, the art of weaving several independent melodies together, was not yet fully developed, but the imagination and grandeur were there.",
+   "Not everyone is convinced. The musician and critic David Yearsley pointed out that identifying the copyist shows who wrote the notes down, not who composed them. He suggested a plausible alternative, Georg Böhm, a north German organist who had taught the young Bach, and put the odds at roughly even. Wollny has said he is 99.99 percent sure. Yearsley's reply was that particle physicists demand a far higher standard before they announce a discovery.",
+   "Either way, the music is now in print and the manuscript images are online, so anyone can judge for themselves."
+  ],
+  "why": "Attributing a work is a problem in weighing evidence, from handwriting to style, and the debate shows how confidence can outrun proof even among experts.",
+  "src": {
+   "title": "Smithsonian Magazine",
+   "url": "https://www.smithsonianmag.com/smart-news/these-bach-compositions-were-lost-to-history-they-were-just-performed-for-the-first-time-in-300-years-and-you-can-listen-to-them-180987727/"
+  }
+ },
+ {
+  "id": "2026-12-25-ben-yehuda-hebrew-household",
+  "date": "2026-12-25",
+  "n": 5,
+  "cat": "lang",
+  "label": "Language",
+  "kind": "From history",
+  "title": "The father who raised his son in a language no one spoke",
+  "hook": "In 1880s Jerusalem, Eliezer Ben-Yehuda made his son the first child in centuries to grow up speaking Hebrew as a mother tongue. The boy didn't say a word until he was nearly four.",
+  "body": [
+   "Imagine trying to raise a child in Latin. Not the Latin of a classroom drill, but Latin for spilled milk, bedtime and a scraped knee, with no other children to talk to and no words at all for half the things in the house. That is roughly what Eliezer Ben-Yehuda attempted with Hebrew in the 1880s.",
+   "Hebrew was very much alive on the page. Jews around the world read it in prayer and study. But for many centuries it had not been anyone's everyday spoken language. Ben-Yehuda, born Eliezer Perelman in 1858 in a small town in the Lithuanian lands of the Russian Empire, was raised in a religious household and sent to a yeshiva in the hope he would become a rabbi. He left for a secular school instead. Watching nations like Greece, Italy and Bulgaria fight for independence, he concluded that the Jewish people could have a national revival too, and that it needed a shared spoken language. Hebrew, he decided, could be woken up.",
+   "He moved to Jerusalem in 1881, already resolved to speak only Hebrew with every Jew he met. When his son Ben-Zion was born in 1882, Ben-Yehuda made his wife, Deborah, promise to speak to the boy only in Hebrew. He kept the child away from other languages, sending him to bed when visitors came who could not speak it. The boy was slow to talk, and did not begin until about age four. When his mother once sang him Russian lullabies, his father reacted with fury, and the son later credited that scene with finally starting him talking. He grew up to be known as Itamar Ben-Avi, often called the first native speaker of modern Hebrew.",
+   "Speaking Hebrew at home exposed a practical problem: the ancient language had no words for modern life. Ben-Yehuda set out to fill the gaps, often working 18-hour days. He is credited with Hebrew words for doll, ice cream, towel, handkerchief, omelette and bicycle, and through his newspaper, HaTzvi, he spread words for newspaper, editor, telegram and soldier. He began compiling what became a 17-volume dictionary of ancient and modern Hebrew.",
+   "Not everyone welcomed him. Some of Jerusalem's ultra-Orthodox Jews rejected both him and his project, and they declared a herem, a formal excommunication, against him. In late 1893, opponents told the Ottoman authorities that a HaTzvi article urging Jews to \"gather strength to move forward\" was a call to revolt. Ben-Yehuda was arrested as a traitor and sentenced to a year in prison. He was released after about two weeks, during Hanukkah.",
+   "He did not do it alone. Hebrew-medium schools and waves of immigrant families who chose to speak it were essential. But by November 1922, enough people spoke Hebrew that the British authorities governing Palestine recognized it as an official language of the Jewish community. Ben-Yehuda died of tuberculosis about a month later. His second wife, Hemda, and his son finished the dictionary. The historian Cecil Roth summed up his role neatly: before Ben-Yehuda, Jews could speak Hebrew; after him, they did."
+  ],
+  "why": "Modern Hebrew is the best-known case of a language returning to everyday speech, and it is a model for communities today trying to revive endangered languages such as Welsh, Hawaiian and Māori.",
+  "src": {
+   "title": "Jewish Virtual Library",
+   "url": "https://www.jewishvirtuallibrary.org/eliezer-ben-yehuda-and-the-revival-of-hebrew"
+  }
+ },
+ {
   "id": "2026-12-24-gage-manuscript",
   "date": "2026-12-24",
   "n": 1,
