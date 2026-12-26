@@ -1,5 +1,125 @@
 [
  {
+  "id": "2026-12-26-ivy-bells",
+  "date": "2026-12-26",
+  "n": 1,
+  "cat": "spies",
+  "label": "Spies",
+  "kind": "From history",
+  "title": "The Navy divers who wiretapped the Soviet seafloor",
+  "hook": "For about a decade, American submarines slipped into Soviet waters so divers could clamp a recorder onto a military cable 400 feet down. One indebted former NSA employee gave it all away for $5,000.",
+  "body": [
+   "Picture a telephone line laid along the floor of a cold sea, carrying military chatter between two naval bases. It sits hundreds of feet down, in waters its owners claim as their own, guarded by underwater microphones that listen for intruders. Anyone using it would assume no one could possibly be eavesdropping. In the early 1970s, US intelligence learned of exactly such a cable in the Sea of Okhotsk, linking the Soviet Pacific Fleet base at Petropavlovsk, on the Kamchatka Peninsula, with Vladivostok on the mainland.",
+   "Petropavlovsk mattered enormously. It was home port for Soviet ballistic missile submarines, the boats that carried nuclear missiles. So in October 1971 the Navy sent the submarine USS Halibut into the Sea of Okhotsk. Officially, it was hunting for debris from a Soviet test missile, and that cover story was not entirely fiction: divers really did bring up more than two million fragments of an SS-N-12 missile, and analysts learned from them that it was guided by radar rather than by heat. But the real prize was on the seafloor. Navy divers found the cable in about 400 feet of water.",
+   "The device they installed was a 20-foot recorder that wrapped around the cable without piercing its outer casing, quietly capturing the traffic flowing through it. It was designed to fall away if the Soviets ever hauled the cable up for repairs, so they would find nothing attached. Every month, divers returned to swap the tapes, which went to the National Security Agency. Later versions, built with Bell Labs and powered by small radioactive generators, could store a full year of recordings.",
+   "The payoff came from a simple human mistake. Confident the line was safe, Soviet officers often talked without encryption, and the tapes opened a window onto naval operations at Petropavlovsk. The work was also dangerous. Later taps were serviced by other submarines, including Parche and Seawolf, and Seawolf was once stranded on the bottom after a storm, coming close to having to scuttle, or deliberately sink, itself.",
+   "The operation was not undone by Soviet searching. It was undone by a man named Ronald Pelton, a former NSA employee who spoke fluent Russian. He was about $65,000 in debt and had filed for bankruptcy three months before resigning from the agency. In January 1980 he walked into the Soviet embassy in Washington and offered to sell what he knew. He brought no documents; he relied on his excellent memory. For the secret of Ivy Bells he reportedly received $5,000, on top of about $35,000 for other information.",
+   "The Soviets moved patiently. In 1981, American satellites photographed Soviet warships, including a salvage vessel, anchored directly above the tap site, and the US concluded the device was gone. Washington did not learn who had betrayed it until July 1985, when KGB colonel Vitaly Yurchenko, who had been Pelton's first contact, defected and handed over the information that led to Pelton's arrest. He was prosecuted under the Espionage Act.",
+   "The recorder itself had one last chapter. By 1999 the captured American device was on public display in Moscow, at the Museum of the Great Patriotic War, a trophy from an underwater contest that neither government had ever admitted was taking place."
+  ],
+  "why": "Undersea cables still carry the bulk of the world's communications, which keeps them a target. Ivy Bells shows that even a brilliant technical operation can be undone by a single insider with access and a reason to sell.",
+  "src": {
+   "title": "Wikipedia: Operation Ivy Bells",
+   "url": "https://en.wikipedia.org/wiki/Operation_Ivy_Bells"
+  }
+ },
+ {
+  "id": "2026-12-26-eggshell-design",
+  "date": "2026-12-26",
+  "n": 2,
+  "cat": "sci",
+  "label": "Science",
+  "kind": "Recent · 2026",
+  "title": "Built to be sat on, built to be broken: the eggshell's secret",
+  "hook": "An eggshell has to survive a parent sitting on it for weeks, then give way to a chick's beak. A 2026 study of emu eggs found the trick hiding in a row of tiny knobs inside the shell.",
+  "body": [
+   "Think of an egg as a building with an impossible brief. From the outside, it must hold up under the weight of an incubating parent, day after day. From the inside, it must give way to a hatchling armed with nothing but a beak and determination. The Princeton team behind a new study framed the puzzle neatly: how did birds evolve a protective structure that is ultimately built to break?",
+   "The researchers, led by evolutionary biologist Mary Caswell Stoddard at Princeton and working with materials scientist Ling Li at the University of Pennsylvania, chose a big test subject: the emu. Emu eggs are dark green, about five inches long, and can weigh up to a pound and a half. The team examined shell fragments with electron microscopes and with synchrotron micro-CT, a technique that uses intense X-rays to build three-dimensional images of tiny structures. They cracked shells under different conditions and ran computer simulations of breakage. The results appeared in Nature on December 2, 2026.",
+   "An eggshell turns out to be layered like a well-planned wall. Lining the inside is a thin, stretchy membrane. Crystals of calcium carbonate, the same mineral as chalk, grow up from that membrane, fuse together around tiny tunnel-like pores, and end in bumpy granules on the outer surface. When something presses from outside, the curved shell acts somewhat like an arch, spreading the force around. And if the hard shell does crack, the membrane underneath often stays intact, absorbing the load.",
+   "The star of the study is the innermost part of the hard shell: rounded structures called mammillary cones. Picture a row of small knobs anchoring the shell to the membrane. These cones soak up energy from blows on the outside, helping keep the shell in one piece. But the gaps between them do something clever. They give a crack an easy path to run along. The developing chick draws calcium from the cones to build its own bones, and by hatching time the points where the cones attach to the membrane have broken down. Once the chick tears the membrane with its beak, cracks race between the cones and the shell opens.",
+   "The team tested the idea with artificial eggs as well. Versions made without cones shattered easily, even when given a tough membrane. Then the researchers looked beyond emus, at eggs from more than 60 species, from hummingbirds to ostriches. In most of them, the cones made up about a third of the shell's thickness. Sheila Patek, a Duke University biologist who was not involved, wrote in a Nature commentary that the findings probably apply to all birds.",
+   "The work also produced a theoretical model that estimates how almost any bird egg will break. That could help conservationists, who know what happens when shells go wrong: in the 1960s and 1970s, the pesticide DDT caused widespread eggshell thinning in wild birds. A model like this could show how contaminants change an egg's breakability.",
+   "Engineers are paying attention too. A material that resists damage from outside but gives way easily from inside could become car-window glass that can be shattered from within in an emergency, or a medicine capsule designed to open at a set time."
+  ],
+  "why": "Birds solved the problem of a wall that is strong in one direction and weak in the other long before engineers did. Decoding that design could help protect vulnerable bird species and inspire safer everyday materials.",
+  "src": {
+   "title": "Princeton University",
+   "url": "https://www.princeton.edu/news/2026/12/02/princeton-research-reveals-marvels-strong-breakable-birds-egg"
+  }
+ },
+ {
+  "id": "2026-12-26-brinkley-goat-glands",
+  "date": "2026-12-26",
+  "n": 3,
+  "cat": "med",
+  "label": "Medicine",
+  "kind": "From history",
+  "title": "The goat-gland 'doctor' who nearly became governor of Kansas",
+  "hook": "John R. Brinkley got rich grafting goat glands into men, lost his medical license, then drew more than 180,000 write-in votes for governor and built one of the most powerful radio stations on Earth.",
+  "body": [
+   "In 1917, a man named John R. Brinkley answered a newspaper ad saying the small town of Milford, Kansas, needed a doctor. He was not quite what the town had in mind. Born in North Carolina in 1885 and orphaned young, he had worked as a mail carrier and a telegrapher, attended an unaccredited medical school in Chicago he could not afford to finish, and bought a certificate from a diploma mill in Kansas City. By one estimate he had completed about three-quarters of a real medical education.",
+   "In Milford he opened a 16-room clinic and made house calls during the 1918 flu pandemic. Then came the idea that made him famous. A patient asked whether Brinkley could help a man suffering from weak sexual vigor. Brinkley joked that goat glands might do the trick, and the patient begged him to try. Grafting tissue from goat testicles into men became Brinkley's specialty, although the patient's son later claimed Brinkley had paid his father generously to go along with the first operation. The grafts usually did not take. The price still rose to $750, roughly $12,000 in today's money.",
+   "What turned a small-town surgeon into a phenomenon was radio. In 1923 Brinkley built station KFKB, short for Kansas First, Kansas Best, and promoted his treatments for hours each day. On a segment called the Medical Question Box, he read out listeners' complaints on the air and recommended remedies that were sold only through a network of pharmacies tied to him. That one program is estimated to have earned him about $14,000 a week.",
+   "Organized medicine fought back. Morris Fishbein, who led the American Medical Association's campaign against medical fraud, attacked Brinkley in the association's journal. In 1930, after a hearing, the Kansas Medical Board revoked Brinkley's license. By then he had signed death certificates for 42 people, many of whom had not been sick when they arrived at his clinic.",
+   "Three days later, Brinkley entered the race for governor. It was too late to get his name printed on the ballot, so he ran as a write-in candidate. Just before the election, the state attorney general ruled that only ballots spelling his name exactly as J. R. Brinkley would count. He still won more than 180,000 votes, about 29.5 percent, and lost. A newspaper estimated that 30,000 to 50,000 ballots were thrown out, and the winner, Harry Woodring, later admitted Brinkley would have won had they counted. Brinkley ran again in 1932 and drew more than 244,000 votes, losing once more.",
+   "After his Kansas defeats he sold KFKB and moved to Del Rio, Texas, just across a bridge from Mexico. Mexico licensed his new station, XER, which went on the air in 1931 at 50,000 watts and eventually reached a million. On clear nights it could be heard as far away as Canada, and it reportedly bled into people's telephone calls. Between sales pitches, the station helped launch country music stars including the Carter Family, Gene Autry and Jimmie Rodgers, and Del Rio earned the nickname Hillbilly Hollywood.",
+   "The end came in a courtroom of Brinkley's own choosing. In 1939 he sued Fishbein for libel. The jury sided with Fishbein, declaring that Brinkley should be considered \"a charlatan and a quack.\" Federal investigations into tax and mail fraud followed. He declared bankruptcy in 1941 and died penniless in 1942."
+  ],
+  "why": "Brinkley was an early demonstration of how a new mass medium can turn charisma into authority, a pattern that has repeated with every medium since, from television to podcasts and social media.",
+  "src": {
+   "title": "Wikipedia: John R. Brinkley",
+   "url": "https://en.wikipedia.org/wiki/John_R._Brinkley"
+  }
+ },
+ {
+  "id": "2026-12-26-swallowed-cardinalfish",
+  "date": "2026-12-26",
+  "n": 4,
+  "cat": "wild",
+  "label": "Wildlife",
+  "kind": "Recent · 2026",
+  "title": "A fish's last meal in 1984 turned out to be a new species",
+  "hook": "In 1984 a research boat off Japan caught a deep-sea fish with a smaller fish in its stomach. Forty-two years later, that half-digested meal has been named a species no one has ever seen alive.",
+  "body": [
+   "Most new species are found by going somewhere: diving a reef, hauling up a net, sending a robot into the dark. This one was found by looking closely at a museum specimen. In July 1984 a research vessel working off Kita-iwo Island, in Japan's remote Ogasawara Islands in the western Pacific, caught a beardfish, a deep-water fish that grows to about eight inches, at an estimated depth of roughly 1,200 to 1,500 feet. In its stomach was a smaller fish, around three inches long.",
+   "The little fish ended up in a museum collection in Tokyo, where it sat, preserved and unrecognized, for 42 years. It was not in good shape. Its belly, its skin and the tips of some fin spines were damaged, and the researcher who finally studied it suspects the beardfish may have partly thrown it back up.",
+   "That researcher is Makoto Okamoto, a fish taxonomist, meaning a scientist who identifies and names species, at the Japan Fisheries Research and Education Agency. He recognized it as a deepwater cardinalfish in the genus Epigonus. A genus is the level just above species, a bit like a family surname shared by close relatives, and Epigonus has 45 known species, eight of them in Japanese waters. Yet surveys at the Ogasawara Islands had never recorded a single one, partly because the rocky seabed there makes deep-sea collecting so difficult.",
+   "To work out whether it was something new, Okamoto measured the head, fins, spines, scales and eyes. He used X-rays and CT scans, the same kind of imaging hospitals use, to examine the skeleton without cutting it apart, and compared everything with published descriptions. The fish belonged to a cluster of 12 described species but matched none of them. Its giveaways included unusually long spines on the second fin along its back and on the fin along its underside, each longer than a tenth of its body length, plus a toothless tongue and no ribs on its last abdominal vertebra.",
+   "He named it Epigonus masamunei, after Masamune, a famous medieval Japanese swordsmith, because the long, curved fin spine echoes the curve of a traditional sword. The description was published in the journal Ichthyological Research and drew attention in late 2026. Okamoto wrote that despite having just one specimen, the fish is clearly different from its relatives.",
+   "That makes Epigonus masamunei a peculiar kind of known unknown. There is exactly one specimen. Nobody has seen the fish alive, so even its color is a mystery. The study suggests that remotely operated vehicles, robot submarines steered from the surface, make further discoveries in the genus highly likely, and researchers hope one might someday spot this species in its home waters. The Ogasawara Islands are a UNESCO World Heritage site, but their deep-sea habitats remain largely unexplored.",
+   "Okamoto said the find highlights the importance of natural history collections. Museums hold vast numbers of jars and drawers that have never been fully examined, and some of the planet's undiscovered species may already be sitting on a shelf, waiting for someone to take a second look."
+  ],
+  "why": "Natural history collections act as time capsules. Specimens gathered decades ago can still reveal new species and supply baselines for tracking how ocean life is changing.",
+  "src": {
+   "title": "Mongabay",
+   "url": "https://news.mongabay.com/short-article/2026/11/a-tiny-deep-sea-fish-eaten-42-years-ago-has-now-been-named-a-new-species/"
+  }
+ },
+ {
+  "id": "2026-12-26-tristan-evacuation",
+  "date": "2026-12-26",
+  "n": 5,
+  "cat": "world",
+  "label": "World & culture",
+  "kind": "From history",
+  "title": "Evacuated from a volcano to England, an island voted to go home",
+  "hook": "In 1961 a volcano forced every resident of Tristan da Cunha, one of the most isolated communities on Earth, onto ships bound for England. After one hard winter of electric cookers and flu, they voted almost unanimously to return.",
+  "body": [
+   "Tristan da Cunha is a lonely volcanic island in the South Atlantic, with the volcano right in the middle. A Portuguese captain, Tristão da Cunha, came across the island group in 1506, and Britain annexed it in 1816. Its only settlement, Edinburgh of the Seven Seas, grew out of a temporary British garrison, shipwrecked sailors and a few others who stayed. By 1961 about 260 people lived there, some 1,700 miles of ocean from Cape Town. Running water had reached every house only the year before.",
+   "In August 1961, the ground began to shake. The tremors grew more frequent and stronger through September. Then, on October 10, a dome of lava pushed up a few hundred feet east of the village. The islanders took to their boats and crossed to Nightingale Island, a smaller island in the group, to wait. The next morning a Dutch ship that was already due at the island arrived and took everyone aboard, carrying them to Cape Town. From there, the liner Stirling Castle brought them to Southampton, England, on November 3.",
+   "Back on Tristan, the volcano kept going. In late October a ship's captain reported that the main beach was almost covered with lava and that a cone nearly 400 feet high had formed. Lava ran into the sea and destroyed the island's crawfish cannery, its only industry. Most of the village itself, remarkably, survived.",
+   "In England the islanders were housed first at an army camp in Surrey and then, from January 1962, in 64 empty houses at a closed Royal Air Force base at Calshot, on the Hampshire coast. The adjustment was enormous. Women were given lessons on electric cookers, washing machines and electric irons; men learned basic electrical repairs. Children enrolled in local schools, and many adults found jobs at a motor museum, a boatbuilder and a food-processing firm. The press called them the forgotten people from the loneliest island in the world. That winter was unusually harsh, and many islanders fell ill with flu, an illness they had not encountered at home.",
+   "Meanwhile, a Royal Society expedition of twelve people, including geologists, a botanist, a zoologist and two islanders as guides, spent seven weeks on Tristan in early 1962. They measured rock inside a freshly cracked lava dome at 890 degrees Celsius, found that toxic gases had killed shrubs near the crater, and counted about 200 cattle still grazing near the settlement. The eruption was winding down.",
+   "Once the volcano was judged safe, the islanders held a ballot at Calshot in December 1962. The result was overwhelming: only five votes against going home. A small advance party had already returned to clean up and repair the village, and in 1963 the rest followed, the first group in April and most of the others by November. A few chose to stay in England, and their descendants still live in Hampshire.",
+   "The island's population has hovered around 250 ever since. Offered modern conveniences and a far less isolated life, nearly the whole community chose the remote island instead."
+  ],
+  "why": "As communities around the world face relocation from disasters and rising seas, Tristan's story is a reminder that a home is more than shelter: given the choice, almost every islander chose to go back.",
+  "src": {
+   "title": "Royal Society: Volcanic venture",
+   "url": "https://royalsociety.org/blog/2021/08/volcanic-venture"
+  }
+ },
+ {
   "id": "2026-12-25-scone-christmas-heist",
   "date": "2026-12-25",
   "n": 1,
