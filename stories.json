@@ -1,5 +1,125 @@
 [
  {
+  "id": "2026-12-27-eskimo-curlew",
+  "date": "2026-12-27",
+  "n": 1,
+  "cat": "env",
+  "label": "Environment",
+  "kind": "Recent · 2026",
+  "title": "The bird that flew a giant loop every year, until the loop broke",
+  "hook": "Eskimo curlews once flew from the Arctic to Argentina in flocks so large hunters could barely miss. This month Canada declared the species gone for good, 63 years after anyone last confirmed seeing one.",
+  "body": [
+   "Picture a shorebird about a foot long, weighing roughly as much as a can of soup, with a slim beak that curves down at the tip. Each summer it nested on the treeless tundra of western Arctic Canada and Alaska. Each fall it set off on one of the boldest routes any bird has flown: east along Canada's northern coast, then south out over the open Atlantic, all the way to the grasslands of Argentina's Pampas.",
+   "It did not come home the same way. In spring the birds flew north up the middle of the continent, across the Great Plains, before returning to the Arctic. The whole journey traced a vast loop around the Americas. On the prairies they fed on snails, insects and the swarming Rocky Mountain locust, a grasshopper that once darkened western skies and is now extinct itself.",
+   "In the mid-1800s the Eskimo curlew was not rare at all. Hundreds of thousands lived across the Americas, and some estimates suggest the species may once have numbered in the millions, among the most common shorebirds on the continent. That abundance, and a few unlucky habits, set up its fall. The birds did not fear people. When one was shot, the rest of the flock often circled back to the injured bird. And they carried so much fat for migration that hunters nicknamed them \"doughbirds.\" Their meat was sold as a delicacy.",
+   "Between the 1870s and the 1890s the population crashed. This was before any international law protected migrating birds, and market hunters killed them in enormous numbers. At the same time, farmers were plowing the Great Plains grasslands where the curlews rested and refueled on their spring trip north. A bird that depends on a chain of stopovers is only as safe as its weakest link. The last evidence of breeding dates to 1866.",
+   "After that, the curlew became a ghost. One was photographed on Galveston Island, Texas, in 1962. A year later, a hunter on Barbados accidentally shot another. No confirmed record from South America exists after 1939. For decades, birders chased scattered reports, and none could be confirmed. Identifying the species was hard even in good conditions: it looks much like a larger cousin, the whimbrel, and the only sure field mark is the plain, unbarred underside of its main flight feathers.",
+   "On December 10, 2026, Canada's scientific committee on endangered wildlife, known as COSEWIC, declared the Eskimo curlew globally extinct. It is the first bird Canada has given that status since the passenger pigeon, declared extinct in 1914. The global Red List, kept by the IUCN, still calls the species critically endangered and \"possibly extinct,\" and BirdLife International plans to weigh the Canadian finding in its next review. Ecologist David Roberts of the University of Kent told Smithsonian that \"we should be quite confident\" in the call.",
+   "The announcement did not come alone. A day later, BirdLife declared two other birds, the crested shelduck and the Javan lapwing, extinct. A 2023 study estimated that humans may have caused the loss of about 1,430 bird species over our history, around one in eight."
+  ],
+  "why": "Long-distance migrants depend on every stop along their route, so losing one habitat or one hunting season can unravel a species across two continents. The curlew is a warning for today's long-haul flyers.",
+  "src": {
+   "title": "Smithsonian Magazine",
+   "url": "https://www.smithsonianmag.com/smart-news/the-eskimo-curlew-was-last-seen-63-years-ago-canada-just-declared-the-bird-extinct-marking-its-first-avian-extinction-since-1914-180990084/"
+  }
+ },
+ {
+  "id": "2026-12-27-annie-londonderry",
+  "date": "2026-12-27",
+  "n": 2,
+  "cat": "sport",
+  "label": "Sport",
+  "kind": "From history",
+  "title": "The mother of three who bicycled around the world on a tall tale",
+  "hook": "In 1894, a young Boston woman set out to circle the globe by bicycle, selling ad space on her bike and her clothes. Her trip was real. Many of her stories were not.",
+  "body": [
+   "On a June day in 1894, a small crowd at the Massachusetts State House in Boston watched a young woman in a long skirt and corset climb onto a 42-pound women's bicycle. She carried a pearl-handled pistol and a placard for a New Hampshire bottled-water company. Her name was Annie Kopchovsky. She was about 24, married to a peddler, and the mother of three small children. For the next fifteen months, the world would know her as Annie Londonderry.",
+   "The name was for sale, and she had sold it. The Londonderry Lithia Spring Water Company paid her $100 to carry its sign and to ride under its name. She had grown up in Boston after her family arrived from Latvia when she was small. Both her parents died within months of each other in 1887, leaving her and a brother to raise the younger children. She knew how to make a dollar, and her trip was, among other things, a traveling billboard. She sold advertising space on her bike and on her clothes as she went.",
+   "The trip came with a dramatic backstory. Two wealthy Boston men, the tale went, had bet $20,000 against $10,000 that no woman could circle the globe by bicycle within fifteen months and earn $5,000 along the way. The bettors were never named. A similar wager story had been exposed as a stunt shortly before, and her great-nephew, the writer Peter Zheutlin, later concluded it was virtually certain she made the bet up to sensationalize her journey.",
+   "The ride itself was messier than the legend. She pedaled from Boston to Chicago, where she swapped her heavy bicycle for a lighter, faster Sterling Roadster, whose maker also sponsored her. Then she headed back east and sailed from New York to France. French customs officials confiscated her bike and her money. From Paris she made her way to Marseille, partly by bicycle and partly by train, then boarded a steamship east, stopping at ports including Alexandria, Colombo, Singapore, Saigon, Hong Kong, Shanghai and several in Japan, and riding on day trips ashore.",
+   "She landed in San Francisco in March 1895 and rode south and east through California, Arizona, New Mexico and Colorado, taking trains across much of Nebraska. Near Gladbrook, Iowa, she crashed into a herd of pigs and broke her wrist. She rolled into Chicago in September 1895 and returned to Boston on September 24.",
+   "Everywhere she went, she told stories. In France she was an orphan, a wealthy heiress, a Harvard medical student, the inventor of a shorthand method, the niece of a U.S. senator. Back home she spoke of hunting tigers in India with German royalty and of landing in a Japanese prison with a bullet wound. Audiences loved it.",
+   "Then came the perfect twist. Joseph Pulitzer's New York World ran her account in October 1895 and hired her as a reporter under the byline \"Nellie Bly, Jr.,\" borrowing the name of the paper's famous globe-circling journalist. Her newspaper career was brief. She later ran clothing businesses in New York and died in 1947. Her story was largely forgotten until Zheutlin's 2007 book brought her back."
+  ],
+  "why": "Londonderry was an early master of personal branding and sponsorship, and she shows how a real achievement and a manufactured story can travel together. Sorting one from the other is the same skill historians and analysts use today.",
+  "src": {
+   "title": "Wikipedia: Annie Londonderry",
+   "url": "https://en.wikipedia.org/wiki/Annie_Londonderry"
+  }
+ },
+ {
+  "id": "2026-12-27-lake-nyos",
+  "date": "2026-12-27",
+  "n": 3,
+  "cat": "earth",
+  "label": "Earth science",
+  "kind": "From history",
+  "title": "The night a quiet lake in Cameroon exhaled and killed 1,746 people",
+  "hook": "In August 1986, a lake in Cameroon released a huge invisible cloud that rolled down the valleys and suffocated villages miles away. The fix scientists eventually built is a set of pipes that let the lake slowly burp.",
+  "body": [
+   "Think about a bottle of soda. While the cap is on, the carbon dioxide stays dissolved in the liquid, held there by pressure. Shake it and open it, and bubbles form, each one helping the next, until foam erupts out the top. Now imagine that bottle is a deep lake in the volcanic highlands of northwestern Cameroon whose bottom water is loaded with carbon dioxide.",
+   "That was Lake Nyos. Its deep layers held enormous amounts of gas, pressed down by the weight of the water above. Scientists call water like this supersaturated: it holds more dissolved gas than it could keep at the surface. The arrangement is unstable. If something pushes a pocket of deep water upward, the pressure drops, bubbles form, the bubbly water rises faster, and the process feeds on itself. The result is called a limnic eruption, meaning a lake eruption.",
+   "On the night of August 21, 1986, it happened. A column of water and foam shot about 100 meters into the air, and a wave at least 25 meters high slammed into one shore. The lake released an estimated 100,000 to 300,000 tons of carbon dioxide, around 1.2 cubic kilometers of gas. Its level dropped by about a meter, and its water turned a deep red as iron from the bottom rusted at the surface.",
+   "Carbon dioxide is about half again as heavy as air. So instead of drifting away, the cloud poured downhill like an invisible flood, perhaps 50 meters thick and moving at 20 to 50 kilometers an hour. It followed the valleys for some 23 kilometers, through the villages of Nyos, Kam, Cha and Subum. People and animals in its path simply could not breathe. The disaster killed 1,746 people and about 3,500 livestock. One reporter described the scene as looking like the aftermath of a neutron bomb.",
+   "Survivors described smelling gunpowder or rotten eggs, yet carbon dioxide was the only gas found in samples from the lake. Investigators concluded that low levels of the gas can create false sensations of smell. Many of the injured had skin sores that looked like burns but were actually pressure sores from lying unconscious for hours.",
+   "What set it off is still unknown. Many geologists suspect a landslide into the lake. Others propose a small eruption on the lake bed or cold rain chilling one side. Some argue the lake needed no trigger at all because its layered water was primed to overturn. Strikingly, a smaller limnic eruption had already struck Cameroon's Lake Monoun two years earlier. These are the only two recorded in modern history.",
+   "The solution was surprisingly elegant. Researchers anchored rafts with vertical pipes reaching into the deep water. Pump water up once, and as it rises, gas bubbles out, lightening the column and pulling more water up behind it, a controlled soda fountain that runs itself. The first permanent pipe went in in 2001, and two more in 2011. By 2019, researchers judged that the system had reached a steady state, with one pipe able to keep the gas at safe levels indefinitely, without outside power."
+  ],
+  "why": "Nyos taught scientists that a calm-looking lake can be a hazard, and led them to check other gas-rich lakes, such as Africa's much larger Lake Kivu, for the same danger.",
+  "src": {
+   "title": "Wikipedia: Lake Nyos disaster",
+   "url": "https://en.wikipedia.org/wiki/Lake_Nyos_disaster"
+  }
+ },
+ {
+  "id": "2026-12-27-alaska-oldest-home",
+  "date": "2026-12-27",
+  "n": 4,
+  "cat": "arch",
+  "label": "Archaeology",
+  "kind": "Recent · 2026",
+  "title": "A dark stain on an Alaska ridge may be the Americas' oldest home",
+  "hook": "On a ridge above the Tanana River, archaeologists found a hearth, a posthole and bone needles left 13,800 years ago. It may be the oldest known dwelling in the Western Hemisphere.",
+  "body": [
+   "Imagine coming back to a favorite campsite every year. You set up the same shelter in the same spot, build your fire in the same hearth, and cook for a crowd. Over time you leave a mark in the soil: ash, charcoal, grease, dropped tools. Fourteen thousand years later, careful digging can read that mark like a floor plan, even after every pole and hide has rotted away.",
+   "That is what archaeologists say they found on a ridge overlooking the Tanana River in interior Alaska. The site's Athabascan name is Shég' Xdaltth'í', which means \"they were there.\" Alaska Native elders chose the name, and two of them are co-authors of the study. The team, led by Kelly Graf of the University of Kansas, published its findings in the journal Science Advances in October 2026, after more than a decade of work at a site so remote it is reached by helicopter.",
+   "The oldest layer of human activity dates to about 13,800 years ago. In it, the team found a hearth surrounded by charcoal-rich, greasy soil, a small pit, and a dark stain in the dirt where a wooden post once stood. Together with the way tools and debris were scattered, they point to a structure, probably a lean-to or simple tent. The researchers called it the earliest potential case of a habitation structure in North America. The stained area measured roughly three meters by up to two.",
+   "What makes it stand out is what kind of place it was. Graf notes that a few sites in Beringia, the region that once joined Siberia and Alaska by a land bridge, are somewhat older, but they look like short hunting stops. This one looks like a base camp where people actually lived, returning and staying for long stretches.",
+   "The objects support that picture. The diggers found eight fragments of bone needles with eyes, the oldest eyed needles yet found in the Western Hemisphere, which means people were sewing fitted clothing. There was an antler pendant with a drilled hole, an earth oven full of charcoal and animal bones for slow-cooking meat for a group, and obsidian carried from hundreds of miles to the northwest. Diamond-shaped stone points resemble tools found far to the west in Siberia, a direct sign of connection across the old land bridge.",
+   "Then there are the canines. The site held bones of more than a dozen wolf-like animals. One jaw did not match dire wolves or typical gray wolves, but rather a population unique to central Alaska. Graf says it might come from a wolf that was behaviorally domesticated, living alongside people. The researchers stress that this is only circumstantial evidence for dogs.",
+   "The find does not settle when people first reached the Americas. Recent studies put the ancestors of Indigenous Americans arriving around 21,000 years ago, and a handful of sites hint at even earlier human presence in Beringia. But Shég' Xdaltth'í' gives a rare close look at daily life: families cooking, sewing and keeping animals on the doorstep of a new continent."
+  ],
+  "why": "Most evidence of the first Americans is scattered stone tools. A lived-in camp with needles, ovens and possible dogs shows how people actually survived the Ice Age and kept ties to Asia.",
+  "src": {
+   "title": "Alaska Public Media",
+   "url": "https://alaskapublic.org/news/2026-11-11/interior-alaska-home-to-oldest-known-dwelling-in-western-hemisphere-research-shows"
+  }
+ },
+ {
+  "id": "2026-12-27-tulip-mania",
+  "date": "2026-12-27",
+  "n": 5,
+  "cat": "econ",
+  "label": "Economics",
+  "kind": "From history",
+  "title": "Tulip mania was real. The ruined Dutch families mostly weren't.",
+  "hook": "The 1637 tulip crash is the world's favorite story of crowd madness, complete with a sailor eating a fortune. When a historian checked the archives, she found almost no one who'd been ruined.",
+  "body": [
+   "Imagine agreeing in a tavern, over a drink, to buy a flower bulb next summer for a price set today. No bulb changes hands now; it is still in the ground. You just sign a promise. If prices rise before summer, you can sell your promise to someone else for more. Now imagine the promise changing hands five times in one winter, each time at a higher price. That is roughly what happened in the Dutch Republic in the winter of 1636 to 1637.",
+   "Tulips had arrived in Europe from the Ottoman Empire in the 1500s and first flowered in the Netherlands in 1594. The most prized ones had flames and feathers of color streaking their petals. Nobody knew it then, but those \"broken\" patterns came from a virus, which also made the bulbs slow to produce offspring. The rarest and most famous, the Semper Augustus, was really just an infected tulip. Beauty plus scarcity made for high prices.",
+   "Speculation took off around 1634. Bulbs could only be dug up and sold in summer, so the rest of the year traders signed contracts for future delivery, today called forward contracts. Deals were struck in taverns known as \"colleges,\" where buyers paid a small fee called wine money. No down payment was required. The Dutch had a name for it: windhandel, or \"wind trade,\" because nothing physical moved. At the peak, a single Semper Augustus bulb reportedly sold for 10,000 guilders, and some bulbs cost more than ten times what a skilled craftsman earned in a year.",
+   "In early February 1637, it stopped. A bulb auction in Haarlem reportedly drew no buyers, and within a week the trade had halted. Authorities eventually let buyers cancel later contracts for a small fee, and courts were still untangling disputes in 1639. Most contracts were never honored.",
+   "Our picture of all this comes largely from Charles Mackay's 1841 book, Extraordinary Popular Delusions and the Madness of Crowds. He described a whole nation selling its possessions to gamble on flowers, and told of a sailor who ate a valuable bulb thinking it was an onion. But Mackay leaned on a 1797 account that itself drew on satirical pamphlets written to mock the trade.",
+   "When historian Anne Goldgar went to the Dutch archives for her 2007 study, she found a different story. The trading involved a fairly small group, mostly merchants and skilled craftsmen. She could find fewer than half a dozen people who suffered financial trouble, and in those cases it was unclear tulips were to blame. Since money rarely changed hands, few people actually lost cash when prices collapsed. The Dutch economy kept thriving. Economist Peter Garber went further, calling the trade in common bulbs \"a meaningless winter drinking game.\"",
+   "Goldgar did not say nothing happened. The real shock, she argued, was to people's sense of value: a whole web of assumptions about what things were worth was suddenly thrown into doubt. That is a quieter story than mass ruin, and a more believable one."
+  ],
+  "why": "Tulip mania is still cited in debates about bubbles, from stocks to crypto. Knowing that its most famous details came from satire is a good reminder to trace any vivid story back to its sources.",
+  "src": {
+   "title": "Wikipedia: Tulip mania",
+   "url": "https://en.wikipedia.org/wiki/Tulip_mania"
+  }
+ },
+ {
   "id": "2026-12-26-ivy-bells",
   "date": "2026-12-26",
   "n": 1,
