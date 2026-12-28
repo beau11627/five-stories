@@ -1,5 +1,121 @@
 [
  {
+  "id": "2026-12-28-bisland",
+  "date": "2026-12-28",
+  "n": 1,
+  "cat": "media",
+  "label": "Media & journalism",
+  "kind": "From history",
+  "title": "The other woman racing Nellie Bly around the world",
+  "hook": "On the morning Nellie Bly set off to beat Phileas Fogg, a rival magazine put a reluctant poet on a westbound train. Bly didn't learn she was in a race until Christmas Day in Hong Kong.",
+  "body": [
+   "On November 14, 1889, the New York World announced its newest stunt: its star reporter, Nellie Bly, would try to circle the globe faster than Phileas Fogg, the hero of Jules Verne's Around the World in Eighty Days. That same morning, John Brisben Walker, publisher of the monthly Cosmopolitan, read the news and sent for his literary editor, Elizabeth Bisland.",
+   "Bisland was an odd choice for a publicity race. She was 28, a poet and book reviewer from a Louisiana plantation family ruined by the Civil War, and she hosted a literary salon in New York. She said no at first, pleading that she had dinner guests coming and nothing to wear. Her real objection was the fame. Walker kept pushing, and about six hours later she was on a train to San Francisco, heading west while Bly sailed east.",
+   "So two women were racing each other around the planet in opposite directions, and only one of them knew it. Bly crossed Europe, Egypt and the Suez Canal without hearing a word. On Christmas Day in Hong Kong, a clerk at a steamship office told her she was going to lose. The other woman, he said, had left three days earlier.",
+   "Bisland, meanwhile, was writing her way across the Pacific and the Indian Ocean, where she spent her own Christmas, then on past Colombo and Port Said. Her trip came apart in England. She was told that the fast German steamer Ems had already left Southampton, and she seems to have believed it. Whether someone misled her on purpose has never been settled. Instead she raced by train and ferry to Ireland and caught the slower Bothnia from Queenstown on January 18, straight into terrible North Atlantic weather.",
+   "Bly arrived home on January 25, 1890, after 72 days, beating even her own goal of 75. Betting houses had taken heavy wagers on the outcome. Bisland's ship reached Manhattan on January 30. Her time, about 76 and a half days, also crushed Fogg's eighty and would have been the fastest trip ever made if Bly had not finished four days ahead of her.",
+   "What happened next explains why you know one name and not the other. Bly went on a lecture tour of some forty cities and became a celebrity. Bisland disliked being stared at by visitors, saying they treated her like \"a sort of inexpensive freak show.\" She gave no lectures, refused to call the trip a race, and quietly spent a year in Britain, where she met Rudyard Kipling. Her account, In Seven Stages: A Flying Trip Around the World, came out in 1891.",
+   "She went on to marry the lawyer Charles Wetmore, write novels, essays and a biography of her friend Lafcadio Hearn, and keep writing almost until her death in 1929. Her books are now out of print. She had promised herself no journalist would put her name in a headline again, and she largely got her wish."
+  ],
+  "why": "Fame often goes to whoever wants it most, not only to whoever does the deed. Bisland is a reminder that the historical record has a built-in bias toward people who sought the spotlight.",
+  "src": {
+   "title": "The Public Domain Review: Elizabeth Bisland's Race Around the World",
+   "url": "https://publicdomainreview.org/essay/elizabeth-bislands-race-around-the-world"
+  }
+ },
+ {
+  "id": "2026-12-28-antarctic-titanosaur",
+  "date": "2026-12-28",
+  "n": 2,
+  "cat": "paleo",
+  "label": "Paleontology",
+  "kind": "Recent · 2026",
+  "title": "Antarctica's first dinosaur bone spent 40 years in a drawer",
+  "hook": "In 1985 a geologist picked a four-inch bone out of Antarctic rock and shipped it home with his ammonites. In 2026 it was finally named: the first dinosaur fossil ever collected on the continent.",
+  "body": [
+   "In December 1985, a British Antarctic Survey team was working on James Ross Island, off the tip of the Antarctic Peninsula. Their job was mapping layers of rock for future scientists, and what they mostly wanted were ammonites, the coiled shells of extinct sea creatures. Ammonites act like date stamps: each species lived for a fairly short time, so finding one tells you how old the rock around it is.",
+   "Among the finds, the geologist Mike Thomson collected a bone about four inches long. His field notes recorded it as coming from a large reptile. It was boxed up with everything else, shipped to the United Kingdom, and put in a storage drawer, where it stayed, unstudied, for decades. In the meantime, other expeditions turned up dinosaur fossils in Antarctica, eventually including a dozen named species, and nobody knew that the first one had already come home.",
+   "A few years ago Mark Evans, a paleontologist who manages the survey's collections, was reviewing the archive and stopped at that oddly shaped bone. He suspected a dinosaur and contacted Paul Barrett at the Natural History Museum in London. Barrett said he recognized it right away as a titanosaur, one of the long-necked, four-legged plant-eaters that include the largest land animals that ever lived.",
+   "The giveaway was the shape. One end of the bone is hollowed out and the other ends in a rounded bump, like a ball and socket, so that each piece of the spine locked into the next. That combination is a titanosaur trademark. The team confirmed the identification with CT scans, a kind of X-ray imaging that shows the inside of an object in slices, and by comparing it with dinosaur bones found since 1985. Their study was published in June 2026 in Acta Palaeontologica Polonica.",
+   "The bone is a vertebra, probably from the tail, and it came from marine rock about 82 million years old. That seems strange for a land animal, but the researchers think the dinosaur died near the coast, its body floated out to sea, and it sank to the seabed among the ammonites. The animal was modest by titanosaur standards, perhaps 20 to 23 feet long, compared with relatives over 100 feet. It may have been a youngster, or an adult of a small species.",
+   "The find also fills a hole on the map. Titanosaurs were common in South America but have never been found in Australia, and there is only scant evidence of them in New Zealand. At the time, Antarctica was not icy but covered in temperate forest and still linked to the other southern continents. A titanosaur on the Antarctic Peninsula supports the idea that these giants used it as a route between South America and lands farther east. As Antarctic ice retreats, Barrett expects more dinosaurs to surface."
+  ],
+  "why": "Museum collections are full of specimens collected for one purpose and never re-examined. Some of the most important discoveries now happen in storage rooms, not in the field.",
+  "src": {
+   "title": "UCL News: First-ever dinosaur found in Antarctica described by science",
+   "url": "https://www.ucl.ac.uk/news/2026/jun/first-ever-dinosaur-found-antarctica-described-science"
+  }
+ },
+ {
+  "id": "2026-12-28-romer-light",
+  "date": "2026-12-28",
+  "n": 3,
+  "cat": "astro",
+  "label": "Astronomy",
+  "kind": "From history",
+  "title": "The moon that ran late and revealed the speed of light",
+  "hook": "In 1676 a young Danish astronomer predicted that one of Jupiter's moons would show up about ten minutes behind schedule. The delay meant light itself takes time to travel.",
+  "body": [
+   "Imagine a friend on a distant hill who flashes a lantern exactly once an hour. If you stand still, the flashes arrive an hour apart. But if you walk steadily away, each flash has a little farther to travel than the last, so they reach you slightly more than an hour apart, even though your friend never changed the rhythm. Walk toward the hill, and they come slightly early. That simple picture is the whole idea behind one of the great measurements in history.",
+   "In the 1600s the lantern was Io, the innermost of Jupiter's four big moons. It circles Jupiter about every 42 and a half hours and disappears into Jupiter's shadow on every orbit. Galileo had suggested using these eclipses as a cosmic clock that anyone could read from anywhere on Earth. That mattered because sailors and mapmakers badly needed a way to find longitude, their east-west position, which depends on knowing the exact time. Giovanni Domenico Cassini, director of the new Paris Observatory, built tables predicting the eclipses.",
+   "Ole Rømer was a young Dane fresh from the University of Copenhagen. He had helped the French astronomer Jean Picard time eclipses at Tycho Brahe's old observatory, and Picard brought him to Paris. Timing Io again and again, Rømer noticed that the gaps between eclipses were not constant. They stretched out during the months when Earth was moving away from Jupiter and shrank when Earth was moving toward it.",
+   "A moon should not change its pace with the seasons on a different planet. Rømer's explanation was the lantern on the hill: light does not arrive instantly. When Earth is farther away, the news of each eclipse takes longer to reach us. In 1676 he predicted that an emergence of Io in mid-November would be seen about ten minutes later than the old method said. He estimated that light needs about 22 minutes to cross the full width of Earth's orbit around the Sun.",
+   "His boss was not persuaded. Cassini argued that the other moons of Jupiter did not show the effect clearly and that some irregularities were unexplained. He kept patching his tables with corrections but never accepted the idea. Others were quicker. The Dutch scientist Christiaan Huygens used Rømer's work to make a rough estimate of light's speed, and in England Isaac Newton wrote that sunlight takes seven or eight minutes to reach us. The skeptic Robert Hooke considered the speed so great as to be practically instantaneous.",
+   "The argument was not settled until James Bradley's work on starlight, measured in 1727 and published in 1729, independently confirmed that light has a finite speed. Rømer's 22 minutes was too long; Bradley's own figure, 8 minutes 13 seconds from the Sun, puts the full crossing near 16 and a half, so Rømer's number implies a speed about a quarter too low. But it was the right size, and more accurate than a famous laboratory measurement made by Hippolyte Fizeau in 1849. Most of Rømer's own notes burned in the Copenhagen fire of 1728."
+  ],
+  "why": "Rømer turned a nuisance in a timekeeping table into a fundamental constant of nature. The same habit, taking small leftover errors seriously instead of explaining them away, still drives discovery in science.",
+  "src": {
+   "title": "Wikipedia: Rømer's determination of the speed of light",
+   "url": "https://en.wikipedia.org/wiki/R%C3%B8mer%27s_determination_of_the_speed_of_light"
+  }
+ },
+ {
+  "id": "2026-12-28-extinct-antibiotics",
+  "date": "2026-12-28",
+  "n": 4,
+  "cat": "ai",
+  "label": "AI",
+  "kind": "Recent · 2026",
+  "title": "Hunting tomorrow's antibiotics in the genes of woolly mammoths",
+  "hook": "A Penn lab uses AI to read the genetic code of extinct animals for germ-killing molecules. This year it taught the AI to improve the best ones, and two worked in mice about as well as a last-resort drug.",
+  "body": [
+   "Think of the body as a library of recipes. DNA is written in an alphabet of four letters, and it spells out proteins, which use an alphabet of twenty building blocks. Some of the shortest of these recipes, called peptides, are just a few dozen building blocks long, and a number of them work as natural weapons against bacteria, punching holes in a germ's outer skin. Every animal's genes hold thousands of them, including animals that died out long ago.",
+   "The bioengineer César de la Fuente at the University of Pennsylvania calls his approach to this library molecular de-extinction. The motivation is antibiotic resistance: bacteria keep evolving defenses against our drugs, and one projection cited by researchers estimates 39 million deaths worldwide from resistant infections by 2050. Instead of testing natural samples one at a time, his team trained a deep-learning model, called APEX, to read a protein sequence and predict whether pieces of it would kill bacteria.",
+   "In a 2024 study, they turned APEX loose on the known proteins of extinct organisms, including woolly mammoths, giant sloths, ancient penguins and extinct elephants. It flagged 11,035 candidate sequences that don't appear in any living organism. The team made 69 of them in the lab. Most killed bacteria, often by attacking the inner membrane of the cell rather than the outer wall that many known peptides target. Three, named mammuthusin-2 from the woolly mammoth, elephasin-2 from an extinct straight-tusked elephant and hydrodamin-1 from an ancient sea cow, fought infections in mice.",
+   "Finding a molecule is not the same as making it good, though. In May 2026, in the journal Nature Machine Intelligence, the team described ApexGO, which works like an editor revising a draft. One part proposes small changes to a peptide's sequence. APEX predicts whether each change will make it a better germ killer. A strategy called Bayesian optimization, a way of choosing the next experiment based on what earlier guesses revealed, decides which edits to try next.",
+   "They started with ten peptides from extinct organisms and asked for ten improved versions of each. Of those 100 new molecules, 86 killed at least one kind of lab-grown bacteria, and more than two-thirds beat the original they came from. In mice infected with a drug-resistant strain, two of the redesigned peptides cut bacterial numbers about as well as polymyxin B, an approved antibiotic doctors keep in reserve for the hardest cases.",
+   "The researchers stress these are early-stage candidates. Only a handful of peptides, two originals and two redesigns, went into mice, and nothing has been tried in people. The same lab has also used APEX to comb through animal venoms and through archaea, single-celled microbes that are neither bacteria nor plants nor animals. Before any could become a medicine, they need work on safety, stability and how long they last in the body. Still, de la Fuente says discovery that once took years can now happen fast: \"now in minutes we can discover antibiotics.\""
+  ],
+  "why": "Drug discovery has long been slow and expensive, which is one reason few new antibiotics reach patients. AI that both finds and redesigns candidates could reshape the economics of fighting resistant infections.",
+  "src": {
+   "title": "Penn Engineering: Penn Engineers Create AI Tool to Speed Antibiotic Discovery",
+   "url": "https://www.engineering.upenn.edu/stories/penn-engineers-create-ai-tool-to-speed-antibiotic-discovery/"
+  }
+ },
+ {
+  "id": "2026-12-28-bertha-benz",
+  "date": "2026-12-28",
+  "n": 5,
+  "cat": "tech",
+  "label": "Technology",
+  "kind": "From history",
+  "title": "The secret road trip that sold the world on the automobile",
+  "hook": "In 1888 Bertha Benz took her husband's experimental car without telling him, drove 65 miles with two teenage sons, and fixed it along the way with a hatpin and a garter.",
+  "body": [
+   "Bertha Ringer grew up in Pforzheim, in southwestern Germany, the daughter of a builder who had made money in real estate. Universities were closed to women, so she never studied engineering. But in 1869 she met a penniless young mechanic named Carl Benz, and in 1870, two years before their wedding, she put part of her dowry into his struggling business. As an unmarried woman she had the legal right to invest. Once she married him, German law took that standing away.",
+   "The money kept the Benz workshop alive through hard years, including a time when a bailiff emptied it over debts. By the end of 1885 Carl had built a horseless carriage, a three-wheeled machine with a gasoline engine, and he patented it alone because Bertha could not legally join the application. The Patent-Motorwagen made its public debut in Mannheim in 1886. Then it mostly sat. Carl was a gifted engineer and a poor salesman, and the rival Gottlieb Daimler was closing in.",
+   "At dawn on August 5, 1888, Bertha, then 39, wheeled the latest model out with her sons Eugen, 15, and Richard, 13. She left no request with the authorities and told her husband nothing. The stated reason was a visit to her mother in Pforzheim, about 65 miles away. The real goal was to prove the car could make a real journey and to restore Carl's faith in his own invention. There were no roads built for cars, so they followed wagon tracks.",
+   "The trip became a rolling repair job. The car had no real fuel tank, only a few liters in its system, so Bertha had to find more of a petroleum solvent called ligroin, then sold only in pharmacies. A druggist in the town of Wiesloch sold her some, earning his shop the title of the world's first filling station. She cleared a blocked fuel line with her hatpin and used her garter as insulation. A blacksmith helped repair the drive chain. When the wooden brakes wore down, a shoemaker fitted leather pads, arguably the first brake linings. The engine was cooled by evaporating water, so they topped up at every stop. With only two gears, the car could not climb steep hills, and the boys got out and pushed.",
+   "They rolled into Pforzheim after dark, and Bertha sent Carl a telegram saying they had made it. A few days later she drove home. The journey made newspapers, exactly as she had hoped, and she came back with a list of fixes, including a lower gear for hills and better brakes, which the company adopted.",
+   "Benz and Cie. grew into a major carmaker and in 1926 merged with Daimler's firm. Bertha lived until 1944. On her 95th birthday, the technical university in Karlsruhe, once closed to women, made her an honorary senator. Today a signposted Bertha Benz Memorial Route retraces her drive."
+  ],
+  "why": "Inventions rarely succeed on engineering alone. Bertha Benz's drive was a demonstration, a road test and a marketing campaign rolled into one, and it showed that people had to see a new technology work before they would trust it.",
+  "src": {
+   "title": "Wikipedia: Bertha Benz",
+   "url": "https://en.wikipedia.org/wiki/Bertha_Benz"
+  }
+ },
+ {
   "id": "2026-12-27-eskimo-curlew",
   "date": "2026-12-27",
   "n": 1,
