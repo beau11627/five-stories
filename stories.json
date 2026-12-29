@@ -1,5 +1,125 @@
 [
  {
+  "id": "2026-12-29-cicero",
+  "date": "2026-12-29",
+  "n": 1,
+  "cat": "spies",
+  "label": "Spies",
+  "kind": "From history",
+  "title": "The ambassador's valet sold Britain's secrets for counterfeit pounds",
+  "hook": "A servant with a locksmith's past photographed the British ambassador's secret papers for the Nazis. They doubted his gold-mine of intelligence, and paid him largely in forged money.",
+  "body": [
+   "In the autumn of 1943, the British ambassador to Turkey, Sir Hughe Knatchbull-Hugessen, had a habit that should have worried someone. He took secret papers home from the embassy in Ankara and kept them in a document box at his residence. Turkey was neutral in the war, which made its capital a crossroads for diplomats and spies from every side. And the ambassador's newest servant had been hired before anyone finished checking his background.",
+   "That servant was Elyesa Bazna, and his past was a patchwork. Born in 1904 in Pristina, then part of the Ottoman Empire, he moved to Istanbul as a boy. As a young man he spent three years in a French labor camp for theft, then worked at a French motor company, where he learned locksmithing. Back in Turkey he was a fire brigade chief, a taxi driver and a valet to foreign diplomats. One of them, a German businessman, had fired him for reading his mail. Even so, a British embassy official recommended him, and the ambassador gave him the job, a uniform and a notably generous salary.",
+   "The locksmithing paid off. Bazna made impressions of the key to the ambassador's document box and had copies made. While Knatchbull-Hugessen slept, bathed or played the piano, his valet opened the box and photographed what was inside. On October 26, 1943, Bazna walked into the German embassy and asked for £20,000 for two rolls of film. A German security officer there, Ludwig Carl Moyzisch, became his handler, and the German ambassador, Franz von Papen, gave him a code name: Cicero.",
+   "What Cicero delivered was extraordinary. There was material from the Allied leaders' conferences in Moscow, Tehran and Cairo. One document carried the highest British secrecy marking, BIGOT, and mentioned Overlord, the code name for the coming invasion of France. The Nazi foreign minister, Joachim von Ribbentrop, showed the first photographs to Hitler himself. The British Foreign Office later concluded that the material could easily have compromised the invasion.",
+   "It didn't, largely because the Germans could not bring themselves to trust it. There were too many photographs, and they were too clear. German experts who examined 112 of them suspected a second person must have helped, which raised the fear of a British trick. Von Papen and Ribbentrop disliked each other, which hampered the analysis, and the Germans did not piece together the Overlord clues until after the war. Historians still argue over whether Bazna was a lone opportunist, a British double agent or someone working for Turkish security.",
+   "The affair came apart through another spy. Moyzisch's own secretary, Cornelia Kapp, was secretly working for the American intelligence service, the OSS. In March 1944 she opened a courier bag containing information about Cicero, then fled Turkey and eventually reached the United States. Bazna had already stopped selling by the end of February, and he left the embassy that spring without trouble. Nobody identified him as Cicero until after the war.",
+   "Then came the twist. The Germans paid him about £300,000, which he kept hidden, but roughly half of it came from Operation Bernhard, the Nazi scheme to forge British banknotes. When Bazna tried to build a hotel after the war, the Bank of England found his notes were mostly fake, and he went to prison for using counterfeit money. He spent his later years giving singing lessons, selling used cars and working as a night watchman. He asked the West German government to reimburse him for the forgeries and was never paid. He died in Munich in 1970."
+  ],
+  "why": "Cicero is a textbook case of intelligence failing at the analysis stage rather than the collection stage: the secrets arrived, but suspicion and rivalry kept anyone from acting on them. That gap between having information and believing it still haunts intelligence work.",
+  "src": {
+   "title": "Wikipedia: Elyesa Bazna",
+   "url": "https://en.wikipedia.org/wiki/Elyesa_Bazna"
+  }
+ },
+ {
+  "id": "2026-12-29-sanday-wreck",
+  "date": "2026-12-29",
+  "n": 2,
+  "cat": "arch",
+  "label": "Archaeology",
+  "kind": "Recent · 2025",
+  "title": "A storm uncovered a shipwreck, and tree rings gave it a name",
+  "hook": "A boy on a run spotted wooden ribs poking out of an Orkney beach. Tree rings, old naval ledgers and a team of islanders revealed a Royal Navy warship from the American Revolution.",
+  "body": [
+   "In February 2024, a winter storm scoured the dunes of a remote beach on Sanday, one of Scotland's Orkney Islands. Soon afterward a schoolboy out for a run noticed something poking out of the sand: the curved wooden ribs of a ship.",
+   "Sanday, home to about 500 people, has a long and unlucky relationship with the sea. Around 270 shipwrecks have been recorded along its coast since the 1400s. So the question was not whether a ship had wrecked there, but which one. The islanders moved quickly. Local farmers used tractors and trailers to haul about 12 tons of oak timbers off the beach, and 20 community researchers joined archaeologists from Wessex Archaeology, a British charity, to work out what they had found.",
+   "Their key tool was dendrochronology, or tree-ring dating. A tree adds one ring each year, thick in good growing years and thin in bad ones, so a long run of rings forms a pattern, almost like a barcode, that can be matched against reference records from known places and times. Samples from the Sanday timbers showed that some of the trees had been cut down between 1748 and 1762, and others between the 1750s and 1780s. The wood came from south and southwest England.",
+   "That was a fingerprint. Any candidate ship whose dates or origins didn't fit could be crossed off. The team then compared the survivors with archive records describing how ships were built, what they were made of and how big they were. One name rose to the top: the Earl of Chatham, a London whaling ship of about 500 tons that was wrecked off Sanday in 1788. Naval records at The National Archives and the National Maritime Museum in London revealed that the whaler had an earlier life. It had been HMS Hind.",
+   "The Hind was a 24-gun Royal Navy frigate built in Chichester in 1749. It was stationed in Jamaica early on, then fought at the sieges of Louisbourg and Quebec in the 1750s, part of the struggle in which Britain took Canada from France. During the American Revolutionary War it escorted convoys, and in 1780 and 1781 it intercepted at least four American privateers, privately owned ships licensed to raid enemy shipping. In January 1784 the navy sold it to a London merchant, and it began a second career hunting whales in the Arctic waters off Greenland. In its first four seasons it brought home 19 whales.",
+   "In March 1788, heading north from the Thames for its fifth season under a new captain, the ship was wrecked in the Bay of Lopness, at Sanday's northeast tip. All 56 crew survived and were sent home from Orkney the following month. Ben Saunders, the project's senior marine archaeologist, called it \"a lucky ship,\" admitting that was a strange thing to say about a wreck. There is a neat symmetry, too: stormy seas may have helped wreck it in 1788, and stormy seas uncovered it 236 years later.",
+   "The identification was announced in July 2025. Today the timbers rest in a freshwater tank at the Sanday Heritage Centre while islanders discuss how to put them on permanent display. Saunders gave the credit to the community: it was down to them, he said, that the ship was discovered, recovered and protected."
+  ],
+  "why": "The Sanday wreck shows how much of the past can be recovered from humble clues when local volunteers and scientists pool what they know. It is, in effect, open-source investigation applied to history.",
+  "src": {
+   "title": "Wessex Archaeology",
+   "url": "https://www.wessexarch.co.uk/250-year-old-sanday-wreck-identified"
+  }
+ },
+ {
+  "id": "2026-12-29-rogozov",
+  "date": "2026-12-29",
+  "n": 3,
+  "cat": "med",
+  "label": "Medicine",
+  "kind": "From history",
+  "title": "Alone in Antarctica, the only surgeon had to operate on himself",
+  "hook": "In 1961 the sole doctor at a remote Soviet Antarctic base developed appendicitis. Blizzards ruled out rescue, so he removed his own appendix, awake, with a mirror and two untrained helpers.",
+  "body": [
+   "Novolazarevskaya Station was brand new in the spring of 1961, a Soviet research base on the Antarctic coast that had been set up that January. Thirteen people were spending the polar winter there, and one of them was the doctor: Leonid Rogozov, 27, a surgeon in training from Siberia who had paused his studies in Leningrad to join the Sixth Soviet Antarctic Expedition.",
+   "On the morning of April 29, Rogozov felt weak and nauseated, with a moderate fever. Then a pain settled low on the right side of his belly. He knew what that pattern could mean. The appendix, a small finger-shaped pouch attached to the large intestine, can become inflamed, and if it bursts, infection can spread through the abdomen. He tried treating it without surgery. It didn't work. By the next day he showed signs of peritonitis, an inflammation of the lining of the abdomen, and by evening he was much worse.",
+   "Rescue was out of the question. The nearest Soviet station, Mirny, was more than 1,600 kilometers away, about 1,000 miles. Other countries' Antarctic stations had no aircraft available, and blizzards would have made any landing impossible anyway. The only surgeon within reach was the patient.",
+   "At 2 a.m. on May 1, Rogozov began. He lay semi-reclined, half-turned onto his left side. Two colleagues, a driver and a meteorologist, handed him instruments and held a mirror so he could see areas his own eyes could not reach directly. His only anesthetic was novocaine, a local numbing drug, injected into the wall of his abdomen. He was awake for all of it. He made an incision about 10 to 12 centimeters long, roughly four to five inches.",
+   "The work did not go smoothly. While opening the peritoneum, the membrane that wraps the abdominal organs, he accidentally cut the cecum, the pouch where the large intestine begins, and had to stitch it closed. About half an hour in, weakness and nausea overtook him, and he stopped several times to rest. When he reached the appendix, he found a dark stain at its base. By his own estimate, it would have burst within a day. He removed it, put antibiotics directly into his abdominal cavity and closed up. By about 4 a.m. it was over.",
+   "His recovery was remarkably quick. His temperature returned to normal after five days, the stitches came out on the seventh, and within about two weeks he was back at his regular duties. Colleagues had photographed the operation, and the story made him famous across the Soviet Union. That year he received the Order of the Red Banner of Labour. The episode also changed policy: extensive medical checks became mandatory for people sent on such expeditions.",
+   "Rogozov returned home in 1962, earned an advanced medical degree, and spent his career as a surgeon in the city now called Saint Petersburg, eventually heading the surgery department of a tuberculosis research institute. He died in 2000. He was not the only doctor to operate on himself; an American surgeon, Evan O'Neill Kane, removed his own appendix in 1921. But Rogozov did it at the bottom of the world, with no one else who could have done it."
+  ],
+  "why": "Rogozov's ordeal is a stark lesson in planning for risk in remote places: when help is a thousand miles and a blizzard away, the real safety net is screening people before they go, which is exactly what polar programs began demanding after him.",
+  "src": {
+   "title": "Wikipedia: Leonid Rogozov",
+   "url": "https://en.wikipedia.org/wiki/Leonid_Rogozov"
+  }
+ },
+ {
+  "id": "2026-12-29-singapore-stone",
+  "date": "2026-12-29",
+  "n": 4,
+  "cat": "lang",
+  "label": "Language",
+  "kind": "Recent · 2026",
+  "title": "The British blew up a mystery inscription. Software is now rebuilding it.",
+  "hook": "The Singapore Stone carried about 50 lines in a script no one can read, until the British blew it apart in 1843. A linguist's \"prediction machine\" is trying to reconstruct the missing text.",
+  "body": [
+   "Imagine a page from a book written in a language no one alive can read. Now imagine someone shreds it, and you are left holding a single scrap plus a few rough sketches made before the shredding. That is roughly the puzzle facing anyone who wants to read the Singapore Stone.",
+   "In 1819 the British recorded a large sandstone slab at the mouth of the Singapore River. It was about three meters square, roughly ten feet on a side, and carved with around 50 lines of writing. Scholars think it dates from somewhere between the 10th and 14th centuries. Sir Stamford Raffles, the British East India Company official often called the founder of modern Singapore, tried and failed to decode it. In 1837 the politician William Bland and the scholar James Prinsep made hand drawings of it.",
+   "Six years later, in 1843, the British blew the stone apart to clear space for building, including a fort. Three fragments were saved and shipped to a museum in Calcutta, where their whereabouts went undocumented for decades. In 1918 one piece was returned to Singapore, and it is now in the National Museum of Singapore. That fragment, copies of the other two, and the old drawings, which are imperfect and show erosion and gaps, are nearly all that survives of the text.",
+   "The script resembles regional writing systems such as Kawi, used for Old Javanese, but it doesn't match any known one, and no one knows what language it records. Ideas linking it to the Majapahit Empire of Java, to a South Indian ruler, or to Badang, a legendary strongman of Singapore folklore, remain speculation.",
+   "The linguist Francesco Perono Cacciafoco, now at Xi'an Jiaotong-Liverpool University in China, has spent years attacking the problem with a tool his team calls Read-y Grammarian, a \"prediction machine\" developed with Colin Loh, an engineer and mathematician at the National University of Singapore. It works a bit like the autocomplete on a phone. Every surviving character gets its own code, and the software tracks where each one sits in its line to map out the gaps. Then, using statistics about how human languages behave, such as how often symbols appear and in what patterns, it proposes characters to fill the holes. Researchers can tune it to follow the grammar of a candidate language, such as Javanese, and then review its suggestions for plausibility.",
+   "In a recent article, Perono Cacciafoco reported that the team has reconstructed several plausible versions of a complete text. He is careful about what that means. Reconstructing is not reading: a text is only truly deciphered when it can be read and understood in full. The surviving pieces are too small for reliable frequency analysis, so the team hopes for a lucky match, such as a recognizable name of a king, a god or a place, that could unlock the rest. If the language were a true isolate, related to nothing known, he has said decipherment would be impossible, though he considers that very unlikely.",
+   "A faster, more advanced version is in the works that will add historical phonology, the study of how a language's sounds shift over centuries. The team hopes the approach will help with other damaged texts, from manuscripts and papyri to famously unread scripts like the Indus Valley script and Rongorongo of Easter Island."
+  ],
+  "why": "Decipherment used to depend on a lucky bilingual find like the Rosetta Stone. Projects like this test whether statistics and pattern-matching can squeeze meaning out of fragments too small for traditional methods, a question that matters for every damaged archive.",
+  "src": {
+   "title": "The Conversation (via inkl): Cracking the code",
+   "url": "https://www.inkl.com/news/cracking-the-code-how-a-prediction-machine-is-resurrecting-the-singapore-stone"
+  }
+ },
+ {
+  "id": "2026-12-29-farinelli",
+  "date": "2026-12-29",
+  "n": 5,
+  "cat": "music",
+  "label": "Music",
+  "kind": "From history",
+  "title": "Europe's greatest singer took a job singing to one sad king",
+  "hook": "The most celebrated opera star of the 1730s left the stage to sing for a melancholy Spanish king, and for nearly a decade he apparently sang him the same songs every night.",
+  "body": [
+   "In the 1730s, the most famous singer in Europe was a man named Carlo Broschi, known on stage as Farinelli. Born in 1705 in Andria, in southern Italy, he had been castrated before puberty, a practice then common for male opera singers. It kept his voice high as his body grew, and by adulthood he could command three octaves and sustain the highest soprano notes.",
+   "His training was famous for its patience. He studied in Naples under the composer Nicola Porpora until he was 17, and he reportedly spent three years on a single interval, the jump between two notes, and another year perfecting its trill, a rapid flicker between neighboring notes. He debuted in Naples in 1720, sang in Rome and Venice, toured Europe with the leading singers of the day, and in 1734 starred in London with a company called the Opera of the Nobility.",
+   "Meanwhile, in Madrid, King Philip V of Spain was falling apart. He suffered fits of manic depression and deep melancholy. He refused to dress properly, would not shave and neglected the business of ruling. His second wife, Elizabeth Farnese, was firmly in charge, and after other remedies failed, a court doctor named Giuseppe Cervi proposed a different treatment: music.",
+   "On August 25, 1737, the Spanish court engaged Farinelli as chamber musician to the king. According to the story told ever since, he first sang in a room next to the royal apartments, out of sight. By the end of his second song, Philip was visibly moved and ordered the singer brought before him. The king showered him with compliments and agreed to pay him a salary for life.",
+   "What followed may be the strangest job in music history. Each night Farinelli sang eight or nine arias for the king and queen, usually with a trio of musicians. He kept it up for the better part of ten years, apparently singing the same songs every evening. A voice that had filled opera houses across Europe now performed, night after night, for an audience of two. He had expected a short stay in Spain. He stayed more than two decades.",
+   "He became far more than an entertainer. He grew close to the king and counseled both Philip and his heir, Ferdinand. In 1738 he brought an entire Italian opera company to Madrid. When Philip died in 1746, Ferdinand VI, who had inherited his father's melancholy, kept Farinelli on and made him artistic director of the court theaters, where he staged lavish productions, sometimes with live horses and ships on stage.",
+   "The run ended in 1759, when Ferdinand died and the new king, Charles III, dismissed him. Farinelli returned to Italy and retired to an estate in Bologna, where he collected paintings and musical instruments and received visits from leading figures from across Europe. He died there in 1782."
+  ],
+  "why": "Long before music therapy had a name, a royal court bet that a voice could do what its doctors couldn't, and the experiment turned the era's biggest star into a private remedy for one man.",
+  "src": {
+   "title": "Interlude: Music to Soothe the Mad King",
+   "url": "https://interlude.hk/music-to-soothe-the-mad-king/"
+  }
+ },
+ {
   "id": "2026-12-28-bisland",
   "date": "2026-12-28",
   "n": 1,
