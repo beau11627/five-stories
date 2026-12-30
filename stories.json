@@ -1,5 +1,122 @@
 [
  {
+  "id": "2026-12-30-tank-serials",
+  "date": "2026-12-30",
+  "n": 1,
+  "cat": "math",
+  "label": "Math & computing",
+  "kind": "From history",
+  "title": "Spies guessed 1,400 tanks a month. Serial numbers said 246.",
+  "hook": "During World War II, Allied intelligence badly overestimated German tank production. A handful of statisticians, reading the numbers stamped on captured parts, got it almost exactly right.",
+  "body": [
+   "Picture a town where every taxi has a number painted on its door, starting at 1. You stand on a corner and watch four cabs go by: numbers 19, 40, 42 and 60. How many taxis does the town have? It has at least 60, obviously. But it would be a strange coincidence if you had happened to spot the very highest one, so the true number is probably a bit more. The question is how much more.",
+   "During World War II that was not a parlor puzzle. The Western Allies badly wanted to know how many tanks German factories were turning out each month, and conventional intelligence was producing alarming answers. For the stretch from June 1940 to September 1942, the intelligence estimate ran to roughly 1,400 tanks a month.",
+   "A group of Allied economists and statisticians tried a different route. German industry was orderly: tank components were stamped with serial numbers that ran upward in sequence. Every captured or wrecked tank was, in effect, a taxi spotted on the corner. Gearboxes turned out to be the most useful, because their numbers ran in two unbroken sequences. Chassis and engine numbers helped too, though they were messier to interpret.",
+   "The wheels gave the most ingenious result. Road wheels were made in molds, and the numbering revealed roughly how many molds were in use. British wheel manufacturers then told the analysts how many wheels a single mold could produce in a month. From just two captured tanks, carrying 64 road wheels between them, the team estimated that Germany had built 270 tanks in February 1944. After the war, German records showed the real number: 276.",
+   "The broader record was just as striking. For June 1940 the statistical estimate was 169 tanks, against an intelligence guess of 1,000; the true figure was 122. For August 1942 the statisticians said 327, intelligence said 1,550, and the factories had actually built 342. Over the whole 1940 to 1942 period, serial numbers pointed to about 246 tanks a month. The records of Albert Speer's armaments ministry, examined after the war, showed 245.",
+   "The arithmetic behind this is surprisingly simple. Take the highest serial number you have seen, then add the average gap between the numbers in your sample, minus one. With the taxis, the highest is 60 and you saw four cabs, so you add 60 divided by 4, giving 15, and subtract one: about 74 taxis. The highest number alone always runs low, because you almost never catch the very last one; adding the typical gap corrects for that bias. Statisticians call this the minimum-variance unbiased estimator, which simply means it is right on average and wobbles as little as possible from sample to sample.",
+   "The trick outlived the war. Analysts later used serial numbers to size up V-2 rocket production, Americans in the 1980s estimated Israeli Merkava tank output even though the figures were classified, and it has even been used to estimate sales of the Commodore 64 home computer at about 12.5 million. The method's postwar write-up, by the economists Richard Ruggles and Henry Brodie in 1947, gave the estimator itself only a brief mention, which is perhaps why so few people know the story."
+  ],
+  "why": "It is a perfect real-world case of sampling and bias, and a reminder that a small, honest sample analyzed carefully can beat a mountain of alarming anecdotes. That is exactly why it makes such a good classroom example.",
+  "src": {
+   "title": "Wikipedia: German tank problem",
+   "url": "https://en.wikipedia.org/wiki/German_tank_problem"
+  }
+ },
+ {
+  "id": "2026-12-30-tilcayo",
+  "date": "2026-12-30",
+  "n": 2,
+  "cat": "wild",
+  "label": "Wildlife",
+  "kind": "Recent · 2026",
+  "title": "The rescued kitten that turned out to be a new species",
+  "hook": "A small spotted cat living in a Bolivian animal refuge looked a little off to one biologist. Seven years later, its DNA made it the first new wild cat species named in more than a century.",
+  "body": [
+   "In 2017 a man in Bolivia handed over a small spotted cat to an animal sanctuary. He had found it as a kitten near a forest and kept it for about a year. The cat settled in at the Senda Verde Animal Refuge, on the subtropical slopes of the Andes, and for a while it was just another rescued animal with a sad backstory.",
+   "Then, in 2019, the biologist Paola Nogales-Ascarrunz, who leads the Bolivian Felids Research Program, was putting together a booklet about the country's wild cats. Looking at this one, she noticed that the rosettes on its coat, the ring-shaped spots that leopards and their relatives wear, were far larger than the ones on the Brazilian tiger cat pictured in her guidebook. It was supposed to be that species. It did not look like it.",
+   "Tiger cats are an awkward group for anyone who likes tidy categories. They are small, spotted forest cats of Central and South America, also called oncillas or tigrillos. The species was first described in 1775 from a single illustration of an animal seen in French Guiana, and for a long time scientists assumed one species ranged across most of the continent. In 2013 genetic work showed it was really two. In 2024 another was split off. The trouble is that these are what biologists call cryptic species: populations that have been evolving separately for a long time but look almost identical from the outside.",
+   "So the team, including Jonas Lescroart of the University of Antwerp and the geneticist Eduardo Eizirik in Brazil, went to the most reliable evidence there is: whole genomes. They compared DNA from 38 cats across South America, including eight museum specimens. The Bolivian cat's lineage, they found, had split from the other tiger cats about 1.4 million years ago. That is roughly as deep a split as the one between modern lions and the extinct cave lions.",
+   "The study, published in Current Biology in September 2026, named it Leopardus tilcayo, making five tiger cat species in all, and the first new living cat species formally described since the pampas cat in 1923. The animal is tiny, about 18 inches long and around 3 pounds, smaller than a typical house cat, with light brown fur, a small scrunched face, short round ears and long whiskers. It lives in the Yungas, the steep, humid, often cloud-wrapped forests on the eastern side of the Bolivian Andes.",
+   "The name came from the people who already knew the animal. Locals called it tilcayo, and nobody could say what the word meant; it does not seem to be Spanish or Quechua. One man explained simply that his grandfather had called it that, so he did too.",
+   "Almost everything else is still a blank. Rodent remains in its droppings hint at its diet, and camera traps suggest it is mostly active at night. No one knows how many exist. As one outside expert pointed out, splitting one widespread species into several also shrinks each population on paper, so animals that seemed secure may suddenly need protection."
+  ],
+  "why": "Even among cats, among the most studied animals on Earth, genetics keeps revealing species hiding in plain sight. Each split redraws the conservation map, because protection depends on knowing what actually exists and where.",
+  "src": {
+   "title": "National Geographic",
+   "url": "https://www.nationalgeographic.com/animals/article/meet-the-first-new-cat-species-discovered-in-100-years"
+  }
+ },
+ {
+  "id": "2026-12-30-thames-tunnel",
+  "date": "2026-12-30",
+  "n": 3,
+  "cat": "eng",
+  "label": "Engineering",
+  "kind": "From history",
+  "title": "A shipworm taught Marc Brunel how to dig under the Thames",
+  "hook": "Digging under the Thames meant burrowing through soft, wet ground beneath a working river. An engineer found his method in a worm that chews through ships, then spent years fighting floods to prove it.",
+  "body": [
+   "At the Royal Dockyard in Chatham, the French-born engineer Marc Brunel picked up a piece of rotten ship's timber riddled with holes. The culprit was the shipworm. Studying how the little animal bored its way through solid timber, Brunel wondered whether men could dig through the soft, wet ground under a river the same way.",
+   "Brunel's answer was the tunneling shield, an enormous iron frame that worked like a giant mechanical version of the worm. It was divided into 36 cells stacked on three levels, stood 21 feet tall and weighed about 90 tons. Each miner stood in his own cell behind a row of wooden boards. He removed one board at a time, dug out a few inches of earth, and replaced it. When the whole face had been dug, the frames were jacked forward about nine inches, and the process began again.",
+   "Work began in 1825 from a shaft at Rotherhithe, and the river fought back almost at once. In May 1827 water burst through the roof and flooded the tunnel. To plug the hole, workers dumped about 20,000 cubic feet of earth in bags into the Thames above it, and pumping it dry took four months. When work resumed that November, Brunel held a banquet for 50 guests inside the tunnel itself, a statement of confidence as much as a party.",
+   "The confidence did not last. On January 12, 1828, the river broke in again and six miners drowned. Conditions underground were miserable even on good days. The river water was badly polluted, and men suffered poisoning, constant headaches, diarrhea and temporary blindness, while temperatures could swing by 30 degrees Fahrenheit in an hour. After the 1828 flood the company ran out of money, and work stopped.",
+   "It took seven years to win a government loan of 246,000 pounds, and then six more years of digging. Averaged over the whole project, the tunnel advanced about four inches a day. When it finally opened, more than sixteen years after work began, it was a marvel without a purpose: the ramps needed for horse-drawn carts were never built, so it served only people on foot, who paid a penny each. The tolls barely covered the interest on the loan, and the passages filled with vendors and homeless people, earning the nickname the Hades Hotel.",
+   "Its second life was better. In 1869 the East London Railway bought it and ran steam trains through it, and it is still part of London's rail network. Brunel's shield idea outlived it too: some version of it has been used in almost every major tunnel since, for about 180 years. So did his family name: his son Isambard became a celebrated shipbuilder and railway engineer."
+  ],
+  "why": "Nearly every subway and road tunnel dug through soft ground descends from Brunel's shield, and the tunnel itself is a classic case of a technical triumph that was a financial failure until a new use came along.",
+  "src": {
+   "title": "Smithsonian Magazine",
+   "url": "https://www.smithsonianmag.com/history/the-epic-struggle-to-tunnel-under-the-thames-14638810/"
+  }
+ },
+ {
+  "id": "2026-12-30-antimatter-truck",
+  "date": "2026-12-30",
+  "n": 4,
+  "cat": "sci",
+  "label": "Science",
+  "kind": "Recent · 2026",
+  "title": "Physicists took 92 particles of antimatter for a ride on a truck",
+  "hook": "Antimatter vanishes the instant it touches ordinary matter, yet CERN scientists packed some into a one-ton box, loaded it on a truck and drove it around campus. It survived.",
+  "body": [
+   "Imagine trying to carry a soap bubble across a busy room without it ever touching anything: not your hand, not the air currents, not the walls. Now imagine the bubble would explode if it touched anything at all. That is roughly the problem of moving antimatter.",
+   "Antimatter is the mirror image of ordinary matter. An antiproton is like a proton, the particle at the heart of every atom, but with the opposite electric charge. When a particle and its antiparticle meet, they annihilate, turning entirely into energy. Since everything around us is made of ordinary matter, antimatter can only be kept by holding it in empty space, touching nothing. The device that does this is called a Penning trap: a vacuum chamber where carefully shaped magnetic and electric fields hold charged particles suspended, a little like a marble that rolls to the bottom of a bowl, except the bowl is made of invisible forces.",
+   "CERN, near Geneva, runs what it calls the antimatter factory, the only place in the world where antiprotons are made, stored and studied. A team there called BASE measures antiprotons with extraordinary care, comparing properties such as their tiny internal magnetism with those of ordinary protons. If the two differed even slightly, it could help explain one of physics' biggest puzzles: the Big Bang should have made matter and antimatter in equal amounts, which would have annihilated each other and left an empty universe. Something tipped the balance, and nobody knows what.",
+   "The irony is that the factory itself is a noisy place for such delicate work. Nearby machinery makes the magnetic field flicker by about a billionth of a tesla, roughly 20,000 times weaker than Earth's own magnetic field and undetectable outside the building, but enough to limit how precise the measurements can be. The obvious fix is to take the antiprotons somewhere quieter. That meant building a trap that could travel.",
+   "The result is BASE-STEP, a portable trap weighing about 1,000 kilograms, small enough to fit through ordinary lab doors and sturdy enough to survive bumps. It contains a superconducting magnet, a magnet that carries current with no resistance but only when chilled to a few degrees above absolute zero, cooled by liquid helium. After an earlier rehearsal with ordinary protons, on March 24, 2026, the team disconnected the trap with 92 antiprotons inside, loaded it onto a truck and drove around CERN's main campus for about 30 minutes, at up to 42 kilometers an hour, or about 26 miles an hour. Afterward, the antiprotons were still there.",
+   "The real goal is much farther away. The team wants to deliver antiprotons to Heinrich Heine University in Düsseldorf, Germany, a drive of at least eight hours, and later to labs such as Leibniz University Hannover. That requires keeping the magnet below 8.2 degrees above absolute zero for the whole trip, probably with a generator on the truck powering extra cooling. Then comes what the team calls the hardest part: transferring the antiprotons into a new lab's equipment on arrival without losing them."
+  ],
+  "why": "If antimatter can travel, quieter labs across Europe could test whether matter and antimatter truly behave alike, with up to a hundred times the precision now possible, which goes straight to the question of why the universe contains anything at all.",
+  "src": {
+   "title": "CERN",
+   "url": "https://home.cern/news/base-experiment-cern-succeeds-transporting-antimatter/"
+  }
+ },
+ {
+  "id": "2026-12-30-emu-war",
+  "date": "2026-12-30",
+  "n": 5,
+  "cat": "hist",
+  "label": "History",
+  "kind": "From history",
+  "title": "Australia sent machine guns against emus. The emus won.",
+  "hook": "In 1932, desperate wheat farmers in Western Australia got the army to send soldiers with machine guns after a horde of emus. The birds scattered, outran the trucks and made a laughingstock of the campaign.",
+  "body": [
+   "After World War I, the Australian government gave thousands of returning soldiers land to farm in Western Australia. More than 5,000 veterans took up the offer. The land was often marginal, with poor soil and unreliable rain, and many settlers grew wheat. Then came the Great Depression: wheat prices collapsed in 1929, and government subsidies that had been promised never arrived.",
+   "Into that misery walked the emus. A drought in 1932 pushed about 20,000 of them onto the farms, where they broke fences and opened gaps that let smaller pests in. Emus had already been classed as vermin, and bounties on their beaks had been tried without much effect. The farmers, many of them ex-soldiers, asked for military help.",
+   "On November 2, 1932, Major G. P. W. Meredith of the Royal Australian Artillery arrived in the Campion district with a few soldiers, two Lewis light machine guns and a large supply of bullets. It went badly from the first morning. A group of about 50 emus was spotted, the soldiers opened fire, and the birds simply split up and ran in every direction, out of range. In the first three days the troops killed only about 30.",
+   "On November 4, the gunners set an ambush near a watering hole where about 1,000 emus had gathered. They waited until the birds were at point-blank range and opened fire. They had killed perhaps a dozen when the machine gun jammed, and the rest fled. The soldiers next tried mounting a gun on a truck, but the ground was so rough that the gunner could not aim, and drivers reported emus sprinting at speeds they put at 55 miles an hour. In one chase, a dead bird tangled in the steering and the truck smashed through a farmer's fence.",
+   "By one report, the soldiers had used about 2,500 rounds to kill some 200 birds within the first week, and the story had become a national joke. One politician asked whether medals should be struck for the campaign; another replied that the medals should go to the emus. The troops were withdrawn, sent out again for a second campaign, and finally recalled. Meredith calculated that it was taking about ten bullets per dead emu. He also gave the birds a grudging compliment, saying they could face machine guns \"with the invulnerability of tanks.\"",
+   "By one count, roughly 2,500 emus had been killed after about 45 days of effort, a small dent in a population of 20,000, and the military approach was abandoned. What worked better was the old, unglamorous method: in 1934 the government supplied local farmers with ammunition, and over six months they killed more than 57,000 emus. The birds' story has a gentler ending. Emus have been protected under Australian environmental law since 1999, and more than 600,000 now roam the continent."
+  ],
+  "why": "The Emu War is a funny story with a serious lesson about applying the wrong tool to an ecological problem: animals adapted to scatter and outrun predators were never going to stand still for machine guns, and the approach that did more was simply handing farmers ammunition.",
+  "src": {
+   "title": "Scientific American",
+   "url": "https://www.scientificamerican.com/blog/running-ponies/the-great-emu-war-in-which-some-large-flightless-birds-unwittingly-foiled-the-australian-army/"
+  }
+ },
+ {
   "id": "2026-12-29-cicero",
   "date": "2026-12-29",
   "n": 1,
