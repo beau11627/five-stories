@@ -1,5 +1,124 @@
 [
  {
+  "id": "2026-12-31-camp-century",
+  "date": "2026-12-31",
+  "n": 1,
+  "cat": "earth",
+  "label": "Earth science",
+  "kind": "Recent · 2026",
+  "title": "A secret nuclear base, a lost freezer jar, and Greenland's warm past",
+  "hook": "A Cold War plan to hide missiles under the ice produced a jar of mud that sat forgotten in a freezer for decades. This month it gave scientists Greenland's first ancient summer temperature.",
+  "body": [
+   "In the early 1960s the U.S. Army showed the world a marvel in northwestern Greenland: Camp Century, a \"city under the ice.\" It had 21 tunnels carved into the ice sheet, laboratories, a movie theater, nearly 200 residents and a portable nuclear reactor to keep the lights on. Publicly, it was a scientific station. Quietly, it was the test bed for something far bigger.",
+   "That something was Project Iceworm, a secret plan to dig more than 2,000 miles of tunnels and hide 600 nuclear missiles within reach of the Soviet Union. The Danish government reportedly had no idea. The plan collapsed for a reason no one had fully respected: ice flows. The sheet moved faster than engineers expected, the tunnels squeezed and buckled, and Camp Century was abandoned by 1967.",
+   "Before the Army left, though, the base did produce one piece of genuine science. A team led by glaciologist Chester Langway drilled a core straight down through the ice, 4,560 feet of it. When the drill hit the bottom, they kept going about 12 more feet, pulling up mud and rock from the ground the ice sat on. Then they stopped, and the bottom sediment began a long, strange journey.",
+   "Langway brought the samples to the University at Buffalo in 1975, where they stayed until he retired in the mid-1990s. Then they went to the University of Copenhagen and were largely forgotten for more than 20 years. In late 2018, during a freezer cleanout, researchers Jørgen Peder Steffensen and Dorthe Dahl-Jensen found boxes labeled \"Camp Century sub-ice,\" holding the dirt in glass jars. Under a microscope it held a surprise: bits of moss and wood. Something had once grown on land now buried under nearly a mile of ice.",
+   "A 2023 study by Elizabeth Thomas and colleagues showed the site had been ice-free around 416,000 years ago. That raised the obvious next question: how warm did Greenland have to get for that to happen? A study published this month in the journal Climate of the Past, led by John Michael Aguilar and Thomas at the University at Buffalo, gave an answer. Think of it as reading a thermometer that bacteria left behind. Bacteria leave fatty molecules in sediment, and in modern Arctic lakes the makeup of those molecules tracks the warmth of the summers. By comparing the Camp Century fats with the same molecules in modern Arctic lakes, the team estimated that summers there were about 4.7°C (8.5°F) warmer than today. It is the first numerical estimate of summer land temperatures anywhere in Greenland during that warm stretch.",
+   "There was a twist. Roughly 5,000 to 10,000 years ago, after the last Ice Age, Greenland's summers were about that warm again, yet the ice never left Camp Century. The researchers suggest that how long warmth lasts may matter as much as how intense it is; the ancient warm spell may have run for tens of thousands of years. For the ice to clear that spot, its edge had to pull back more than 60 miles.",
+   "Thomas has cautioned that none of this is reassuring. Today's human-caused warming is more intense than that ancient period, and projections suggest it could persist for centuries or millennia. The Intergovernmental Panel on Climate Change projects Arctic average temperatures could rise 3.3 to 10°C by the end of this century, depending on emissions."
+  ],
+  "why": "Greenland's ice holds enough water to raise global sea level about 20 feet, so knowing what melted it before is a guide to what could melt it again. And the clue came from a failed weapons project and a forgotten freezer.",
+  "src": {
+   "title": "ScienceDaily (University at Buffalo)",
+   "url": "https://www.sciencedaily.com/releases/2026/12/261219011221.htm"
+  }
+ },
+ {
+  "id": "2026-12-31-year-of-confusion",
+  "date": "2026-12-31",
+  "n": 2,
+  "cat": "hist",
+  "label": "History",
+  "kind": "From history",
+  "title": "The 445-day year Julius Caesar needed to fix the calendar",
+  "hook": "By 46 BC Rome's calendar had drifted so far that harvest festivals no longer fell in summer. Caesar's cure was the longest year on record, with two extra months crammed in before December.",
+  "body": [
+   "Imagine a wall clock that loses a few minutes every day, and the only person allowed to reset it is a politician who sometimes forgets, and sometimes nudges it on purpose. That, roughly, was the calendar of the Roman Republic.",
+   "The Roman year was built around the moon and ran just 355 days, about ten short of the sun's cycle. To keep the months lined up with the seasons, Rome occasionally inserted an extra month, a practice called intercalation (from the Latin for \"inserting\"). Only the chief priest, the pontifex maximus, could declare one, and only in February. In practice the priests often skipped it, and the power was used for political ends, stretching or shortening the time an official got to stay in office.",
+   "The drift could be dramatic. One near-total eclipse that astronomers place on March 14, around 200 BC, went into Roman records as July 11. Rome had already moved the start of its year once, in 153 BC, from the Ides of March to January 1 so that newly elected consuls could take office promptly. That is the origin of the New Year we celebrate tonight.",
+   "Julius Caesar was himself pontifex maximus, but he was usually off fighting wars, and only one intercalation had happened since he became a provincial governor. When he returned from Egypt, the calendar was about three months out of step. The historian Suetonius grumbled that harvest festivals were no longer falling in summer.",
+   "Caesar turned to Sosigenes, an astronomer from Alexandria, and they chose shock therapy. To catch up all at once, the year we call 46 BC got a 27-day extra month after February 24, and then two more extra months, of 33 and 34 days, wedged between November and December. Add it up and the year ran 445 days. Suetonius described it as \"one of fifteen months, including the intercalary month.\" Later writers called it the last year of confusion.",
+   "The new Julian calendar began on January 1, 45 BC. Caesar lengthened the short months so the year totaled 365 days, and every fourth year February 24 would be counted twice to absorb the extra quarter day. It was elegant, and it was immediately misapplied. After Caesar's death the priests counted inclusively, the way Romans often counted, and added the leap day every three years instead of four. In 8 BC Augustus stopped leap days altogether until AD 8 to let the calendar settle back. The month Sextilis was renamed in his honor, and we still call it August.",
+   "Even Sosigenes' fix was not perfect. The Julian year was about eleven minutes too long, and by the mid-1500s those minutes had piled up to roughly ten days. In 1582 Pope Gregory XIII ordered that October 4 be followed directly by October 15, and that century years be leap years only if divisible by 400. England and its colonies did not switch until 1752."
+  ],
+  "why": "Every calendar is a compromise between a messy sky and human convenience, and ours still carries Caesar's design, Augustus's name and a leap-year rule built to fix an eleven-minute error.",
+  "src": {
+   "title": "Encyclopaedia Romana (University of Chicago): The Roman Calendar",
+   "url": "https://penelope.uchicago.edu/encyclopaedia_Romana/calendar/romancalendar.html"
+  }
+ },
+ {
+  "id": "2026-12-31-amazon-breads",
+  "date": "2026-12-31",
+  "n": 3,
+  "cat": "food",
+  "label": "Food",
+  "kind": "Recent · 2026",
+  "title": "Scientists called them fungus. Amazonians knew they were buried bread.",
+  "hook": "Lumps dug from the Amazon forest floor turn out to be Indigenous breads, fermented underground, some as much as 800 years old. Locals had been eating them all along.",
+  "body": [
+   "In a Brazil nut grove in the Brazilian Amazon, a local man named Francisco Chagas, known as Seu Chicó, had a secret pantry. He knew where certain dark, soft lumps lay buried in the ground. When he wanted a snack, he would dig one up, cut off a small piece, eat it and rebury the rest. Researchers now call the spot the \"Punaenã Bakery.\"",
+   "Those lumps are what Indigenous and riverside communities call pães de índio, \"Indigenous breads.\" For decades, scientists who came across them classified them as fungi or tubers. In a study published in Science this month, a team led by Laura Furquim of the University of São Paulo, with Patrick Roberts of the Max Planck Institute of Geoanthropology as senior author, showed they are exactly what local people said: bread.",
+   "Most people picture bread as wheat, barley or rye, a technology that began in the Near East about 14,000 years ago and spread to Europe. Amazonian bread works differently. People mixed a dough from roots and other plants, covered it and buried it, often about 20 centimeters down, where it fermented slowly. When dug up fresh, the bread is soft, with a thin dark crust and pale insides, and it hardens as it dries. Think of the ground as a refrigerator and a sourdough starter in one.",
+   "The team examined 44 samples: 13 from archaeological digs and 31 that local residents had found. Most weighed about 2 kilograms. They used radiocarbon dating, CT scans and microscopes, and they analyzed starch grains, fats and the chemical signatures of carbon. The starch revealed the recipe: manioc, sweet potato, yam, maize, pepper and several palms. The star ingredient was the mairá potato, a climbing plant with giant roots called the \"giant of the forest,\" which may have helped ferment the dough. One sample showed signs of fermentation started by human saliva, like the traditional drink cauim. Each bread's recipe was different, and some ingredients had to be detoxified first.",
+   "Six breads were radiocarbon dated. The oldest falls between 1215 and 1435 CE, and others range from the 1600s to the mid-20th century. Recipes from different centuries closely resemble ones used today, suggesting an unbroken tradition. One bread from the nut grove weighed more than 80 kilograms and took four people to carry, though it was not part of the published study.",
+   "Why bury food at all? The authors suggest it may have helped people survive forced migration and upheaval, including the disruption of the colonial era. Carlos Augusto da Silva, an Indigenous archaeologist at the Federal University of the Amazonas and a coauthor, described land and water as \"living shelves\" for storing food, and recalled his grandmother's buried bread. As Furquim put it, Amazonians already knew about these breads. It was the scientists who didn't."
+  ],
+  "why": "Bread was invented more than once, from roots rather than grain, and the proof sat in local knowledge that science had mislabeled for decades.",
+  "src": {
+   "title": "Archaeology Magazine",
+   "url": "https://archaeologymag.com/2026/12/amazon-breads-750-year-old-food-tradition/"
+  }
+ },
+ {
+  "id": "2026-12-31-jeanne-baret",
+  "date": "2026-12-31",
+  "n": 4,
+  "cat": "explore",
+  "label": "Exploration",
+  "kind": "From history",
+  "title": "The first woman to sail around the world signed on as a man",
+  "hook": "French navy ships banned women, so in 1766 a botanist's housekeeper called herself Jean and went along as his valet. She came home years later as the first woman known to circle the globe.",
+  "body": [
+   "Jeanne Baret was born in 1740 in a Burgundy village, and by her teens both her parents were dead. She next appears in the records around 1764 as housekeeper to Philibert Commerson, a doctor and obsessive botanist whose wife had died. Baret became his partner as well, and the two moved to Paris, where she went by the name Jeanne de Bonnefoy.",
+   "In 1765 Commerson was invited to serve as naturalist on a great voyage: Louis Antoine de Bougainville's expedition to sail around the world for France. There was a problem. Women were banned from French navy ships, and Commerson was often sick and depended on Baret. Their solution was bold. She would sign on as \"Jean Baret,\" his valet and assistant, and the two would pretend to be strangers.",
+   "The expedition left Rochefort in late December 1766 with two ships, Bougainville's Boudeuse and the supply ship Étoile. Baret and Commerson sailed on the Étoile, where the captain gave his own large cabin to the naturalist and his \"assistant,\" which gave Baret rare privacy. She needed it, and she also did much of the hard labor. Commerson was frequently ill, so she nursed him and hauled the specimens. In Patagonia he called her his \"beast of burden.\" In Rio de Janeiro the pair collected a brilliant flowering vine that Commerson named for the commander: bougainvillea.",
+   "How the secret came out depends on who is telling it. Bougainville wrote that in Tahiti, in April 1768, local people recognized her at once as a woman, and she had to be hurried back to the ship. The ship's surgeon told a different story, in which she first claimed to be a eunuch, and he described a later episode on the island of New Ireland in which crewmen forcibly examined her. Historians suspect the Tahitian who spotted her may have seen her as a mahu, a recognized third-gender role in Tahitian society.",
+   "Short on food after crossing the Pacific, the expedition stopped at Mauritius, then a French colony called Isle de France. Its governor was an old friend of Commerson's, and the two botanists stayed on as his guests, which conveniently removed an illegal woman from Bougainville's ship. Baret kept working as Commerson's assistant until he died there in 1773. Afterward she ran a tavern in Port Louis and was fined for serving alcohol on a Sunday.",
+   "In 1774 she married a non-commissioned army officer, Jean Dubernat, and around 1775 she reached France, completing her circuit of the planet. The couple settled in his village in the Dordogne. In 1785 the Ministry of Marine, the same institution whose rules she had broken, granted her an annual pension of 200 livres, calling her \"this extraordinary woman.\"",
+   "Commerson named many plants after friends, but few plants honor her. Botanists have since tried to make up for it: a nightshade described in 2012, Solanum baretiae, honors her, and so does Baretia lanata, a species described in 2023."
+  ],
+  "why": "Much of the science of the age of exploration rested on unnamed helpers, and Baret's story shows how much of that work, and credit, could vanish behind a man's name.",
+  "src": {
+   "title": "Wikipedia: Jeanne Baret",
+   "url": "https://en.wikipedia.org/wiki/Jeanne_Baret"
+  }
+ },
+ {
+  "id": "2026-12-31-toledo-war",
+  "date": "2026-12-31",
+  "n": 5,
+  "cat": "geo",
+  "label": "Geography",
+  "kind": "From history",
+  "title": "Michigan lost a war to Ohio and won the Upper Peninsula",
+  "hook": "A bad map started a border fight between Ohio and Michigan that brought out the militias. Michigan lost Toledo, took a \"worthless\" wilderness as a consolation prize, and it turned out to be full of copper and iron.",
+  "body": [
+   "Every border war needs a cause, and this one started with a mapmaking mistake. In 1787 the Northwest Ordinance said the boundary between future states in the region would run along an east-west line through the southern tip of Lake Michigan. The trouble was that the popular map of the day, the Mitchell Map, drew Lake Michigan's southern end too far north.",
+   "When Ohio wrote its constitution, its framers assumed that line would put the mouth of the Maumee River, a natural harbor on Lake Erie, inside Ohio. They added a clause just in case: if the lake reached farther south than expected, the border should angle up to a cape on Maumee Bay. Congress never acted on that clause. Michigan Territory, created in 1805, used the original wording. So two surveys drew two lines, and between them lay a strip 5 to 8 miles wide and about 468 square miles in all, including the future city of Toledo.",
+   "For years the dispute simmered. Then Michigan, with enough people to become a state, was turned away by Congress in 1833 because of it. In 1835 its territorial governor, Stevens T. Mason, just 24 years old and nicknamed the \"Boy Governor,\" called a constitutional convention without waiting for permission. Ohio's governor, Robert Lucas, answered by creating a county in the strip, Lucas County. Six days later Michigan made it a crime, punishable by up to five years of hard labor, for Ohioans to govern there.",
+   "By the end of March both states had militias in the field: about 600 Ohioans at Perrysburg and about 1,000 Michiganders occupying Toledo. In April, 50 to 60 Michigan militiamen confronted an Ohio surveying party at Phillips Corners. Michigan said it fired only into the air; the surveyors said nine of their men were taken prisoner. It was the war's only armed clash. Its only injury came that July, when a Michigan deputy sheriff tried to arrest an Ohio man, Major Benjamin Stickney, and Stickney's son, who was named Two, stabbed the deputy with a penknife and fled into Ohio. The wound was not life-threatening.",
+   "President Andrew Jackson's own attorney general advised that the land belonged to Michigan for now. Jackson leaned toward Ohio anyway. Ohio was a state with 19 House members and two senators, and a crucial swing state for his Democratic Party. In August 1835 Jackson removed Mason from office.",
+   "The final deal came in 1836. Michigan could become a state only if it gave up the strip. As compensation, it would get the western three-quarters of the Upper Peninsula, a remote stretch most people considered worthless. A first convention rejected the offer. A second, held in December during a severe cold snap and boycotted by the opposition, accepted. It is remembered as the Frostbitten Convention, and Michigan joined the Union in January 1837.",
+   "Then came the punchline. In the 1840s copper was found on the Keweenaw Peninsula and iron in the central Upper Peninsula, setting off mining booms that lasted into the 20th century. Michigan had traded about 1,100 square miles of farmland and a port for some 9,000 square miles of timber and ore."
+  ],
+  "why": "Borders are often drawn from flawed maps and settled by politics rather than geography, and the losers do not always end up worse off. The rivalry lives on mostly in college football.",
+  "src": {
+   "title": "Wikipedia: Toledo War",
+   "url": "https://en.wikipedia.org/wiki/Toledo_War"
+  }
+ },
+ {
   "id": "2026-12-30-tank-serials",
   "date": "2026-12-30",
   "n": 1,
