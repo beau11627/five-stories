@@ -1,5 +1,123 @@
 [
  {
+  "id": "2027-01-01-annie-moore",
+  "date": "2027-01-01",
+  "n": 1,
+  "cat": "world",
+  "label": "World & culture",
+  "kind": "From history",
+  "title": "Ellis Island's first immigrant, lost for a century in plain sight",
+  "hook": "On New Year's Day 1892, a 17-year-old Irish girl became the first person processed at Ellis Island. For decades, the world honored the wrong woman as her.",
+  "body": [
+   "One hundred thirty-five years ago this morning, a barge nudged up to a brand-new immigration station in New York Harbor. The steamship Nevada had come in from Ireland the evening before, too late to unload, so its third-class passengers picked up an accidental honor: they would be the very first people processed at Ellis Island. First down the gangplank, with her younger brothers Anthony and Philip in tow, was a teenager from County Cork named Annie Moore.",
+   "She had sailed from Queenstown, now Cobh, on December 20. Her parents and two older siblings were already in America, and she had not seen them in four years. A registrar named Charles Hendley asked her name, and she gave it. Then John B. Weber, the federal superintendent of immigration for the port, handed her a ten-dollar gold piece with his New Year's wishes. A Catholic chaplain added a silver coin, and another onlooker a five-dollar gold piece. Nobody knows why she ended up at the front of the line. One tale says an Italian man gave up his place when he saw her crying; another says a sailor blocked a large German passenger and called out \"Ladies first!\" Newspapers reported that she was 15 and that it was her birthday. Neither was true. She may have shaved off a couple of years to pay a cheaper fare.",
+   "Annie became a symbol of the whole immigrant experience. Statues of her and her brothers went up in Cobh and on Ellis Island. Somewhere along the way, her biography also acquired a dramatic second act. She had supposedly gone west, married a descendant of the Irish nationalist hero Daniel O'Connell, and died in a streetcar accident in Fort Worth, Texas, in 1923, leaving five children orphaned. That woman's descendants were invited to ceremonies on both sides of the Atlantic.",
+   "In 2006 the genealogist Megan Smolenyak was researching a documentary on immigration when she tripped over a problem. A record said the Texas Annie Moore had been born in Illinois. She dismissed it, then found a second document saying the same thing. The woman the world had been honoring had never crossed the ocean at all. The mix-up seems to have started with family memory: late in life, a daughter of the Texas Annie said her mother had been the famous one, and the family repeated it. The claim spread further after a relative contacted the producers of a PBS documentary about Ellis Island.",
+   "Smolenyak offered a $1,000 reward for proof of what had really become of the girl from Cork. Brian Andersson, New York City's commissioner of records, turned up what she called a \"smoking gun document\" showing they had the right family, and she traced living relatives through Annie's brother Philip.",
+   "The real story was quieter, and in its way more typical. Annie Moore never left New York. She spent her whole life within a few blocks of Manhattan's Lower East Side and married Joseph Augustus Schayer, a German-American who worked at the Fulton Fish Market. They had at least ten children, more than half of whom died before age three. She died of heart failure in 1924, at about 50. Family lore says her coffin was too big for the narrow stairs of her building and had to be lowered out a window. She and her children were buried without headstones.",
+   "Her descendants today come from many ethnic backgrounds and include investment counselors and Ph.D.s. Smolenyak's verdict on the woman they descend from was simple: \"She had the typical hardscrabble immigrant life.\""
+  ],
+  "why": "One confident family story overwrote a real life for decades, and it took patient checking of primary records to restore it. The real Annie, poor, urban and anonymous, is a truer picture of the millions who followed her through Ellis Island.",
+  "src": {
+   "title": "History.com: Remembering Annie Moore, Ellis Island's First Immigrant",
+   "url": "https://www.history.com/news/remembering-annie-moore-ellis-islands-first-immigrant"
+  }
+ },
+ {
+  "id": "2027-01-01-victoria-lily",
+  "date": "2027-01-01",
+  "n": 2,
+  "cat": "plant",
+  "label": "Plants",
+  "kind": "Recent · 2026",
+  "title": "A stranger's swimming selfie revealed a new giant water lily",
+  "hook": "A Kew horticulturist noticed a giant lily in an Instagram photo, geotagged to a river where none should grow. The species it turned out to be may number only 30 to 50 plants.",
+  "body": [
+   "Giant water lilies are the show-offs of the plant world. Their round, rimmed leaves float on tropical rivers like enormous serving trays, and some grow more than two meters, about six and a half feet, across. They belong to a genus called Victoria, and botanists thought they had a good handle on where in South America each kind lived. Then, in 2021, a man posted some photos online.",
+   "Jeremiah Harris runs a carnivorous-plant nursery in the United States. His photos showed him swimming beside huge lily pads in the Inírida River in Guainía, a remote region of eastern Colombia. He captioned the plant as Victoria amazonica, the best-known species. Carlos Magdalena, a horticulturist at the Royal Botanic Gardens, Kew, in Britain and a specialist in giant water lilies, happened to see the posts. What caught his eye was not the plant but the location tag. The Inírida drains into the Orinoco Basin, and no South American Victoria had ever been reported from that river system. It was also outside the known natural range of Victoria amazonica.",
+   "Magdalena did what an intelligence analyst might do with a suspicious photo: he checked it against satellite imagery. Sure enough, he could pick out several floating Victoria pads in the river and in nearby lakes. Something was growing there, and there seemed to be more than one.",
+   "Proving it was a new species meant going there, and in particular finding a flower, since a flower sample was needed for the formal identification. A team of researchers joined local guides from Indigenous reserves, Nilo Rodríguez, Jaime Hernández and Gustavo Melo, and spent nearly five days searching the flooded rainforest. They had come late in the season and the water was high. They found two plants, neither in bloom.",
+   "On their last night, with less than ten hours before their flight home, Melo took them downriver at one in the morning to a small lake hidden in the forest. There they found five more plants, and one was flowering. It was the sample the whole trip had been for.",
+   "In 2026 the team formally described the plant in the journal Phytotaxa as Victoria colombiana. The good news came with a warning attached: the researchers estimate only 30 to 50 of these plants survive in the wild, and they plan to seek Critically Endangered status for it. Magdalena's team is collecting seeds so the lily can be grown in botanic gardens and near local Indigenous communities, a safety net in case the wild populations falter. In Magdalena's words, the plant is \"incredibly rare and grows in places that are not often visited by people, let alone science.\"",
+   "He credited the find to an unusual mix: Indigenous knowledge of the forest, a horticulturist's trained eye, social media and satellite technology. Remove any one and a plant with leaves big enough to see from orbit might have stayed unknown."
+  ],
+  "why": "Open-source clues such as geotagged posts and public satellite images, the same tools OSINT analysts use, are now helping biologists find species before they disappear. It is also a reminder of how much of the natural world remains undescribed.",
+  "src": {
+   "title": "Mongabay: An 'instafamous' giant water lily is confirmed as a new species",
+   "url": "https://news.mongabay.com/short-article/2026/10/an-instafamous-giant-water-lily-is-confirmed-as-a-new-species-and-critically-endangered/"
+  }
+ },
+ {
+  "id": "2027-01-01-cottingley",
+  "date": "2027-01-01",
+  "n": 3,
+  "cat": "art",
+  "label": "Art",
+  "kind": "From history",
+  "title": "Two girls, paper fairies, and the creator of Sherlock Holmes",
+  "hook": "In 1917 two cousins faked photographs of fairies with paper cutouts and hatpins. Arthur Conan Doyle believed them, and they kept the secret for 66 years, except for one photo they never agreed on.",
+  "body": [
+   "In 1917, in the village of Cottingley near Bradford, England, 16-year-old Elsie Wright and her 9-year-old cousin Frances Griffiths, newly arrived from South Africa, borrowed a camera from Elsie's father, Arthur. They went down to the beck, a small stream at the bottom of the garden, and came back with a photograph of Frances gazing past a ring of tiny winged dancers. A second picture showed Elsie with a gnome. Arthur, a keen amateur photographer, suspected cardboard cutouts, declared it a prank and stopped lending them the camera.",
+   "That might have been the end of it. But in 1919 Elsie's mother showed the prints to a speaker from the Theosophical Society, a spiritual movement interested in hidden realms. A Theosophist named Edward Gardner began using them in his lectures and asked a photography expert, Harold Snelling, to examine them. Snelling found no sign of studio trickery such as double exposures. He was careful, though: he said only that the pictures showed \"whatever was in front of the camera.\" That was true, and it settled nothing about what had been in front of the camera.",
+   "Then came the most famous believer of all. Arthur Conan Doyle, creator of the coldly logical Sherlock Holmes, was also a committed spiritualist, and he featured the photos in an article on fairies in the Strand Magazine in December 1920. Not everyone was convinced. Kodak declined to vouch for them, the photo company Ilford reported evidence of faking, and the physicist Oliver Lodge thought they were fakes. In August 1920 Gardner gave the girls marked photographic plates and new cameras, and they produced three more fairy pictures, which Doyle published in 1921 and in his 1922 book The Coming of the Fairies. When Gardner returned in 1921 with an occultist named Geoffrey Hodson, the cousins took no more photos. They later said they had played along with Hodson out of mischief.",
+   "Interest faded. Both women married and lived abroad for stretches. In 1966 a Daily Express reporter tracked Elsie down, and she allowed that the fairies might be \"figments of my imagination.\" Investigations by the skeptic James Randi in 1978 and the photography expert Geoffrey Crawley in 1982 and 1983 concluded the pictures were fakes.",
+   "In 1983 the cousins finally admitted it in a magazine called The Unexplained. Elsie had copied dancing fairies drawn by the illustrator Claude Shepperson from Princess Mary's Gift Book, a book Frances had brought from South Africa. She added wings, cut out the figures and stood them up with hatpins. In a 1985 television interview Elsie explained they had been too embarrassed to confess after fooling such a famous man. Frances called it just \"a bit of fun.\"",
+   "Yet one picture remained in dispute. Elsie said the fifth photograph was faked like the others. Frances insisted to the end that it was genuine, and each woman claimed to have taken it. Crawley offered a neat resolution: an accidental double exposure of cutouts, which would let each cousin sincerely believe she had snapped it herself. Frances died in 1986 and Elsie in 1988. Two of the cameras, Elsie's watercolors and her nine-page confession letter are now held by the National Science and Media Museum in Bradford."
+  ],
+  "why": "An expert's sign-off vouches only for what it actually tested, and wishful thinking happily fills the gap. In an age of easily faked images, the Cottingley fairies are an early case study in how authority can launder a hoax.",
+  "src": {
+   "title": "Wikipedia: Cottingley Fairies",
+   "url": "https://en.wikipedia.org/wiki/Cottingley_Fairies"
+  }
+ },
+ {
+  "id": "2027-01-01-pisa",
+  "date": "2027-01-01",
+  "n": 4,
+  "cat": "archi",
+  "label": "Architecture",
+  "kind": "From history",
+  "title": "To save the Leaning Tower, engineers dug under its high side",
+  "hook": "By 1990 the Tower of Pisa was so close to falling that it was shut to visitors. The fix that worked was to pull soil, a bucketful at a time, from under the side that wasn't sinking.",
+  "body": [
+   "Picture a tall stack of books standing on a soft mattress. Nudge it slightly off balance and the mattress gives a little more on the low side, which tips the stack further, which makes it sink more on that side. Stretch that slow feedback loop over eight centuries and you have the Leaning Tower of Pisa: a marble bell tower 53 meters tall, weighing 14,500 tonnes, resting on about ten meters of soft silt over a layer of very soft marine clay that runs about 40 meters down.",
+   "Construction began in August 1173 and stopped around 1178 at the fourth story. Work resumed around 1272, paused again at the seventh level, and the bell chamber was finished around 1370. The tower leaned north at first, then swung south as it rose. By 1817 the lean was 5 degrees. Later efforts to help made things worse. In 1838 an architect named Gherardesca excavated a basin around the base, letting in water and possibly adding more than a quarter of a degree. Grout injected in 1934 and groundwater pumped out in the 1970s each pushed it farther south.",
+   "In 1990 the tower was closed to the public, and Italy's prime minister set up a commission to stabilize it. One member was John Burland, a professor of soil mechanics at Imperial College London. The seventh floor now overhung the ground by about four and a half meters. Burland later wrote that the tower \"was just at its critical height and was very close to falling over!\" Worse, its masonry was so highly stressed that the obvious fixes, propping up or strengthening the ground on the sinking south side, were judged too dangerous. Disturbing that side might be the last push.",
+   "First came first aid. In 1992 steel bands were wrapped around the stonework to hold it together. In 1993 some 600 tonnes of lead ingots were stacked on the north side, on a concrete ring, as a counterweight; in 1995 the load rose to 900 tonnes. It was ugly, but it bought time.",
+   "The permanent answer was counterintuitive: take soil away from under the north side, the side that was not sinking. Engineers drilled tubes at an angle beneath the north foundation and drew out small amounts of soil. The ground above settled gently into the gaps, the north side sank a hair, and the whole tower rotated back toward upright. Models had found a critical line roughly halfway in from the north edge; remove soil beyond it and the tower could tip the wrong way. A trial on a seven-meter test foundation near the nearby Baptistry showed the danger was real. Overdrilling rotated the test block south, and it took six weeks to recover.",
+   "Extraction on the real tower began on February 9, 1999. The full effort, with 41 drill holes, started in February 2000 and removed about 120 liters of soil a day, coaxing the tower north by a tiny fraction of a degree daily. The crew took a little extra from the west side to correct a drift to the east. The last lead ingot came off in January 2001, the final soil came out on June 6, and the tower was handed back to the city ten days later.",
+   "The lean had been reduced by about half a degree, moving the seventh floor roughly 44 centimeters north and returning the tower to its tilt of 1838. It still leans, by design: the target was never to straighten it. In one forecast it stays put except for seasonal wobbles; in a gloomier one, another intervention might be needed in about 300 years."
+  ],
+  "why": "The safest fix for a fragile system turned out to be the smallest and slowest one, tested on a model first and applied away from the failing side. The same cautious logic applies to any old building on soft ground: understand the soil first, then change it gently.",
+  "src": {
+   "title": "Ingenia: The stabilisation of the Leaning Tower of Pisa",
+   "url": "https://ingenia.org.uk/articles/the-stabilisation-of-the-leaning-tower-of-pisa/"
+  }
+ },
+ {
+  "id": "2027-01-01-slow-blinker",
+  "date": "2027-01-01",
+  "n": 5,
+  "cat": "astro",
+  "label": "Astronomy",
+  "kind": "Recent · 2026",
+  "title": "A dead star blinks every eight minutes, and its partner has storms",
+  "hook": "Radio telescopes caught a burned-out star pulsing every eight minutes beside a Sun-like companion, then used those pulses to spot storms on a star 5,000 light-years away.",
+  "body": [
+   "Imagine standing on a dark coast watching a lighthouse. Each sweep of the beam tells you something is turning out there, and how fast. Astronomers have known since the 1960s that some dead stars behave like cosmic lighthouses, flashing radio pulses many times a second. Since 2021, though, a team in Australia has been finding something stranger: radio sources that switch on and off over minutes or even hours. They are called long-period transients, and about a dozen have turned up so far. Nobody fully understands what makes them shine.",
+   "In November 2026 the same group reported a new one with an unwieldy name, GPM J071507−114153, more than 5,000 light-years from Earth. It first showed up in a sweeping radio survey of the part of the Milky Way visible from Australia, made with the Murchison Widefield Array in Western Australia. The team crunched more than 100 hours of radio data on the Pawsey supercomputer in Perth. South Africa's MeerKAT telescope then pinned down exactly where in the sky the signal came from, and the Keck Observatory in Hawaii looked at that spot in ordinary light.",
+   "What Keck found was a pair of stars orbiting each other. One is a white dwarf, the dense, burned-out remnant of a star, spinning once every eight minutes. The other is a G-type star, the same type as our Sun. Several earlier long-period transients also involved a white dwarf with a partner, but the partners were red dwarfs, smaller and cooler stars. This is the first time such pulses have been tied to a white dwarf circling a Sun-like star.",
+   "That pairing helped solve a nagging question. In earlier systems it was unclear which of the two stars was actually producing the radio bursts. Here, the pulses let the astronomers watch the white dwarf move along its orbit, which pointed squarely at it. As the lead author, Sam McSweeney, put it, the pulsations come from \"a region close to the white dwarf,\" and possibly from the white dwarf itself. McSweeney made the discovery at Curtin University's node of the International Centre for Radio Astronomy Research and now works for the Square Kilometre Array Observatory.",
+   "The pulses turned out to be useful for something else, too. Because the white dwarf's beam passes by its companion, it works like a probe of the Sun-like star's surroundings. The team detected flares on that star, similar to the solar flares that cause auroras on Earth. At one point the white dwarf passed behind a region of strong magnetic field, most likely a stellar prominence: a giant loop of glowing plasma arching off the star's surface. Co-author Natasha Hurley-Walker marveled that radio waves could reveal storms on a star that far away.",
+   "The findings appeared in Nature Astronomy. The Murchison array and MeerKAT are precursors to the Square Kilometre Array, a much larger radio observatory now being built in Australia and South Africa, and the team expects it to turn up many more of these slow blinkers. In McSweeney's words, \"just imagine how many more star systems we will be able to find.\""
+  ],
+  "why": "Long-period transients are one of radio astronomy's genuine open mysteries, and pinning the pulses to the white dwarf narrows down what could be causing them. The result also shows how one star's signal can be used to study weather on another.",
+  "src": {
+   "title": "Curtin University: Researchers discover rare star system that emits radio signals every eight minutes",
+   "url": "https://www.curtin.edu.au/research/news/researchers-discover-rare-star-system-that-emits-radio-signals-every-eight-minutes?type=media"
+  }
+ },
+ {
   "id": "2026-12-31-camp-century",
   "date": "2026-12-31",
   "n": 1,
