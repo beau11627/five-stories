@@ -1,5 +1,120 @@
 [
  {
+  "id": "2027-01-02-gimli-glider",
+  "date": "2027-01-02",
+  "n": 1,
+  "cat": "tech",
+  "label": "Technology",
+  "kind": "From history",
+  "title": "The jet that ran dry at 41,000 feet over one wrong number",
+  "hook": "In 1983 a brand-new Air Canada 767 took off with half the fuel it needed because of a unit mix-up. Luckily, its captain flew gliders for fun.",
+  "body": [
+   "Imagine filling up at a gas pump that switched from gallons to liters overnight. If you keep thinking in gallons and stop when the display says 12, you drive away with about a quarter of the gas you meant to buy. In the summer of 1983 Canada was partway through exactly that kind of switch, and Air Canada's new Boeing 767s were the country's first metric airliners, with fuel measured in kilograms instead of pounds.",
+   "On July 23, Air Canada Flight 143 was scheduled from Montreal to Edmonton, with a stop in Ottawa, carrying 61 passengers and a crew of eight. The plane's fuel quantity computer was malfunctioning, so the gauges could not be trusted. Instead, the crew and ground staff measured the fuel by hand, reading how many liters were in the tanks and then converting that volume to weight. That conversion needs one number: how much a single liter of jet fuel weighs. The right figure for the 767 was 0.8 kilograms per liter. The figure they used was 1.77, which is the weight of a liter in pounds. It was the number printed on the refueler's slip and the one used on the airline's older planes.",
+   "The arithmetic is brutal in its simplicity. In Ottawa the tanks held 11,430 liters. Multiply by 0.8 and you get 9,144 kilograms, roughly half of what the trip required. Multiply by 1.77 and you get a number above 20,000, which looked like plenty. Everyone signed off. Investigators later faulted the airline for never clearly reassigning the job of calculating fuel loads once the new jet no longer carried a flight engineer, whose duty it had been.",
+   "Over Red Lake, Ontario, cruising at 41,000 feet, the cockpit began sounding fuel pressure warnings. At 1:21 p.m. both engines stopped. The glass cockpit screens went dark, and the plane lost most of its electrical and hydraulic power. A small emergency device called a ram air turbine dropped from the belly: a propeller spun by the rushing air that drives a pump, giving just enough hydraulic pressure to move the control surfaces, though not enough for the flaps or to lower the landing gear normally. The flight manual had no guidance for gliding a 767 with no engines. Captain Robert Pearson, who co-owned a sailplane, picked a speed of 220 knots on instinct. The jet was sinking around 2,000 feet a minute, traveling about 11 feet forward for every foot it dropped.",
+   "Winnipeg was too far. First Officer Maurice Quintal had been stationed at a former air force base at Gimli, Manitoba, and knew its runways. What he did not know was that one of them had become a racetrack. That afternoon the Winnipeg Sports Car Club was holding a Family Day there, with campers, families and go-kart races. Coming in too high, Pearson used a glider pilot's trick called a forward slip, crossing the controls so the plane flew slightly sideways and its broad flank acted as a brake on the air. The nose gear never locked. As the jet touched down, spectators and racers scattered, the nose scraped the pavement in a shower of sparks, and go-kart racers put out a small fire with hand extinguishers.",
+   "Nobody died. The injuries came from passengers sliding out the steep rear emergency chute, with the tail tipped high in the air. Air Canada still demoted Pearson for six months and suspended Quintal for two weeks, along with three ground workers. A 1985 Transport Canada report blamed errors, insufficient training and inadequate safety procedures. The jet was repaired for about a million dollars; the mechanics sent to fix it reportedly ran out of fuel on the way. Nicknamed the Gimli Glider, it flew until 2008, and Pearson and Quintal were aboard for its last flight, to a desert aircraft boneyard in California."
+  ],
+  "why": "Every AP Stats or physics student who skips units is one step from this story. It also shows a quieter lesson in system design: when a job is automated away, the safety checks that job performed have to be handed to someone.",
+  "src": {
+   "title": "CBC Archives: When a metric mix-up led to the 'Gimli Glider' emergency",
+   "url": "https://www.cbc.ca/archives/when-a-metric-mix-up-led-to-the-gimli-glider-emergency-1.4754039"
+  }
+ },
+ {
+  "id": "2027-01-02-ghost-army",
+  "date": "2027-01-02",
+  "n": 2,
+  "cat": "spies",
+  "label": "Spies",
+  "kind": "From history",
+  "title": "The artists who fooled Hitler's army with rubber tanks and loudspeakers",
+  "hook": "A U.S. unit of about 1,100 men, many of them painters and ad men, impersonated whole divisions across Europe. Their secret stayed locked away for half a century.",
+  "body": [
+   "Think of a touring theater company. It rolls into town with painted scenery, a sound system, costumes and a cast that can play any role, puts on a show, then packs up overnight and moves on. Now imagine that the audience is the German army, and that a bad performance could get thousands of real soldiers killed. That was the job of the 23rd Headquarters Special Troops, activated at Camp Forrest, Tennessee, on January 20, 1944, and later nicknamed the Ghost Army.",
+   "The idea came from Ralph Ingersoll, and the unit was commanded by Colonel Harry Reeder, with 82 officers and 1,023 enlisted men. The scenery crew was the 603rd Engineer Camouflage Battalion: 379 men, many of whom had studied at art schools like Cooper Union and the Pratt Institute or worked in advertising and comic book illustration. Their props were inflatable rubber tanks, trucks and artillery pieces, manufactured by companies including U.S. Rubber and Goodyear and pumped up with gas-powered compressors. From the air, or through binoculars at a distance, a field of balloons became an armored division. Several of these soldiers went on to famous careers, including the painter Ellsworth Kelly, the photographer Art Kane and the fashion designer Bill Blass.",
+   "The sound crew, the 3132nd Signal Service Company, mounted 500-pound speakers on half-tracks and played recordings of troop convoys and bridge building, mostly at night, loud enough to carry about 15 miles. A mobile weather station helped them adjust for wind and terrain so the noise arrived convincingly. Meanwhile about 300 radio men ran what they called spoof radio. Every Morse code operator has a personal rhythm of taps, called a fist, as recognizable to a trained listener as handwriting. Some of the Ghost Army's telegraphers could imitate the fists of real operators, so a division that had already moved seemed to be chattering away in its old position.",
+   "Then came costumes. Artists sketched the markings, road signs and uniforms of real units, even noting the songs those soldiers liked to sing. Ghost Army men sewed on counterfeit shoulder patches, drove around French towns, visited bars and let false details slip. A security detachment of 168 combat soldiers guarded the perimeter, posed as military police at checkpoints and sometimes ran bulldozers across fields to leave tank tracks beside the rubber tanks.",
+   "The unit staged more than 20 deceptions after landing in Europe in 1944, including operations around Brest and a performance covering a gap in General Patton's lines near Metz. Impersonating the 80th Infantry Division proved its costliest show, with two killed and 15 wounded. Its grand finale, Operation Viersen in March 1945, used some 600 inflatable dummies to impersonate two infantry divisions while the real Ninth Army crossed the Rhine elsewhere, virtually unopposed. The Ninth Army's commander, Lieutenant General William Simpson, commended the unit.",
+   "Then the actors went silent. The veterans kept their work secret for decades, and the files were not declassified until 1996. A postwar Army assessment concluded that rarely had so few men had such an outsized influence on a war's outcome. On March 21, 2024, the unit received the Congressional Gold Medal. Of the seven veterans still living, three made it to the ceremony."
+  ],
+  "why": "For anyone trained in intelligence analysis, the Ghost Army is the nightmare case: imagery, signals and human reporting all faked at once and agreeing with each other. It is why good analysts ask not only whether sources agree, but whether they could have been staged together.",
+  "src": {
+   "title": "The National WWII Museum: The Ghost Army, Canvas and Camouflage",
+   "url": "https://www.nationalww2museum.org/war/articles/ghost-army-canvas-and-camouflage"
+  }
+ },
+ {
+  "id": "2027-01-02-elephant-calf",
+  "date": "2027-01-02",
+  "n": 3,
+  "cat": "wild",
+  "label": "Wildlife",
+  "kind": "Recent · 2026",
+  "title": "A lost elephant calf, a safari camp, and the aunts who claimed her",
+  "hook": "When a four-month-old elephant wandered alone between tourist tents in Kenya, researchers used decades of family records to find her relatives. The welcome was joyful. What came next was harder.",
+  "body": [
+   "On the morning of February 11, 2026, a baby elephant walked out of the bush and began wandering between the tents of a tourist camp in Samburu National Reserve in northern Kenya. She was a female, about four months old, and completely alone. Camp staff kept her safe and called the researchers of Save the Elephants, a conservation group that happened to be nearby checking on the local herds.",
+   "Finding a lost elephant's family sounds impossible, until you realize how well these elephants are known. Picture a small-town school where the principal knows every child's parents, grandparents and cousins by sight. The reserve holds roughly 40 elephant families, and for decades the team led by George Wittemyer, a Colorado State University professor and Save the Elephants' chief scientist, has tracked their births, deaths and friendships, giving each animal a name. Wittemyer has studied elephants there for nearly 30 years.",
+   "The team gave the calf water, shade and a cooling mud bath, then started detective work. One matriarch, Sylvia, had been missing. Years earlier she had been shot in the jaw; the bone healed, but she tended to fall ill in harsh dry seasons and had wandered off alone before, rejoining her family weeks later. Two weeks before, she had slipped away again, taking her young calf. Her younger sisters, Adelaide and Markle, had been seen with the calf the previous week. When the researchers found Sylvia's extended family, a group called the Royals, all six of its calves under a year old were present. The stranger was almost certainly Sylvia's daughter.",
+   "To hide their own scent, the researchers smeared the calf with mud and dung, drove her over and set her down about 40 meters from Adelaide and Markle. Adelaide rumbled. The calf called back. The whole family rumbled and trumpeted and gathered around her, in what Wittemyer described as a greeting ceremony after a long separation. Elephants often practice allomothering, meaning females care for calves that are not their own. The calf tried to nurse from Adelaide, who had her own baby, so Markle, who had lost a calf the year before, let her nurse instead.",
+   "At dawn the next day the team found the calf lying motionless in a riverbed and feared she had died overnight. She had simply been sleeping. When she woke and called out, the family came back, and Adelaide led them down to surround her and guide her up the bank. The Royals then crossed the river into neighboring Buffalo Springs National Reserve.",
+   "But welcome is not the same as milk. The calf stuck close to Markle yet seemed tired and lagged behind, and the researchers worried that Markle was not producing enough milk, while Adelaide rarely let her nurse. The calf kept drifting away, and tourists spotted her alone in an area known for lions. On the night of February 14 she was taken in by Reteti Elephant Sanctuary, which raises orphaned elephants. Soon after, Sylvia's body was found. She had died weeks earlier, apparently of natural causes."
+  ],
+  "why": "The rescue only worked because researchers had spent decades learning who belongs to whom, a reminder of what long-term field data makes possible. It also shows the limits of even the strongest social bonds: a family can adopt an orphan emotionally and still be unable to keep her alive.",
+  "src": {
+   "title": "Save the Elephants: Orphaned calf reunited with herd in Samburu",
+   "url": "https://savetheelephants.org/news/lost-found-and-welcomed-with-open-trunks-orphaned-calf-reunited-with-herd-in-samburu/"
+  }
+ },
+ {
+  "id": "2027-01-02-lizzie-magie",
+  "date": "2027-01-02",
+  "n": 4,
+  "cat": "econ",
+  "label": "Economics",
+  "kind": "From history",
+  "title": "Monopoly was invented to show why monopolies are bad",
+  "hook": "Three decades before Monopoly hit stores, a Washington stenographer patented a board game meant to teach the opposite of what the famous version celebrates. She was paid $500 and forgotten.",
+  "body": [
+   "Picture a game board where a few players buy up all the land, and everyone else has to pay rent every time they pass through. At first it is fun. Then the rents climb, the poorer players go broke one by one, and a single landlord ends up owning everything. If that sounds exactly like Monopoly, that is the point. The game was designed to make players feel how unfair that ending is.",
+   "Its inventor was Elizabeth \"Lizzie\" Magie, born in Macomb, Illinois, in 1866. Her father, James, was a newspaper publisher and abolitionist who had traveled with Abraham Lincoln during his debates with Stephen Douglas. In the early 1880s she moved to the Washington, D.C., area and worked as a stenographer and typist at the Dead Letter Office, the post office department that handled undeliverable mail. She also wrote stories and poems and performed on stage as an actress and comedian. At 26 she patented an improvement that helped paper feed through a typewriter's rollers, at a time when women held less than one percent of U.S. patents.",
+   "Magie was a follower of the economist Henry George. His idea, often called Georgism, was to replace income and other taxes with a single tax on the value of land, returning the government's remaining funds to the people. To explain it, she built a game. She applied for a patent in 1903, and on January 5, 1904, received U.S. Patent 748,626 for The Landlord's Game. Over later versions it came with two rule sets. In the monopolist version, you win by driving everyone else out of business. In the anti-monopolist version, later called Prosperity, players create products instead.",
+   "She was a showman for her causes. To protest how little freedom women had, she bought a newspaper advertisement offering herself for sale as a \"young woman American slave\" to a husband. The stunt spread through newspapers across the country. In 1906, after moving to Chicago, she and fellow Georgists formed the Economic Game Company to publish the game themselves.",
+   "Then the game escaped her. Homemade versions spread among her friends in Brentwood, Maryland, and onward through the Northeast: to college students at Harvard, Columbia and the University of Pennsylvania, to left-leaning families, and to Quaker communities. It was the cutthroat rules that caught on. Roughly three decades after her patent, Parker Brothers published a modified version called Monopoly, crediting a man named Charles Darrow, who claimed he had invented it in his basement. Magie said she earned just $500 from her invention and received no credit. In January 1936 she told a Washington newspaper what had happened. Parker Brothers agreed to publish two more of her games, but the official story still named Darrow.",
+   "Magie died in Arlington, Virginia, in 1948 at 81. Her name resurfaced only when Ralph Anspach, creator of a game called Anti-Monopoly, was fighting Parker Brothers in court and went digging through old patents. He found hers, and evidence that Darrow had learned the game from friends. Today she is credited as the game's original designer, a strange fate for a woman whose most famous work now teaches the lesson she meant to warn against."
+  ],
+  "why": "Monopoly is a neat demonstration that rules shape outcomes: the same board, with different rules, rewards either cooperation or domination. It is also a textbook case of how credit for an invention can follow whoever sells it rather than whoever made it.",
+  "src": {
+   "title": "Wikipedia: Lizzie Magie",
+   "url": "https://en.wikipedia.org/wiki/Lizzie_Magie"
+  }
+ },
+ {
+  "id": "2027-01-02-mummy-curse",
+  "date": "2027-01-02",
+  "n": 5,
+  "cat": "med",
+  "label": "Medicine",
+  "kind": "Recent · 2026",
+  "title": "The mummy's curse may be mold, and it is being sold online",
+  "hook": "A new study of 128 online listings found mummified heads, hands and feet being mailed around the world with no safety warnings, possibly carrying fungal spores and old poisons.",
+  "body": [
+   "Think about the smell of an old basement or a box of damp books. Part of that musty odor comes from mold, and mold spreads by releasing spores, tiny particles that drift into the air when you disturb it. Most of the time breathing a few is harmless. But in the wrong setting, in large numbers, or for the wrong person, some spores can cause serious lung infections. That simple fact sits at the center of a new look at one of history's most famous legends: the mummy's curse.",
+   "The legend grew around Lord Carnarvon, the wealthy backer of the excavation of Tutankhamun's tomb in Egypt, who died after entering it. Some researchers have speculated that he developed a severe case of aspergillosis, an infection caused by breathing in spores of a mold called Aspergillus, though that has never been proven. A more striking case came in Kraków, Poland, in the 1970s, when conservation scientists opened the tomb of the 15th-century King Casimir IV Jagiellon. Ten of the twelve later died, and inhaled Aspergillus spores have been suggested as a possible cause.",
+   "Kirsty Squires, a professor of human bioarchaeology at the University of Staffordshire in England, wanted to know whether a modern version of that risk was hiding in plain sight. Bioarchaeology is the study of human remains from the past. Working with colleagues from universities in Lithuania, Italy and Australia, she examined 128 social media posts and online auction listings offering mummified human and animal remains for sale. The study appeared in 2026 in the International Journal of Cultural Property.",
+   "What they found was grim. Individual body parts, especially hands and feet, were the most common items, and more than half of the listings involved human heads in various states of preservation. Sellers almost never explained how to handle the remains safely, and some posts showed people touching them with bare hands. Some specimens showed visible fungal growth or decay. Others looked fine, but the researchers warned that microbes can colonize remains without any visible sign. There is also a chemical hazard: historical embalming sometimes used toxic substances, including arsenic, mercury and lead.",
+   "The risk does not stop with buyers. The team found that many listings ignored postal regulations, and the remains were being shipped both within countries and internationally with little thought for the people handling them along the way, from mail carriers to customs officers. Poor packaging and storage can speed up decay and encourage mold, and opening a package can send spores into the air. Squires said the internet, and social media in particular, has amplified the international trafficking of human remains.",
+   "The researchers are calling for stronger oversight from online marketplaces, postal and courier services and customs agencies, along with safety rules that are harder to misread or dodge. \"Clearer, more prominent guidelines are needed,\" Squires said. Until then, she urges people who spot mummified remains for sale to report them to authorities and professional bodies."
+  ],
+  "why": "The curse turns out to be an ordinary problem of occupational health, spread by a very modern marketplace. The study also raises an ethical question that museums have been wrestling with: whether human remains should be treated as collectibles at all.",
+  "src": {
+   "title": "University of Staffordshire: 'Real mummy's curse' behind sale and trade of mummified remains exposed",
+   "url": "https://www.staffs.ac.uk/news/2026/real-mummys-curse-behind-sale-and-trade-of-mummified-remains-exposed"
+  }
+ },
+ {
   "id": "2027-01-01-annie-moore",
   "date": "2027-01-01",
   "n": 1,
